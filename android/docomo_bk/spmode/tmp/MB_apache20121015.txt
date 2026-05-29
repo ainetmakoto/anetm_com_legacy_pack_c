@@ -1,0 +1,17 @@
+20121015 00:50:28 :150.70.75.161 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20121015 00:50:28 :150.70.75.161 :SC=anetm_to06 newif= suid=
+20121015 02:41:45 :202.212.4.172 :SC=mymenu_to04 sCptok=c2g10100012SFmdlNk1VwBTSDdVtvA6GOsGregmymenugps Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20121015 02:41:45 :202.212.4.172 :SC=mymenu_to04 sCptok=c2g10100012SFmdlNk1VwBTSDdVtvA6GOsGregmymenugps Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20121015 02:41:55 :202.212.4.172 :SC=mymenu_to04 sCptok=q2g37900012SFmdlNk1VwBTSDdVtvA6GOsGregmymenugps Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20121015 02:42:55 :202.212.4.172 :SC=mymenu_to05 sSpnm=20121015024155q2g379 sCptok= sSpsppr=q2g37900012SFmdlNk1VwBTSDdVtvA6GOsGregmymenugps sSlcd=500081657780 sDate=2012-10-15 02:42:55 sType=USER12 sPric=0 sStkn=SHyF8YsAjdrdWS+UnYBXPGwC3Ax+h69C5a2YO/MaPKwSTXse9UqvX1vHw1Z9obVT0eY33kpUGNk= Dumy=end  
+20121015 02:43:02 :1.66.103.116 :SC=mymenu_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=SHyF8YsAjdrdWS%2BUnYBXPGwC3Ax%2Bh69C5a2YO%2FMaPKwSTXse9UqvX1vHw1Z9obVT0eY33kpUGNk%3D Dumy=end  
+20121015 02:44:15 :1.66.103.116 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=LUGVMBdG7vscnJGlQGDLuMsUDb Dumy=end 
+20121015 02:44:52 :1.66.103.116 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=EE0WdBqkpANZkUJoLHEOxNrVEd Dumy=end 
+20121015 05:52:45 :150.70.75.161 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20121015 05:52:45 :150.70.75.161 :SC=anetm_to06 newif= suid=
+20121015 13:00:16 :49.96.51.30 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=pKEh7Mj8§LLXiW48vds7§KpTCc Dumy=end 
+20121015 20:55:55 :150.70.172.239 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20121015 20:55:55 :150.70.172.239 :SC=anetm_to06 newif= suid=
+20121015 22:35:14 :1.78.36.9 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=3oCoWmz¦garYiW48vdswZT8ltX Dumy=end 
+20121015 23:29:05 :150.70.75.161 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20121015 23:29:05 :150.70.75.161 :SC=anetm_to06 newif= suid=

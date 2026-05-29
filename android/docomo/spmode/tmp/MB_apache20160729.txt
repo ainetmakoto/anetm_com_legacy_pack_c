@@ -1,0 +1,8 @@
+20160729 21:26:13 :211.14.127.60 :SC=anetm_to04 sCptok=KLP36800012SKEouURATS2YSMqZC6EX1OpWapdgpsrecorderx Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20160729 21:26:13 :211.14.127.60 :SC=mymenu_to04 newif=1 suid=00012SKEouURATS2YSMqZC6EX1OpW
+20160729 21:26:21 :49.97.110.154 :SC=anetm_to08 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20160729 21:26:21 :49.97.110.154 :SC=mymenu_to08 newif=1 suid=00012SKEouURATS2YSMqZC6EX1OpW
+20160729 21:26:39 :211.14.127.60 :SC=anetm_to04 sCptok=XLQ60000012SKEouURATS2YSMqZC6EX1OpWapdgpsrecorderx Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20160729 21:26:39 :211.14.127.60 :SC=mymenu_to04 newif=1 suid=00012SKEouURATS2YSMqZC6EX1OpW
+20160729 21:26:41 :49.97.110.154 :SC=anetm_to08 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20160729 21:26:41 :49.97.110.154 :SC=mymenu_to08 newif=1 suid=00012SKEouURATS2YSMqZC6EX1OpW

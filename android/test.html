@@ -1,0 +1,80 @@
+2011-10-21 090900  [info] pid=[19064] doAuth(24)認証処理 開始
+2011-10-21 090900  [debug] pid=[19064] doAuth(29)openid = httpsi.mydocomo.com
+2011-10-21 090900  [debug] pid=[19064] doAuth(30)Auth_OpenID_Consumer Object
+(
+    [discoverMethod] = Auth_OpenID_discover
+    [session_key_prefix] = _openid_consumer_
+    [_token_suffix] = last_token
+    [session] = Auth_Yadis_PHPSession Object
+        (
+        )
+
+    [consumer] = Auth_OpenID_GenericConsumer Object
+        (
+            [discoverMethod] = Auth_OpenID_discover
+            [store] = Auth_OpenID_DumbStore Object
+                (
+2Uｿ・ｯﾘ             [auth_key] = ﾚ9｣硤kK
+                )
+
+            [_use_assocs] =
+            [openid1_nonce_query_arg_name] = janrain_nonce
+            [openid1_return_to_identifier_name] = openid1_claimed_id
+            [negotiator] = Auth_OpenID_SessionNegotiator Object
+                (
+                    [allowed_types] = Array
+                        (
+                            [0] = Array
+                                (
+                                    [0] = HMAC-SHA1
+                                    [1] = DH-SHA1
+                                )
+
+                            [1] = Array
+                                (
+                                    [0] = HMAC-SHA256
+                                    [1] = DH-SHA256
+                                )
+
+                            [2] = Array
+                                (
+                                    [0] = HMAC-SHA1
+                                    [1] = no-encryption
+                                )
+
+                            [3] = Array
+                                (
+                                    [0] = HMAC-SHA256
+                                    [1] = no-encryption
+                                )
+
+                        )
+
+                )
+
+            [fetcher] = Auth_Yadis_ParanoidHTTPFetcher Object
+                (
+                    [timeout] = 20
+                    [headers] = Array
+                        (
+                        )
+
+                    [data] =
+                )
+
+            [session_types] = Array
+                (
+                    [no-encryption] = Auth_OpenID_PlainTextConsumerSession
+                    [DH-SHA1] = Auth_OpenID_DiffieHellmanSHA1ConsumerSession
+                    [DH-SHA256] = Auth_OpenID_DiffieHellmanSHA256ConsumerSession
+                )
+
+        )
+
+    [_token_key] = _openid_consumer_last_token
+)
+
+2011-10-21 090900  [debug] pid=[19064] doAuth(34)
+2011-10-21 090900  [error] pid=[19064] doAuth(37)Discovery処理内でエラーが発生しました。(理由認証要求NG)
+2011-10-21 090900  [error] pid=[19064] doAuth(63)#0 varwwwhtmlandroidcall_doAuth.php(6) doAuth()
+#1 {main}

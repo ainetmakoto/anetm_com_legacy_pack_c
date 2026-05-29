@@ -1,0 +1,15 @@
+20110912 00:53:48 :183.74.5.92 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=IKzBwu4gI5z6Ii849UCMqAmRFe Dumy=end 
+20110912 00:54:14 :202.212.4.172 :SC=anetm_to04 sCptok=n0sW0sgpsrecorderx Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20110912 00:57:30 :202.212.4.172 :SC=anetm_to05 sSpnm=20110912005414n0sW0s sCptok= sSpsppr=n0sW0sgpsrecorderx sSlcd=500006314416 sDate=2011-09-12 00:54:14 sType=USER sPric=110 sStkn=n9LAwT3/9R75kK6xc6eVebGr5kGK0NQ43SjxMtCGl7QHZLi17RjXqOlKc2pOBd8/ Dumy=end  
+20110912 00:58:31 :183.74.5.92 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=n9LAwT3%2F9R75kK6xc6eVebGr5kGK0NQ43SjxMtCGl7QHZLi17RjXqOlKc2pOBd8%2F Dumy=end  
+20110912 12:56:09 :49.98.9.7 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=i8USQhLjgLAUS§kR¦b8IuLpQBe Dumy=end 
+20110912 12:56:37 :49.98.9.7 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=i8USQhLjgLAUS§kR¦b8IuLpQBe Dumy=end 
+20110912 12:56:40 :202.212.4.172 :SC=anetm_to04 sCptok=9CvOCuvoicemusic Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20110912 12:57:04 :202.212.4.172 :SC=anetm_to05 sSpnm=201109121256409CvOCu sCptok= sSpsppr=9CvOCuvoicemusic sSlcd=500006331305 sDate=2011-09-12 12:56:40 sType=USER sPric=100 sStkn=+OOk2zOqyTgqGjrLO4CLiHeIorDC0w5BZEFI4p18M+MAtfuqhZUeFi0+IW6PfqVe Dumy=end  
+20110912 12:57:13 :49.98.9.7 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=%2BOOk2zOqyTgqGjrLO4CLiHeIorDC0w5BZEFI4p18M%2BMAtfuqhZUeFi0%2BIW6PfqVe Dumy=end  
+20110912 16:51:15 :183.74.9.95 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=pp74UfMBdreGZX5yAVBJtCmRDb Dumy=end 
+20110912 16:52:01 :183.74.9.95 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=SGOFA9FsRGPFEulSaxfhLaElsX Dumy=end 
+20110912 18:54:06 :183.74.9.95 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=YI6jT5Q§0OJ3IixGmlr4cRtUDc Dumy=end 
+20110912 20:47:52 :1.72.0.35 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=09WYzy§fGFhQVdsJnmm1¦I5fpX Dumy=end 
+20110912 22:34:41 :1.66.97.84 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=3hOtO7R¦4HG3GkzAw¦c§XVzY8e Dumy=end 
+20110912 22:34:52 :1.66.97.84 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=W4YnuKtIZIEUZX5yAVBJ43¦ZyW Dumy=end 

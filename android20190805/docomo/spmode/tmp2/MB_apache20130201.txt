@@ -1,0 +1,30 @@
+20130201 05:02:42 :202.212.4.172 :SC=anetm_to04 sCptok=55245000012TAR4KsGkNE2KAiL292IkLOraapdvoicemusic Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20130201 05:02:42 :202.212.4.172 :SC=mymenu_to04 newif=1 suid=00012TAR4KsGkNE2KAiL292IkLOra
+20130201 05:03:44 :202.212.4.172 :SC=anetm_to05 sSpnm=20130201050242552450 sCptok= sSpsppr=55245000012TAR4KsGkNE2KAiL292IkLOraapdvoicemusic sSlcd=500116080627 sDate=2013-02-01 05:03:44 sType=USER sPric=100 sStkn=myvW0hdP+ROaIaUKHXqULy2vTDEPm9BtGh08vnDyPLgkyGPBFSePKYTh2ztPnp5fmV8zw8vcuQA= Dumy=end  
+20130201 05:03:44 :202.212.4.172 :SC=mymenu_to05 newif=1 suid=
+20130201 05:04:04 :49.97.55.11 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=myvW0hdP%2BROaIaUKHXqULy2vTDEPm9BtGh08vnDyPLgkyGPBFSePKYTh2ztPnp5fmV8zw8vcuQA%3D Dumy=end  
+20130201 05:04:04 :49.97.55.11 :SC=mymenu_to06 newif=1 suid=
+20130201 05:06:24 :202.212.4.172 :SC=anetm_to04 sCptok=95540100012TAR4KsGkNE2KAiL292IkLOraapdvoicemusic Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20130201 05:06:24 :202.212.4.172 :SC=mymenu_to04 newif=1 suid=00012TAR4KsGkNE2KAiL292IkLOra
+20130201 05:23:44 :202.212.4.172 :SC=anetm_to04 sCptok=95540100012TAR4KsGkNE2KAiL292IkLOraapdvoicemusic Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20130201 05:23:44 :202.212.4.172 :SC=mymenu_to04 newif=1 suid=00012TAR4KsGkNE2KAiL292IkLOra
+20130201 05:23:52 :49.97.55.11 :SC=anetm_to08 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20130201 05:23:52 :49.97.55.11 :SC=mymenu_to08 newif=1 suid=00012TAR4KsGkNE2KAiL292IkLOra
+20130201 05:24:40 :202.212.4.172 :SC=anetm_to04 sCptok=W5O26000012TAR4KsGkNE2KAiL292IkLOraapdvoicemusic Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20130201 05:24:40 :202.212.4.172 :SC=mymenu_to04 newif=1 suid=00012TAR4KsGkNE2KAiL292IkLOra
+20130201 05:24:49 :202.212.4.172 :SC=anetm_to05 sSpnm=20130201052440W5O260 sCptok= sSpsppr=W5O26000012TAR4KsGkNE2KAiL292IkLOraapdvoicemusic sSlcd=500116086803 sDate=2013-02-01 05:24:50 sType=USER sPric=100 sStkn=HRvdyZw2jYhsPkr1rtMXTe4WdNHiI/qLBJUBso3OwQ5c1X+jOl7FRYTh2ztPnp5fq6MPdSeVVc0= Dumy=end  
+20130201 05:24:49 :202.212.4.172 :SC=mymenu_to05 newif=1 suid=
+20130201 05:25:32 :49.97.55.11 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=HRvdyZw2jYhsPkr1rtMXTe4WdNHiI%2FqLBJUBso3OwQ5c1X%2BjOl7FRYTh2ztPnp5fq6MPdSeVVc0%3D Dumy=end  
+20130201 05:25:32 :49.97.55.11 :SC=mymenu_to06 newif=1 suid=
+20130201 05:25:54 :202.212.4.172 :SC=anetm_to04 sCptok=p5P10300012TAR4KsGkNE2KAiL292IkLOraapdvoicemusic Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20130201 05:25:54 :202.212.4.172 :SC=mymenu_to04 newif=1 suid=00012TAR4KsGkNE2KAiL292IkLOra
+20130201 11:43:36 :202.212.4.172 :SC=anetm_to04 sCptok=LBi55300012Sp2Lz7ayGeB8ho06lOZ1dOr6apdvoicemusic Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20130201 11:43:36 :202.212.4.172 :SC=mymenu_to04 newif=1 suid=00012Sp2Lz7ayGeB8ho06lOZ1dOr6
+20130201 19:03:01 :202.212.4.172 :SC=mymenu_to04 sCptok=qJ244800012UKs6PslREm29aMoCD2xtyOqgdelmymenugps Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20130201 19:03:10 :202.212.4.172 :SC=mymenu_to05 sSpnm= sCptok= sSpsppr=qJ244800012UKs6PslREm29aMoCD2xtyOqgdelmymenugps sSlcd=500022812468 sDate=2013-02-01 19:03:10 sType=USER3 sPric=0 sStkn=3V+0wDwQYKX/TIJ1TZmOZOzrdgItbhh72de9dvfiztZUHJNvecSBlo7Lvbo6D1OmtG0yJnpaa4w= Dumy=end  
+20130201 19:11:10 :49.96.230.67 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=rwXl0rkDSS81Ko¦B4XwzYV1guW Dumy=end 
+20130201 19:11:18 :202.212.4.172 :SC=anetm_to04 sCptok=AJB6JBreversiplus Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20130201 19:11:18 :202.212.4.172 :SC=anetm_to04 newif= suid=
+20130201 19:11:29 :49.96.230.67 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=rwXl0rkDSS81Ko¦B4XwzYV1guW Dumy=end 
+20130201 20:36:18 :150.70.172.240 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20130201 20:36:18 :150.70.172.240 :SC=anetm_to06 newif= suid=

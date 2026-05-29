@@ -1,0 +1,5 @@
+20140124 07:08:18 :202.212.4.172 :SC=mymenu_to04 sCptok=A7836600012TrOKVZ9ToX7vnCGCJzZJbOpmdelmymenuem Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20140124 07:08:31 :202.212.4.172 :SC=mymenu_to05 sSpnm= sCptok= sSpsppr=A7836600012TrOKVZ9ToX7vnCGCJzZJbOpmdelmymenuem sSlcd=200062367561 sDate=2014-01-24 07:08:29 sType=USER3 sPric=0 sStkn=hxcLdJef865bhE+b+BEPjtGDtGNYaqUMRnYomw64gC78OgwrgpvQ1QBbP/RvdyJ5g3cefOXnLeg= Dumy=end  
+20140124 07:08:35 :49.97.98.24 :SC=mymenu_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=hxcLdJef865bhE%2Bb%2BBEPjtGDtGNYaqUMRnYomw64gC78OgwrgpvQ1QBbP%2FRvdyJ5g3cefOXnLeg%3D Dumy=end  
+20140124 18:21:21 :202.212.4.172 :SC=anetm_to04 sCptok=HIL46800012S7QtWVj5y1HsjwAEdjeP4Onwapdmekurikko Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20140124 18:21:21 :202.212.4.172 :SC=mymenu_to04 newif=1 suid=00012S7QtWVj5y1HsjwAEdjeP4Onw

@@ -1,0 +1,13 @@
+20120108 13:17:01 :202.212.4.172 :SC=mymenu_to04 sCptok=hDG27900012ScjwIbZafPCwTlv4Eaex4On2regmymenugps Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20120108 13:18:02 :202.212.4.172 :SC=mymenu_to05 sSpnm=20120108131701hDG279 sCptok= sSpsppr=hDG27900012ScjwIbZafPCwTlv4Eaex4On2regmymenugps sSlcd=500019607177 sDate=2012-01-08 13:17:01 sType=USER12 sPric=0 sStkn=VXzaJLycFaQUAIBPSw4V3ZZly0jvs5RfEyK+H7XOp07E4COzneJk/51MxYcUHWbGwilVWfTG90Q= Dumy=end  
+20120108 13:18:07 :1.78.28.69 :SC=mymenu_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=VXzaJLycFaQUAIBPSw4V3ZZly0jvs5RfEyK%2BH7XOp07E4COzneJk%2F51MxYcUHWbGwilVWfTG90Q%3D Dumy=end  
+20120108 14:49:04 :49.98.14.46 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=F28BPuj¦7Lx7Ii8tINBKyH2asX Dumy=end 
+20120108 14:49:22 :202.212.4.172 :SC=anetm_to04 sCptok=4EocEmreversiplus Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20120108 14:49:22 :202.212.4.172 :SC=anetm_to04 newif= suid=
+20120108 14:50:11 :202.212.4.172 :SC=anetm_to05 sSpnm=201201081449224EocEm sCptok= sSpsppr=4EocEmreversiplus sSlcd=500019628258 sDate=2012-01-08 14:49:22 sType=USER sPric=110 sStkn=cHyMdtwRI3v5xF87AZlTR7fwbRuPzsV6UlrS4pwFV9vIr9OWjFLR4uthNMZR9vaMMn8O+EEOyPo= Dumy=end  
+20120108 14:50:11 :202.212.4.172 :SC=anetm_to05 newif= suid=
+20120108 14:50:17 :49.98.14.46 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=cHyMdtwRI3v5xF87AZlTR7fwbRuPzsV6UlrS4pwFV9vIr9OWjFLR4uthNMZR9vaMMn8O%2BEEOyPo%3D Dumy=end  
+20120108 14:50:17 :49.98.14.46 :SC=anetm_to06 newif= suid=
+20120108 19:04:18 :202.212.4.172 :SC=mymenu_to04 sCptok=0J451000012ScjwIbZafPCwTlv4Eaex4On2delmymenugps Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20120108 19:04:38 :202.212.4.172 :SC=mymenu_to05 sSpnm= sCptok= sSpsppr=0J451000012ScjwIbZafPCwTlv4Eaex4On2delmymenugps sSlcd=500019607177 sDate=2012-01-08 19:04:18 sType=USER3 sPric=0 sStkn=HqNVkTckyAd+6RF1TxqrCcOV6YWsH+aLXivWL9d45h833iyA9HRFlauw3WNaTeviAnIT56Y4phI= Dumy=end  
+20120108 19:04:43 :1.78.28.69 :SC=mymenu_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=HqNVkTckyAd%2B6RF1TxqrCcOV6YWsH%2BaLXivWL9d45h833iyA9HRFlauw3WNaTeviAnIT56Y4phI%3D Dumy=end  

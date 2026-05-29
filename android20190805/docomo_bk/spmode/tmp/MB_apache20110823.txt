@@ -1,0 +1,14 @@
+20110823 09:37:10 :1.66.100.29 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=uSrXPukVVQM3Ko¦Bvet5cSrQCb Dumy=end 
+20110823 09:37:58 :202.212.4.172 :SC=anetm_to04 sCptok=A9cL9bvoicemusic Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20110823 09:38:39 :202.212.4.172 :SC=anetm_to05 sSpnm=20110823093758A9cL9b sCptok= sSpsppr=A9cL9bvoicemusic sSlcd=500004889890 sDate=2011-08-23 09:37:58 sType=USER sPric=100 sStkn=4OgzUwCXbSNJ2QtMATZeijgBfJtL6KGhvg8Vgm8F9OWPE2INZlLCUSFPTfqDjIv0 Dumy=end  
+20110823 09:38:46 :1.66.100.29 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=4OgzUwCXbSNJ2QtMATZeijgBfJtL6KGhvg8Vgm8F9OWPE2INZlLCUSFPTfqDjIv0 Dumy=end  
+20110823 09:43:28 :1.66.100.29 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=uSrXPukVVQM3Ko¦Bvet5cS2a9e Dumy=end 
+20110823 12:20:34 :110.163.219.117 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=2u8EpBezOVT8E5Q¦CPELsBnTCa Dumy=end 
+20110823 13:13:43 :1.66.99.86 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=§SoPu4JKMXtYhPMjPERYD9mVBf Dumy=end 
+20110823 13:13:59 :202.212.4.172 :SC=anetm_to04 sCptok=iDDjDCgpsrecorderx Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20110823 13:14:25 :202.212.4.172 :SC=anetm_to05 sSpnm=20110823131359iDDjDC sCptok= sSpsppr=iDDjDCgpsrecorderx sSlcd=500004897608 sDate=2011-08-23 13:13:59 sType=USER sPric=110 sStkn=2DNHgaKoIesQMwBcevHnZ0L4+2SnbSXcdsMTrxRAJrb7Zf07G30SpoPosFLVq7c9 Dumy=end  
+20110823 13:14:55 :1.66.99.86 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=2DNHgaKoIesQMwBcevHnZ0L4%2B2SnbSXcdsMTrxRAJrb7Zf07G30SpoPosFLVq7c9 Dumy=end  
+20110823 13:20:50 :1.66.99.86 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=§SoPu4JKMXtYhPMjPERYD9mVBf Dumy=end 
+20110823 23:25:46 :183.74.2.186 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=Gn1wXrWkVsszsMB7zaxyZTyY9c Dumy=end 
+20110823 23:26:11 :202.212.4.172 :SC=anetm_to04 sCptok=lNPfNNgpsrecorderx Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20110823 23:26:46 :183.74.2.186 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=Gn1wXrWkVsszsMB7zaxyZTyY9c Dumy=end 

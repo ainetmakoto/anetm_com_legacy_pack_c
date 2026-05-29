@@ -1,0 +1,18 @@
+20120914 05:04:17 :150.70.75.161 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20120914 05:04:17 :150.70.75.161 :SC=anetm_to06 newif= suid=
+20120914 05:54:34 :150.70.172.239 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20120914 05:54:34 :150.70.172.239 :SC=anetm_to06 newif= suid=
+20120914 08:28:42 :202.212.4.172 :SC=mymenu_to04 sCptok=W8S23500012SaM8bqPG5u2UnKtxD7VRrOmYregmymenugps Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20120914 08:31:30 :202.212.4.172 :SC=mymenu_to04 sCptok=W8S23500012SaM8bqPG5u2UnKtxD7VRrOmYregmymenugps Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20120914 14:18:20 :1.78.34.50 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=hm8zAVqJu669D6R§AVBJ26eNAe Dumy=end 
+20120914 15:50:39 :150.70.172.239 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20120914 15:50:39 :150.70.172.239 :SC=anetm_to06 newif= suid=
+20120914 16:53:07 :150.70.75.161 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20120914 16:53:07 :150.70.75.161 :SC=anetm_to06 newif= suid=
+20120914 21:06:43 :202.212.4.172 :SC=mymenu_to04 sCptok=aL617200012Tr7vKfItHD5uR3DJpixXjOomregmymenugame Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20120914 21:07:24 :202.212.4.172 :SC=mymenu_to05 sSpnm=20120914210643aL6172 sCptok= sSpsppr=aL617200012Tr7vKfItHD5uR3DJpixXjOomregmymenugame sSlcd=500073930298 sDate=2012-09-14 21:07:25 sType=USER12 sPric=0 sStkn=OOET5ktFLEsNRNP1zLIRWFW5iWlSqGotKR6sOk3eGwuSC+5smZ3XYo1Rf6JTCEuSCmnLgJRQke8= Dumy=end  
+20120914 21:07:27 :49.96.38.128 :SC=mymenu_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=OOET5ktFLEsNRNP1zLIRWFW5iWlSqGotKR6sOk3eGwuSC%2B5smZ3XYo1Rf6JTCEuSCmnLgJRQke8%3D Dumy=end  
+20120914 21:08:44 :49.96.38.128 :SC=mymenu_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=OOET5ktFLEsNRNP1zLIRWFW5iWlSqGotKR6sOk3eGwuSC%2B5smZ3XYo1Rf6JTCEuSCmnLgJRQke8%3D Dumy=end  
+20120914 22:33:02 :202.212.4.172 :SC=mymenu_to04 sCptok=qMW55200012T4F3Jkwhmz0p4QWD0mJInOpyregmymenugame Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20120914 23:37:20 :150.70.172.232 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20120914 23:37:20 :150.70.172.232 :SC=anetm_to06 newif= suid=

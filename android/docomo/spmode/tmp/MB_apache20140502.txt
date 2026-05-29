@@ -1,0 +1,12 @@
+20140502 08:12:02 :202.212.4.172 :SC=anetm_to04 sCptok=w8B51500012UFZYuMZ7NxIoQOvckECpnOoMapdgpsrecorderx Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20140502 08:12:02 :202.212.4.172 :SC=mymenu_to04 newif=1 suid=00012UFZYuMZ7NxIoQOvckECpnOoM
+20140502 08:12:49 :202.212.4.172 :SC=anetm_to04 sCptok=L8C15700012UFZYuMZ7NxIoQOvckECpnOoMapdgpsrecorderx Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20140502 08:12:49 :202.212.4.172 :SC=mymenu_to04 newif=1 suid=00012UFZYuMZ7NxIoQOvckECpnOoM
+20140502 08:13:15 :202.212.4.172 :SC=anetm_to05 sSpnm=20140502081249L8C157 sCptok= sSpsppr=L8C15700012UFZYuMZ7NxIoQOvckECpnOoMapdgpsrecorderx sSlcd=400431176270 sDate=2014-05-02 08:13:14 sType=USER sPric=110 sStkn=NgFCuM6imqwawEt/StjaTb39Zqmq+Qzkjz0kL3iV3fwhX2042C5KM+R7xd7TN+q245bcuIt7JmU= Dumy=end  
+20140502 08:13:15 :202.212.4.172 :SC=mymenu_to05 newif=1 suid=
+20140502 08:13:22 :49.97.98.126 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=NgFCuM6imqwawEt%2FStjaTb39Zqmq%2BQzkjz0kL3iV3fwhX2042C5KM%2BR7xd7TN%2Bq245bcuIt7JmU%3D Dumy=end  
+20140502 08:13:22 :49.97.98.126 :SC=mymenu_to06 newif=1 suid=
+20140502 09:42:05 :202.212.4.172 :SC=mymenu_to04 sCptok=r9g55100012TQUYeGPxJOIj073FNmnJWOmAregmymenugps Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20140502 09:44:08 :202.212.4.172 :SC=mymenu_to05 sSpnm=20140502094205r9g551 sCptok= sSpsppr=r9g55100012TQUYeGPxJOIj073FNmnJWOmAregmymenugps sSlcd=200095364634 sDate=2014-05-02 09:44:07 sType=USER12 sPric=0 sStkn=f8bHFiblOnFi1++jOeIcEUPgllOJNQg2WWFt09UW9k2NYj192AMPtUg7N+8GV3Ipn0E3no9YbMw= Dumy=end  
+20140502 09:44:16 :49.98.75.161 :SC=mymenu_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=f8bHFiblOnFi1%2B%2BjOeIcEUPgllOJNQg2WWFt09UW9k2NYj192AMPtUg7N%2B8GV3Ipn0E3no9YbMw%3D Dumy=end  
+20140502 09:44:31 :49.98.75.161 :SC=mymenu_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=f8bHFiblOnFi1%2B%2BjOeIcEUPgllOJNQg2WWFt09UW9k2NYj192AMPtUg7N%2B8GV3Ipn0E3no9YbMw%3D Dumy=end  

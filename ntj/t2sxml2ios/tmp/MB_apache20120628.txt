@@ -1,0 +1,249 @@
+20120628 15:05:59 :180.24.149.251 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum =  
+usernum =  
+token =  
+----------------------------------------- 
+20120628 15:05:59 :180.24.149.251 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = t2sid001 
+usernum =  
+token =  
+----------------------------------------- 
+20120628 15:06:00 :180.24.149.251 :SC=iosdevicetorkn 
+----------------------------------------- 
+SC = iosdevicetorkn 
+servicenum = 1 
+devicenum = t2sid001 
+usernum =  
+token =  
+iosdevicetorkn = bb0b64b77ebcac2092f6fe644d4db04e39d577c9228cf2187d8f87877aff8234 
+----------------------------------------- 
+20120628 15:06:59 :180.24.149.251 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = t2sid001 
+usernum =  
+token =  
+----------------------------------------- 
+20120628 15:08:59 :180.24.149.251 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = t2sid001 
+usernum =  
+token =  
+----------------------------------------- 
+20120628 15:10:59 :180.24.149.251 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = t2sid001 
+usernum =  
+token =  
+----------------------------------------- 
+20120628 15:12:59 :180.24.149.251 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = t2sid001 
+usernum =  
+token =  
+----------------------------------------- 
+20120628 15:14:59 :180.24.149.251 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = t2sid001 
+usernum =  
+token =  
+----------------------------------------- 
+20120628 15:16:59 :180.24.149.251 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = t2sid001 
+usernum =  
+token =  
+----------------------------------------- 
+20120628 15:18:59 :180.24.149.251 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = t2sid001 
+usernum =  
+token =  
+----------------------------------------- 
+20120628 15:20:59 :180.24.149.251 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = t2sid001 
+usernum =  
+token =  
+----------------------------------------- 
+20120628 15:22:59 :180.24.149.251 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = t2sid001 
+usernum =  
+token =  
+----------------------------------------- 
+20120628 15:24:59 :180.24.149.251 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = t2sid001 
+usernum =  
+token =  
+----------------------------------------- 
+20120628 15:26:59 :180.24.149.251 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = t2sid001 
+usernum =  
+token =  
+----------------------------------------- 
+20120628 15:28:59 :180.24.149.251 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = t2sid001 
+usernum =  
+token =  
+----------------------------------------- 
+20120628 15:30:59 :180.24.149.251 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = t2sid001 
+usernum =  
+token =  
+----------------------------------------- 
+20120628 15:32:59 :180.24.149.251 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = t2sid001 
+usernum =  
+token =  
+----------------------------------------- 
+20120628 15:34:59 :180.24.149.251 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = t2sid001 
+usernum =  
+token =  
+----------------------------------------- 
+20120628 15:36:59 :180.24.149.251 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = t2sid001 
+usernum =  
+token =  
+----------------------------------------- 
+20120628 15:38:59 :180.24.149.251 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = t2sid001 
+usernum =  
+token =  
+----------------------------------------- 
+20120628 15:40:59 :180.24.149.251 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = t2sid001 
+usernum =  
+token =  
+----------------------------------------- 
+20120628 15:42:59 :180.24.149.251 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = t2sid001 
+usernum =  
+token =  
+----------------------------------------- 
+20120628 15:44:59 :180.24.149.251 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = t2sid001 
+usernum =  
+token =  
+----------------------------------------- 
+20120628 15:46:59 :180.24.149.251 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = t2sid001 
+usernum =  
+token =  
+----------------------------------------- 
+20120628 15:48:59 :180.24.149.251 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = t2sid001 
+usernum =  
+token =  
+----------------------------------------- 
+20120628 15:50:59 :180.24.149.251 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = t2sid001 
+usernum =  
+token =  
+----------------------------------------- 
+20120628 15:52:59 :180.24.149.251 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = t2sid001 
+usernum =  
+token =  
+----------------------------------------- 
+20120628 15:54:59 :180.24.149.251 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = t2sid001 
+usernum =  
+token =  
+----------------------------------------- 
+20120628 15:56:59 :180.24.149.251 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = t2sid001 
+usernum =  
+token =  
+----------------------------------------- 
+20120628 15:58:59 :180.24.149.251 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = t2sid001 
+usernum =  
+token =  
+----------------------------------------- 
+20120628 16:00:59 :180.24.149.251 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = t2sid001 
+usernum =  
+token =  
+----------------------------------------- 

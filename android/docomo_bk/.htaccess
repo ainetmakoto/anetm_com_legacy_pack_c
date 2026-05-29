@@ -1,0 +1,4 @@
+
+Redirect permanent /android/docomo/index.html https://www.anetm.com/android/docomo/index.php
+Redirect permanent /android/docomo/index.htm https://www.anetm.com/android/docomo/index.php
+

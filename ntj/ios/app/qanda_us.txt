@@ -1,0 +1,119 @@
+件名：「構成プロファイルに署名する」を選択して、署名をしたい。
+
+こんにちは。有難う。
+
+私は、Macを使っている。
+
+iPhone 構成ユーティリティ で、書き出す時に、「構成プロファイルに署名する」が表示されているが、
+選択が出来ない。
+
+ディセーブルになっている。
+
+「構成プロファイルに署名する」を選択して、署名をしたい。
+
+私は、この問題に遭遇して、困っています。
+
+だれか、助けて欲しい。
+
+Mac OS 10.7.4
+iPhone 構成ユーティリティ 3.5
+
+
+件名：構成プロファイルでチェックインが３回発生する。
+
+こんにちは。有難う。
+
+私は、Macを使っている。
+
+iPhone 構成ユーティリティ で、「資格情報」、「モバイルデバイス管理」の構成プロファイルを一つにまとめて構成プロファイルを作成した。
+
+一つにまとめられた構成プロファイルをiOS端末へインストールすると、１回のチェックインが連続して発生している。
+
+これは、問題ない。
+
+だが、これに「パスコード」を加えると、問題が発生した。
+
+iPhone 構成ユーティリティ で、「パスコード」、「資格情報」、「モバイルデバイス管理」の構成プロファイルを一つにまとめて構成プロファイルを作成した。
+
+一つにまとめられた構成プロファイルをiOS端末へインストールすると、３回のチェックインが連続して発生している。
+
+これはどういうことなのか、誰か教えて欲しい。
+
+
+
+
+Subject:
+
+I would like to sign by choosing "a composition profile is signed." 
+
+
+Body:
+
+Hello. 
+Thank you.
+
+I am using Mac.
+
+iPhone composition utility   When writing out, it indicates "it signs a composition profile", but selection is impossible.
+
+
+It is disabled.
+
+
+I would like to sign by choosing "a composition profile is signed." 
+I am encountered and troubled by this problem. 
+
+I want you to help someone.
+
+
+Mac OS 10.7.4
+
+
+iPhone composition utility 3.5 
+
+
+
+Subject:
+
+Check-in occurs 3 times in a composition profile. 
+
+
+
+Body:
+
+Hello.
+
+Thank you. 
+
+I am using Mac.
+
+iPhone composition utility
+The composition profile of
+"qualification information" and "mobile device management" was summarized to one
+,and the composition profile was created. 
+
+If the composition profile summarized to one is installed in an iOS terminal,
+one check-in will have occurred continuously.
+
+
+This is satisfactory.
+
+
+But, when the "path code" was added to this, the problem occurred.
+
+
+iPhone composition utility 
+The composition profile of a "path code",
+"qualification information",
+and "mobile device management" was summarized to one,
+and the composition profile was created.
+
+
+If the composition profile summarized to one is installed in an iOS terminal,
+three check-in will have occurred continuously.
+
+
+I want someone to teach what kind of thing this is. 
+
+
+

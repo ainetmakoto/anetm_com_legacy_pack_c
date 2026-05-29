@@ -1,0 +1,6 @@
+order deny,allow
+deny from all
+
+## DoCoMo Kessai Server
+allow from 202.212.4.172
+ErrorDocument 403 /android/err403.html

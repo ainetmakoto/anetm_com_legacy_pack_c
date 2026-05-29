@@ -1,0 +1,40 @@
+20120420 16:03:35 :114.179.106.39 :SC=login 
+----------------------------------------- 
+SC = login 
+userid = っっっっb 
+pass = nmmmm 
+servicenum = selfservicenum 
+devicenum = selfdevicenum 
+----------------------------------------- 
+20120420 16:30:10 :114.179.106.39 :SC=login 
+----------------------------------------- 
+SC = login 
+userid = s-matsuzaki 
+pass = aa 
+servicenum = selfservicenum 
+devicenum = selfdevicenum 
+----------------------------------------- 
+20120420 16:30:12 :114.179.106.39 :SC=login 
+----------------------------------------- 
+SC = login 
+userid = s-matsuzaki 
+pass = aa 
+servicenum = selfservicenum 
+devicenum = selfdevicenum 
+----------------------------------------- 
+20120420 16:30:19 :114.179.106.39 :SC=login 
+----------------------------------------- 
+SC = login 
+userid = aaa 
+pass = aa 
+servicenum = selfservicenum 
+devicenum = selfdevicenum 
+----------------------------------------- 
+20120420 16:30:25 :114.179.106.39 :SC=login 
+----------------------------------------- 
+SC = login 
+userid = Saab 
+pass = test 
+servicenum = selfservicenum 
+devicenum = selfdevicenum 
+----------------------------------------- 

@@ -1,0 +1,16 @@
+20120524 02:22:21 :1.75.236.83 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=nHEwbiuaJAiQQapO¦btuYWEkrY Dumy=end 
+20120524 02:22:51 :202.212.4.172 :SC=anetm_to04 sCptok=L2MW2Kgpsrecorderx Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20120524 02:22:51 :202.212.4.172 :SC=anetm_to04 newif= suid=
+20120524 02:23:33 :1.75.236.83 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=nHEwbiuaJAiQQapO¦btuYWEkrY Dumy=end 
+20120524 02:24:48 :202.212.4.172 :SC=mymenu_to04 sCptok=V2O39200012Tf3STraK8b1DBrlS0Q6omOmsregmymenugps Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20120524 02:25:21 :202.212.4.172 :SC=mymenu_to05 sSpnm=20120524022448V2O392 sCptok= sSpsppr=V2O39200012Tf3STraK8b1DBrlS0Q6omOmsregmymenugps sSlcd=500045487906 sDate=2012-05-24 02:24:48 sType=USER12 sPric=0 sStkn=xsAVSXzA43kZ23CjTAAKDNXU4aHCzwzbu4Jjkti6w/lv+niaGedf44nDU4FADHKNgaVFtVmzbzg= Dumy=end  
+20120524 02:25:32 :1.75.236.83 :SC=mymenu_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=xsAVSXzA43kZ23CjTAAKDNXU4aHCzwzbu4Jjkti6w%2Flv%2BniaGedf44nDU4FADHKNgaVFtVmzbzg%3D Dumy=end  
+20120524 02:27:29 :1.75.236.83 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=3OZSsKN4w4H2Ii8tINFM72gOAf Dumy=end 
+20120524 02:29:00 :1.75.236.83 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=3OZSsKN4w4H2Ii8tINFM72gOAf Dumy=end 
+20120524 02:29:17 :202.212.4.172 :SC=anetm_to04 sCptok=T2Rn2Qgpsrecorderx Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20120524 02:29:17 :202.212.4.172 :SC=anetm_to04 newif= suid=
+20120524 02:29:32 :202.212.4.172 :SC=anetm_to05 sSpnm=20120524022917T2Rn2Q sCptok= sSpsppr=T2Rn2Qgpsrecorderx sSlcd=500045488244 sDate=2012-05-24 02:29:17 sType=USER sPric=110 sStkn=MGoxWtF6XpIgu2n2UQYQsNy4RFMBb7wI2lZGx93qIOhgU6wkW02/NonDU4FADHKNh2w1ltNlLjk= Dumy=end  
+20120524 02:29:32 :202.212.4.172 :SC=anetm_to05 newif= suid=
+20120524 02:29:40 :1.75.236.83 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=MGoxWtF6XpIgu2n2UQYQsNy4RFMBb7wI2lZGx93qIOhgU6wkW02%2FNonDU4FADHKNh2w1ltNlLjk%3D Dumy=end  
+20120524 02:29:40 :1.75.236.83 :SC=anetm_to06 newif= suid=
+20120524 23:58:01 :1.78.8.10 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=Idk8rH7KuYoxtLAvGLDOyK0bsX Dumy=end 

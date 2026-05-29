@@ -1,0 +1,77 @@
+// 取得ファイルサイズを取得 
+    long maxSize = [response expectedContentLength]; 
+    
+    // 空き容量を調べる 
+    NSError *error; 
+    NSFileManager *fm = [NSFileManager defaultManager]; 
+    NSDictionary *dict = [fm attributesOfFileSystemForPath:@"/" error:&error]; 
+    long freeSize = [[dict objectForKey:NSFileSystemFreeSize] longValue]; 
+    if(maxSize >= freeSize) { 
+         
+        // 通信停止 
+        [self stop];
+        return;
+    }
+
+
+www.anetm.com/ntj/t2sxml2ios/setumei/file03.JPG
+2012-10-16 11:40:17.798 T2Project[13995:707] DownloadStart:dirpath /var/mobile/Applications/C492460E-5DC3-440D-9C59-52F96028B7AE/Documents/t2s/mainapp/1/cont/0001/image
+2012-10-16 11:40:17.939 T2Project[13995:707] maxSize = 5326
+2012-10-16 11:40:17.942 T2Project[13995:707] freeSize = 321470464
+2012-10-16 11:40:17.950 T2Project[13995:707] download:(URLDownload *)length 5326
+
+
+2012-10-16 11:55:45.794 T2Project[14032:707] File size: 236503040
+2012-10-16 11:55:45.797 T2Project[14032:707] space: 36917248
+2012-10-16 11:55:45.799 T2Project[14032:707] maxSize = 5326
+2012-10-16 11:55:45.801 T2Project[14032:707] freeSize = 3914176
+
+
+
+
+
+    NSDictionary *fsAttr = [[NSFileManager defaultManager] fileSystemAttributesAtPath:NSHomeDirectory()];
+    
+    unsigned long long freeSpace = [[fsAttr objectForKey:NSFileSystemFreeSize] unsignedLongLongValue];
+    
+    NSLog(@"%llu BYTE", freeSpace); //バイト
+    NSLog(@"%f KB", freeSpace / 1024.0); //
+    NSLog(@"%f MB", freeSpace / (1024.0*1024.0)); //
+    NSLog(@"%f GB", freeSpace / (1024.0*1024.0*1024.0)); //
+    NSLog(@"%f GB", freeSpace / 1073741824.0); //
+    
+
+2012-10-16 12:26:12.296 T2Project[14583:707] 8620302336 BYTE
+2012-10-16 12:26:12.298 T2Project[14583:707] 8418264.000000 KB
+2012-10-16 12:26:12.300 T2Project[14583:707] 8220.960938 MB
+2012-10-16 12:26:12.302 T2Project[14583:707] 8.028282 GB
+2012-10-16 12:26:12.303 T2Project[14583:707] 8.028282 GB
+
+
+
+
+
+
+
+    unsigned long long freeSpace = 1000002;
+    long filesize = 1000000;
+    while (true) {
+        filesize++;
+        if (freeSpace < filesize){
+            NSLog(@"if (freeSpace > filesize) ");
+            NSLog(@"%llu BYTE", freeSpace); //バイト
+            NSLog(@"%lu",filesize);
+            break;
+        }
+        NSLog(@"%llu BYTE", freeSpace); //バイト
+        NSLog(@"%lu",filesize);
+    }
+
+
+2012-10-16 14:13:01.699 T2Project[14982:707] 1000002 BYTE
+2012-10-16 14:13:01.702 T2Project[14982:707] 1000001
+2012-10-16 14:13:01.705 T2Project[14982:707] 1000002 BYTE
+2012-10-16 14:13:01.708 T2Project[14982:707] 1000002
+2012-10-16 14:13:01.711 T2Project[14982:707] if (freeSpace > filesize) 
+2012-10-16 14:13:01.712 T2Project[14982:707] 1000002 BYTE
+2012-10-16 14:13:01.715 T2Project[14982:707] 1000003

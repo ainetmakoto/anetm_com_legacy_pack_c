@@ -1,0 +1,11 @@
+20131201 09:38:29 :202.212.4.172 :SC=mymenu_to04 sCptok=79d41200012Sl4MFtqPTP0WKOKVThKzBOqiregmymenugame Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20131201 09:39:34 :202.212.4.172 :SC=mymenu_to05 sSpnm=2013120109382979d412 sCptok= sSpsppr=79d41200012Sl4MFtqPTP0WKOKVThKzBOqiregmymenugame sSlcd=200066519588 sDate=2013-12-01 09:39:33 sType=USER12 sPric=0 sStkn=5LqzLm1ubVEY55xU52OuHBlZY49sTsy9x13v7zdvCdGf8VCIS2NnU5CJj+NtNTga8rxGEG7wFG0= Dumy=end  
+20131201 09:39:42 :49.98.155.217 :SC=mymenu_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=5LqzLm1ubVEY55xU52OuHBlZY49sTsy9x13v7zdvCdGf8VCIS2NnU5CJj%2BNtNTga8rxGEG7wFG0%3D Dumy=end  
+20131201 09:41:57 :202.212.4.172 :SC=anetm_to04 sCptok=k9f38000012Sl4MFtqPTP0WKOKVThKzBOqiapdmissionshot Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20131201 09:41:57 :202.212.4.172 :SC=mymenu_to04 newif=1 suid=00012Sl4MFtqPTP0WKOKVThKzBOqi
+20131201 09:42:23 :49.98.155.217 :SC=mymenu_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=5LqzLm1ubVEY55xU52OuHBlZY49sTsy9x13v7zdvCdGf8VCIS2NnU5CJj%2BNtNTga8rxGEG7wFG0%3D Dumy=end  
+20131201 09:48:48 :202.212.4.172 :SC=mymenu_to04 sCptok=f9n47300012Sl4MFtqPTP0WKOKVThKzBOqidelmymenugame Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20131201 09:49:13 :202.212.4.172 :SC=mymenu_to05 sSpnm= sCptok= sSpsppr=f9n47300012Sl4MFtqPTP0WKOKVThKzBOqidelmymenugame sSlcd=200066519588 sDate=2013-12-01 09:49:12 sType=USER3 sPric=0 sStkn=O2BfcMjq9cpurK04SfPu82lHpe4d85gZx13v7zdvCdG1rHbqJuIP7pCJj+NtNTgaaBiPoBEXbq0= Dumy=end  
+20131201 09:49:21 :49.98.155.217 :SC=mymenu_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=O2BfcMjq9cpurK04SfPu82lHpe4d85gZx13v7zdvCdG1rHbqJuIP7pCJj%2BNtNTgaaBiPoBEXbq0%3D Dumy=end  
+20131201 20:53:10 :202.212.4.172 :SC=anetm_to04 sCptok=jKq20200012Svl0YDjTqs26dUvXyUUbIOoUapdvoicemusic Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20131201 20:53:10 :202.212.4.172 :SC=mymenu_to04 newif=1 suid=00012Svl0YDjTqs26dUvXyUUbIOoU

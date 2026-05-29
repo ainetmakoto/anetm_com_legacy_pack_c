@@ -1,0 +1,14 @@
+20110901 03:04:48 :49.98.8.51 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=xJ755jzpKkgtsMB7za9IvLqSFe Dumy=end 
+20110901 07:38:47 :1.66.98.140 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=gsktIeVOJcnaiW4xFSAJwO8l9c Dumy=end 
+20110901 07:39:23 :1.66.98.140 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=6RFBFsPkdKAUS§kR¦b8HuM6brY Dumy=end 
+20110901 07:39:32 :202.212.4.172 :SC=anetm_to04 sCptok=N7eA7egpsrecorderx Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20110901 12:25:43 :110.163.222.230 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=2u8EpBezOVT8EulSaxfiHeMsmZ Dumy=end 
+20110901 12:26:41 :110.163.222.230 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=2u8EpBezOVT8EulSaxfiHeMsmZ Dumy=end 
+20110901 17:32:26 :49.98.16.207 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=Cz1S§AikOxpxpHErHMKTyHqPEb Dumy=end 
+20110901 17:32:41 :49.98.16.207 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=Cz1S§AikOxpxpHErHMKTyHqPEb Dumy=end 
+20110901 17:32:51 :202.212.4.172 :SC=anetm_to04 sCptok=QHW9HWgpsrecorderx Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20110901 17:33:12 :202.212.4.172 :SC=anetm_to05 sSpnm=20110901173251QHW9HW sCptok= sSpsppr=QHW9HWgpsrecorderx sSlcd=500005481572 sDate=2011-09-01 17:32:51 sType=USER sPric=110 sStkn=mDXLcapGh0+ZnblOcltkUIK7GIkKiAcZRchR1QwoX6gJ9XShsRsWfzz7RnLAAzhz Dumy=end  
+20110901 17:33:20 :49.98.16.207 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=mDXLcapGh0%2BZnblOcltkUIK7GIkKiAcZRchR1QwoX6gJ9XShsRsWfzz7RnLAAzhz Dumy=end  
+20110901 17:33:59 :49.98.16.207 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=Cz1S§AikOxpxpHErHMKTyHqPEb Dumy=end 
+20110901 18:24:09 :1.72.1.126 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=¦3fhpLQzmjuSVdsJnmmpWTrPCb Dumy=end 
+20110901 18:24:29 :202.212.4.172 :SC=anetm_to04 sCptok=9IOAINmekurikko Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  

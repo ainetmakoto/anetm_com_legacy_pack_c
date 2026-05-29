@@ -1,0 +1,105 @@
+20120625 13:11:43 :180.24.140.58 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum =  
+usernum =  
+token =  
+----------------------------------------- 
+20120625 13:11:44 :180.24.140.58 :SC=gettanid 
+----------------------------------------- 
+SC = gettanid 
+osname = iOS 
+----------------------------------------- 
+20120625 13:11:44 :180.24.140.58 :SC=iosdevicetorkn 
+----------------------------------------- 
+SC = iosdevicetorkn 
+servicenum = 1 
+devicenum =  
+usernum =  
+token =  
+iosdevicetorkn = bb0b64b77ebcac2092f6fe644d4db04e39d577c9228cf2187d8f87877aff8234 
+----------------------------------------- 
+20120625 13:11:44 :180.24.140.58 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = t2sid001 
+usernum =  
+token =  
+----------------------------------------- 
+20120625 13:13:06 :180.24.140.58 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = t2sid001 
+usernum =  
+token =  
+----------------------------------------- 
+20120625 13:13:06 :180.24.140.58 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = t2sid001 
+usernum =  
+token =  
+----------------------------------------- 
+20120625 13:13:06 :180.24.140.58 :SC=iosdevicetorkn 
+----------------------------------------- 
+SC = iosdevicetorkn 
+servicenum = 1 
+devicenum = t2sid001 
+usernum =  
+token =  
+iosdevicetorkn = bb0b64b77ebcac2092f6fe644d4db04e39d577c9228cf2187d8f87877aff8234 
+----------------------------------------- 
+20120625 13:13:31 :180.24.140.58 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = t2sid001 
+usernum =  
+token =  
+----------------------------------------- 
+20120625 13:13:31 :180.24.140.58 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = t2sid001 
+usernum =  
+token =  
+----------------------------------------- 
+20120625 13:13:31 :180.24.140.58 :SC=iosdevicetorkn 
+----------------------------------------- 
+SC = iosdevicetorkn 
+servicenum = 1 
+devicenum = t2sid001 
+usernum =  
+token =  
+iosdevicetorkn = bb0b64b77ebcac2092f6fe644d4db04e39d577c9228cf2187d8f87877aff8234 
+----------------------------------------- 
+20120625 13:13:55 :180.24.140.58 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum =  
+usernum =  
+token =  
+----------------------------------------- 
+20120625 13:13:56 :180.24.140.58 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = t2sid001 
+usernum =  
+token =  
+----------------------------------------- 
+20120625 13:13:56 :180.24.140.58 :SC=iosdevicetorkn 
+----------------------------------------- 
+SC = iosdevicetorkn 
+servicenum = 1 
+devicenum = t2sid001 
+usernum =  
+token =  
+iosdevicetorkn = bb0b64b77ebcac2092f6fe644d4db04e39d577c9228cf2187d8f87877aff8234 
+----------------------------------------- 

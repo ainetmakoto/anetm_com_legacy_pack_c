@@ -1,0 +1,1100 @@
+20121016 11:31:32 :180.24.151.142 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum =  
+usernum =  
+token =  
+----------------------------------------- 
+20121016 11:31:33 :180.24.151.142 :SC=gettanid 
+----------------------------------------- 
+SC = gettanid 
+osname = iOS 
+----------------------------------------- 
+20121016 11:31:33 :180.24.151.142 :SC=iosdevicetorkn 
+----------------------------------------- 
+SC = iosdevicetorkn 
+servicenum = 1 
+devicenum =  
+usernum =  
+token =  
+iosdevicetorkn = bb0b64b77ebcac2092f6fe644d4db04e39d577c9228cf2187d8f87877aff8234 
+----------------------------------------- 
+20121016 11:31:33 :180.24.151.142 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum =  
+token =  
+----------------------------------------- 
+20121016 11:31:47 :180.24.151.142 :SC=login 
+----------------------------------------- 
+SC = login 
+userid = isi 
+pass = isipass 
+servicenum = selfservicenum 
+devicenum = selfdevicenum 
+----------------------------------------- 
+20121016 11:31:47 :180.24.151.142 :SC=appgetlist 
+----------------------------------------- 
+SC = appgetlist 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum = 0001 
+token = user20120217140400_5 
+lang = jp 
+kind = 1 
+----------------------------------------- 
+20121016 11:31:55 :180.24.151.142 :SC=filegetlist 
+----------------------------------------- 
+SC = filegetlist 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum = 0001 
+token = user20120217140400_5 
+lang = jp 
+kind = 2 
+----------------------------------------- 
+20121016 11:31:59 :180.24.151.142 :SC=explanationdownload 
+----------------------------------------- 
+SC = explanationdownload 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum = 0001 
+token = user20120217140400_5 
+contentnum = 003 
+lang = jp 
+----------------------------------------- 
+20121016 11:32:07 :180.24.151.142 :SC=filegetdownload 
+----------------------------------------- 
+SC = filegetdownload 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum = 0001 
+token = user20120217140400_5 
+contentnum = 003 
+----------------------------------------- 
+20121016 11:32:32 :180.24.151.142 :SC=msggetlist 
+----------------------------------------- 
+SC = msggetlist 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum = 0001 
+token = user20120217140400_5 
+lang = jp 
+----------------------------------------- 
+20121016 11:32:32 :180.24.151.142 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum = 0001 
+token = user20120217140400_5 
+----------------------------------------- 
+20121016 11:36:43 :180.24.151.142 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum =  
+token =  
+----------------------------------------- 
+20121016 11:36:44 :180.24.151.142 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum =  
+token =  
+----------------------------------------- 
+20121016 11:36:44 :180.24.151.142 :SC=iosdevicetorkn 
+----------------------------------------- 
+SC = iosdevicetorkn 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum = 0001 
+token = user20120217140400_5 
+iosdevicetorkn = bb0b64b77ebcac2092f6fe644d4db04e39d577c9228cf2187d8f87877aff8234 
+----------------------------------------- 
+20121016 11:36:50 :180.24.151.142 :SC=filegetlist 
+----------------------------------------- 
+SC = filegetlist 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum = 0001 
+token = user20120217140400_5 
+lang = jp 
+kind = 2 
+----------------------------------------- 
+20121016 11:36:51 :180.24.151.142 :SC=explanationdownload 
+----------------------------------------- 
+SC = explanationdownload 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum = 0001 
+token = user20120217140400_5 
+contentnum = 003 
+lang = jp 
+----------------------------------------- 
+20121016 11:36:53 :180.24.151.142 :SC=filegetdownload 
+----------------------------------------- 
+SC = filegetdownload 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum = 0001 
+token = user20120217140400_5 
+contentnum = 003 
+----------------------------------------- 
+20121016 11:40:10 :180.24.151.142 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum =  
+token =  
+----------------------------------------- 
+20121016 11:40:10 :180.24.151.142 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum =  
+token =  
+----------------------------------------- 
+20121016 11:40:10 :180.24.151.142 :SC=iosdevicetorkn 
+----------------------------------------- 
+SC = iosdevicetorkn 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum = 0001 
+token = user20120217140400_5 
+iosdevicetorkn = bb0b64b77ebcac2092f6fe644d4db04e39d577c9228cf2187d8f87877aff8234 
+----------------------------------------- 
+20121016 11:40:14 :180.24.151.142 :SC=filegetlist 
+----------------------------------------- 
+SC = filegetlist 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum = 0001 
+token = user20120217140400_5 
+lang = jp 
+kind = 2 
+----------------------------------------- 
+20121016 11:40:15 :180.24.151.142 :SC=explanationdownload 
+----------------------------------------- 
+SC = explanationdownload 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum = 0001 
+token = user20120217140400_5 
+contentnum = 003 
+lang = jp 
+----------------------------------------- 
+20121016 11:40:16 :180.24.151.142 :SC=filegetdownload 
+----------------------------------------- 
+SC = filegetdownload 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum = 0001 
+token = user20120217140400_5 
+contentnum = 003 
+----------------------------------------- 
+20121016 11:41:10 :180.24.151.142 :SC=msggetlist 
+----------------------------------------- 
+SC = msggetlist 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum = 0001 
+token = user20120217140400_5 
+lang = jp 
+----------------------------------------- 
+20121016 11:41:10 :180.24.151.142 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum = 0001 
+token = user20120217140400_5 
+----------------------------------------- 
+20121016 11:43:10 :180.24.151.142 :SC=msggetlist 
+----------------------------------------- 
+SC = msggetlist 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum = 0001 
+token = user20120217140400_5 
+lang = jp 
+----------------------------------------- 
+20121016 11:43:10 :180.24.151.142 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum = 0001 
+token = user20120217140400_5 
+----------------------------------------- 
+20121016 11:45:10 :180.24.151.142 :SC=msggetlist 
+----------------------------------------- 
+SC = msggetlist 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum = 0001 
+token = user20120217140400_5 
+lang = jp 
+----------------------------------------- 
+20121016 11:45:10 :180.24.151.142 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum = 0001 
+token = user20120217140400_5 
+----------------------------------------- 
+20121016 11:47:10 :180.24.151.142 :SC=msggetlist 
+----------------------------------------- 
+SC = msggetlist 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum = 0001 
+token = user20120217140400_5 
+lang = jp 
+----------------------------------------- 
+20121016 11:47:10 :180.24.151.142 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum = 0001 
+token = user20120217140400_5 
+----------------------------------------- 
+20121016 11:49:10 :180.24.151.142 :SC=msggetlist 
+----------------------------------------- 
+SC = msggetlist 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum = 0001 
+token = user20120217140400_5 
+lang = jp 
+----------------------------------------- 
+20121016 11:49:10 :180.24.151.142 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum = 0001 
+token = user20120217140400_5 
+----------------------------------------- 
+20121016 11:51:10 :180.24.151.142 :SC=msggetlist 
+----------------------------------------- 
+SC = msggetlist 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum = 0001 
+token = user20120217140400_5 
+lang = jp 
+----------------------------------------- 
+20121016 11:51:10 :180.24.151.142 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum = 0001 
+token = user20120217140400_5 
+----------------------------------------- 
+20121016 11:53:10 :180.24.151.142 :SC=msggetlist 
+----------------------------------------- 
+SC = msggetlist 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum = 0001 
+token = user20120217140400_5 
+lang = jp 
+----------------------------------------- 
+20121016 11:53:10 :180.24.151.142 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum = 0001 
+token = user20120217140400_5 
+----------------------------------------- 
+20121016 11:55:38 :180.24.151.142 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum =  
+token =  
+----------------------------------------- 
+20121016 11:55:38 :180.24.151.142 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum =  
+token =  
+----------------------------------------- 
+20121016 11:55:38 :180.24.151.142 :SC=iosdevicetorkn 
+----------------------------------------- 
+SC = iosdevicetorkn 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum = 0001 
+token = user20120217140400_5 
+iosdevicetorkn = bb0b64b77ebcac2092f6fe644d4db04e39d577c9228cf2187d8f87877aff8234 
+----------------------------------------- 
+20121016 11:55:41 :180.24.151.142 :SC=filegetlist 
+----------------------------------------- 
+SC = filegetlist 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum = 0001 
+token = user20120217140400_5 
+lang = jp 
+kind = 2 
+----------------------------------------- 
+20121016 11:55:43 :180.24.151.142 :SC=explanationdownload 
+----------------------------------------- 
+SC = explanationdownload 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum = 0001 
+token = user20120217140400_5 
+contentnum = 003 
+lang = jp 
+----------------------------------------- 
+20121016 11:55:44 :180.24.151.142 :SC=filegetdownload 
+----------------------------------------- 
+SC = filegetdownload 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum = 0001 
+token = user20120217140400_5 
+contentnum = 003 
+----------------------------------------- 
+20121016 11:56:37 :180.24.151.142 :SC=msggetlist 
+----------------------------------------- 
+SC = msggetlist 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum = 0001 
+token = user20120217140400_5 
+lang = jp 
+----------------------------------------- 
+20121016 11:56:37 :180.24.151.142 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum = 0001 
+token = user20120217140400_5 
+----------------------------------------- 
+20121016 12:09:46 :180.24.151.142 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum =  
+token =  
+----------------------------------------- 
+20121016 12:09:46 :180.24.151.142 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum =  
+token =  
+----------------------------------------- 
+20121016 12:09:46 :180.24.151.142 :SC=iosdevicetorkn 
+----------------------------------------- 
+SC = iosdevicetorkn 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum = 0001 
+token = user20120217140400_5 
+iosdevicetorkn = bb0b64b77ebcac2092f6fe644d4db04e39d577c9228cf2187d8f87877aff8234 
+----------------------------------------- 
+20121016 12:09:50 :180.24.151.142 :SC=filegetlist 
+----------------------------------------- 
+SC = filegetlist 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum = 0001 
+token = user20120217140400_5 
+lang = jp 
+kind = 2 
+----------------------------------------- 
+20121016 12:09:52 :180.24.151.142 :SC=explanationdownload 
+----------------------------------------- 
+SC = explanationdownload 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum = 0001 
+token = user20120217140400_5 
+contentnum = 003 
+lang = jp 
+----------------------------------------- 
+20121016 12:09:53 :180.24.151.142 :SC=filegetdownload 
+----------------------------------------- 
+SC = filegetdownload 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum = 0001 
+token = user20120217140400_5 
+contentnum = 003 
+----------------------------------------- 
+20121016 12:14:42 :180.24.151.142 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum =  
+token =  
+----------------------------------------- 
+20121016 12:14:42 :180.24.151.142 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum =  
+token =  
+----------------------------------------- 
+20121016 12:14:43 :180.24.151.142 :SC=iosdevicetorkn 
+----------------------------------------- 
+SC = iosdevicetorkn 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum = 0001 
+token = user20120217140400_5 
+iosdevicetorkn = bb0b64b77ebcac2092f6fe644d4db04e39d577c9228cf2187d8f87877aff8234 
+----------------------------------------- 
+20121016 12:14:46 :180.24.151.142 :SC=filegetlist 
+----------------------------------------- 
+SC = filegetlist 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum = 0001 
+token = user20120217140400_5 
+lang = jp 
+kind = 2 
+----------------------------------------- 
+20121016 12:14:50 :180.24.151.142 :SC=explanationdownload 
+----------------------------------------- 
+SC = explanationdownload 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum = 0001 
+token = user20120217140400_5 
+contentnum = 003 
+lang = jp 
+----------------------------------------- 
+20121016 12:14:51 :180.24.151.142 :SC=filegetdownload 
+----------------------------------------- 
+SC = filegetdownload 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum = 0001 
+token = user20120217140400_5 
+contentnum = 003 
+----------------------------------------- 
+20121016 12:17:39 :180.24.151.142 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum =  
+token =  
+----------------------------------------- 
+20121016 12:17:39 :180.24.151.142 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum =  
+token =  
+----------------------------------------- 
+20121016 12:17:39 :180.24.151.142 :SC=iosdevicetorkn 
+----------------------------------------- 
+SC = iosdevicetorkn 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum = 0001 
+token = user20120217140400_5 
+iosdevicetorkn = bb0b64b77ebcac2092f6fe644d4db04e39d577c9228cf2187d8f87877aff8234 
+----------------------------------------- 
+20121016 12:17:43 :180.24.151.142 :SC=filegetlist 
+----------------------------------------- 
+SC = filegetlist 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum = 0001 
+token = user20120217140400_5 
+lang = jp 
+kind = 2 
+----------------------------------------- 
+20121016 12:17:44 :180.24.151.142 :SC=explanationdownload 
+----------------------------------------- 
+SC = explanationdownload 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum = 0001 
+token = user20120217140400_5 
+contentnum = 003 
+lang = jp 
+----------------------------------------- 
+20121016 12:17:46 :180.24.151.142 :SC=filegetdownload 
+----------------------------------------- 
+SC = filegetdownload 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum = 0001 
+token = user20120217140400_5 
+contentnum = 003 
+----------------------------------------- 
+20121016 12:20:54 :180.24.151.142 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum =  
+token =  
+----------------------------------------- 
+20121016 12:20:54 :180.24.151.142 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum =  
+token =  
+----------------------------------------- 
+20121016 12:20:55 :180.24.151.142 :SC=iosdevicetorkn 
+----------------------------------------- 
+SC = iosdevicetorkn 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum = 0001 
+token = user20120217140400_5 
+iosdevicetorkn = bb0b64b77ebcac2092f6fe644d4db04e39d577c9228cf2187d8f87877aff8234 
+----------------------------------------- 
+20121016 12:21:00 :180.24.151.142 :SC=filegetlist 
+----------------------------------------- 
+SC = filegetlist 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum = 0001 
+token = user20120217140400_5 
+lang = jp 
+kind = 2 
+----------------------------------------- 
+20121016 12:21:01 :180.24.151.142 :SC=explanationdownload 
+----------------------------------------- 
+SC = explanationdownload 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum = 0001 
+token = user20120217140400_5 
+contentnum = 003 
+lang = jp 
+----------------------------------------- 
+20121016 12:21:02 :180.24.151.142 :SC=filegetdownload 
+----------------------------------------- 
+SC = filegetdownload 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum = 0001 
+token = user20120217140400_5 
+contentnum = 003 
+----------------------------------------- 
+20121016 12:21:54 :180.24.151.142 :SC=msggetlist 
+----------------------------------------- 
+SC = msggetlist 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum = 0001 
+token = user20120217140400_5 
+lang = jp 
+----------------------------------------- 
+20121016 12:21:54 :180.24.151.142 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum = 0001 
+token = user20120217140400_5 
+----------------------------------------- 
+20121016 12:23:09 :180.24.151.142 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum =  
+token =  
+----------------------------------------- 
+20121016 12:23:09 :180.24.151.142 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum =  
+token =  
+----------------------------------------- 
+20121016 12:23:10 :180.24.151.142 :SC=iosdevicetorkn 
+----------------------------------------- 
+SC = iosdevicetorkn 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum = 0001 
+token = user20120217140400_5 
+iosdevicetorkn = bb0b64b77ebcac2092f6fe644d4db04e39d577c9228cf2187d8f87877aff8234 
+----------------------------------------- 
+20121016 12:23:15 :180.24.151.142 :SC=filegetlist 
+----------------------------------------- 
+SC = filegetlist 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum = 0001 
+token = user20120217140400_5 
+lang = jp 
+kind = 2 
+----------------------------------------- 
+20121016 12:23:17 :180.24.151.142 :SC=explanationdownload 
+----------------------------------------- 
+SC = explanationdownload 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum = 0001 
+token = user20120217140400_5 
+contentnum = 003 
+lang = jp 
+----------------------------------------- 
+20121016 12:23:18 :180.24.151.142 :SC=filegetdownload 
+----------------------------------------- 
+SC = filegetdownload 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum = 0001 
+token = user20120217140400_5 
+contentnum = 003 
+----------------------------------------- 
+20121016 12:24:03 :180.24.151.142 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum =  
+token =  
+----------------------------------------- 
+20121016 12:24:04 :180.24.151.142 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum =  
+token =  
+----------------------------------------- 
+20121016 12:24:04 :180.24.151.142 :SC=iosdevicetorkn 
+----------------------------------------- 
+SC = iosdevicetorkn 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum = 0001 
+token = user20120217140400_5 
+iosdevicetorkn = bb0b64b77ebcac2092f6fe644d4db04e39d577c9228cf2187d8f87877aff8234 
+----------------------------------------- 
+20121016 12:24:22 :180.24.151.142 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum =  
+token =  
+----------------------------------------- 
+20121016 12:24:22 :180.24.151.142 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum =  
+token =  
+----------------------------------------- 
+20121016 12:24:22 :180.24.151.142 :SC=iosdevicetorkn 
+----------------------------------------- 
+SC = iosdevicetorkn 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum = 0001 
+token = user20120217140400_5 
+iosdevicetorkn = bb0b64b77ebcac2092f6fe644d4db04e39d577c9228cf2187d8f87877aff8234 
+----------------------------------------- 
+20121016 12:24:28 :180.24.151.142 :SC=filegetlist 
+----------------------------------------- 
+SC = filegetlist 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum = 0001 
+token = user20120217140400_5 
+lang = jp 
+kind = 2 
+----------------------------------------- 
+20121016 12:24:30 :180.24.151.142 :SC=explanationdownload 
+----------------------------------------- 
+SC = explanationdownload 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum = 0001 
+token = user20120217140400_5 
+contentnum = 003 
+lang = jp 
+----------------------------------------- 
+20121016 12:24:31 :180.24.151.142 :SC=filegetdownload 
+----------------------------------------- 
+SC = filegetdownload 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum = 0001 
+token = user20120217140400_5 
+contentnum = 003 
+----------------------------------------- 
+20121016 12:26:01 :180.24.151.142 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum =  
+token =  
+----------------------------------------- 
+20121016 12:26:01 :180.24.151.142 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum =  
+token =  
+----------------------------------------- 
+20121016 12:26:02 :180.24.151.142 :SC=iosdevicetorkn 
+----------------------------------------- 
+SC = iosdevicetorkn 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum = 0001 
+token = user20120217140400_5 
+iosdevicetorkn = bb0b64b77ebcac2092f6fe644d4db04e39d577c9228cf2187d8f87877aff8234 
+----------------------------------------- 
+20121016 12:26:08 :180.24.151.142 :SC=filegetlist 
+----------------------------------------- 
+SC = filegetlist 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum = 0001 
+token = user20120217140400_5 
+lang = jp 
+kind = 2 
+----------------------------------------- 
+20121016 12:26:09 :180.24.151.142 :SC=explanationdownload 
+----------------------------------------- 
+SC = explanationdownload 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum = 0001 
+token = user20120217140400_5 
+contentnum = 003 
+lang = jp 
+----------------------------------------- 
+20121016 12:26:11 :180.24.151.142 :SC=filegetdownload 
+----------------------------------------- 
+SC = filegetdownload 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum = 0001 
+token = user20120217140400_5 
+contentnum = 003 
+----------------------------------------- 
+20121016 12:46:36 :180.24.151.142 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum =  
+token =  
+----------------------------------------- 
+20121016 12:46:36 :180.24.151.142 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum =  
+token =  
+----------------------------------------- 
+20121016 12:46:36 :180.24.151.142 :SC=iosdevicetorkn 
+----------------------------------------- 
+SC = iosdevicetorkn 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum = 0001 
+token = user20120217140400_5 
+iosdevicetorkn = bb0b64b77ebcac2092f6fe644d4db04e39d577c9228cf2187d8f87877aff8234 
+----------------------------------------- 
+20121016 12:46:40 :180.24.151.142 :SC=filegetlist 
+----------------------------------------- 
+SC = filegetlist 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum = 0001 
+token = user20120217140400_5 
+lang = jp 
+kind = 2 
+----------------------------------------- 
+20121016 12:46:42 :180.24.151.142 :SC=explanationdownload 
+----------------------------------------- 
+SC = explanationdownload 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum = 0001 
+token = user20120217140400_5 
+contentnum = 003 
+lang = jp 
+----------------------------------------- 
+20121016 12:46:43 :180.24.151.142 :SC=filegetdownload 
+----------------------------------------- 
+SC = filegetdownload 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum = 0001 
+token = user20120217140400_5 
+contentnum = 003 
+----------------------------------------- 
+20121016 12:49:54 :180.24.151.142 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum =  
+token =  
+----------------------------------------- 
+20121016 12:49:54 :180.24.151.142 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum =  
+token =  
+----------------------------------------- 
+20121016 12:49:55 :180.24.151.142 :SC=iosdevicetorkn 
+----------------------------------------- 
+SC = iosdevicetorkn 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum = 0001 
+token = user20120217140400_5 
+iosdevicetorkn = bb0b64b77ebcac2092f6fe644d4db04e39d577c9228cf2187d8f87877aff8234 
+----------------------------------------- 
+20121016 12:49:58 :180.24.151.142 :SC=filegetlist 
+----------------------------------------- 
+SC = filegetlist 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum = 0001 
+token = user20120217140400_5 
+lang = jp 
+kind = 2 
+----------------------------------------- 
+20121016 12:50:00 :180.24.151.142 :SC=explanationdownload 
+----------------------------------------- 
+SC = explanationdownload 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum = 0001 
+token = user20120217140400_5 
+contentnum = 003 
+lang = jp 
+----------------------------------------- 
+20121016 12:50:01 :180.24.151.142 :SC=filegetdownload 
+----------------------------------------- 
+SC = filegetdownload 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum = 0001 
+token = user20120217140400_5 
+contentnum = 003 
+----------------------------------------- 
+20121016 14:10:00 :180.24.151.142 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum =  
+token =  
+----------------------------------------- 
+20121016 14:10:00 :180.24.151.142 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum =  
+token =  
+----------------------------------------- 
+20121016 14:10:00 :180.24.151.142 :SC=iosdevicetorkn 
+----------------------------------------- 
+SC = iosdevicetorkn 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum = 0001 
+token = user20120217140400_5 
+iosdevicetorkn = bb0b64b77ebcac2092f6fe644d4db04e39d577c9228cf2187d8f87877aff8234 
+----------------------------------------- 
+20121016 14:11:56 :180.24.151.142 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum =  
+token =  
+----------------------------------------- 
+20121016 14:11:56 :180.24.151.142 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum =  
+token =  
+----------------------------------------- 
+20121016 14:11:56 :180.24.151.142 :SC=iosdevicetorkn 
+----------------------------------------- 
+SC = iosdevicetorkn 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum = 0001 
+token = user20120217140400_5 
+iosdevicetorkn = bb0b64b77ebcac2092f6fe644d4db04e39d577c9228cf2187d8f87877aff8234 
+----------------------------------------- 
+20121016 14:13:00 :180.24.151.142 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum =  
+token =  
+----------------------------------------- 
+20121016 14:13:00 :180.24.151.142 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum =  
+token =  
+----------------------------------------- 
+20121016 14:13:00 :180.24.151.142 :SC=iosdevicetorkn 
+----------------------------------------- 
+SC = iosdevicetorkn 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum = 0001 
+token = user20120217140400_5 
+iosdevicetorkn = bb0b64b77ebcac2092f6fe644d4db04e39d577c9228cf2187d8f87877aff8234 
+----------------------------------------- 
+20121016 14:27:00 :180.24.151.142 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum =  
+token =  
+----------------------------------------- 
+20121016 14:27:00 :180.24.151.142 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum =  
+token =  
+----------------------------------------- 
+20121016 14:27:01 :180.24.151.142 :SC=iosdevicetorkn 
+----------------------------------------- 
+SC = iosdevicetorkn 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum = 0001 
+token = user20120217140400_5 
+iosdevicetorkn = bb0b64b77ebcac2092f6fe644d4db04e39d577c9228cf2187d8f87877aff8234 
+----------------------------------------- 
+20121016 14:27:06 :180.24.151.142 :SC=filegetlist 
+----------------------------------------- 
+SC = filegetlist 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum = 0001 
+token = user20120217140400_5 
+lang = jp 
+kind = 2 
+----------------------------------------- 
+20121016 14:27:08 :180.24.151.142 :SC=explanationdownload 
+----------------------------------------- 
+SC = explanationdownload 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum = 0001 
+token = user20120217140400_5 
+contentnum = 003 
+lang = jp 
+----------------------------------------- 
+20121016 14:27:10 :180.24.151.142 :SC=filegetdownload 
+----------------------------------------- 
+SC = filegetdownload 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum = 0001 
+token = user20120217140400_5 
+contentnum = 003 
+----------------------------------------- 
+20121016 14:28:00 :180.24.151.142 :SC=msggetlist 
+----------------------------------------- 
+SC = msggetlist 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum = 0001 
+token = user20120217140400_5 
+lang = jp 
+----------------------------------------- 
+20121016 14:28:00 :180.24.151.142 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum = 0001 
+token = user20120217140400_5 
+----------------------------------------- 
+20121016 14:30:00 :180.24.151.142 :SC=msggetlist 
+----------------------------------------- 
+SC = msggetlist 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum = 0001 
+token = user20120217140400_5 
+lang = jp 
+----------------------------------------- 
+20121016 14:30:00 :180.24.151.142 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum = 0001 
+token = user20120217140400_5 
+----------------------------------------- 
+20121016 14:32:00 :180.24.151.142 :SC=msggetlist 
+----------------------------------------- 
+SC = msggetlist 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum = 0001 
+token = user20120217140400_5 
+lang = jp 
+----------------------------------------- 
+20121016 14:32:00 :180.24.151.142 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 20121016113133 
+usernum = 0001 
+token = user20120217140400_5 
+----------------------------------------- 

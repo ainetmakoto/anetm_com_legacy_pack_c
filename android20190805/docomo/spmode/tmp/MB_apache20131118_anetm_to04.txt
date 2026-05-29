@@ -1,0 +1,4 @@
+20131118 13:33:32 :202.212.4.172 :SC=anetm_to04 sCptok=RDX26200012T90S23yUbhD0T6nOTrvfzOpkapdvoicemusic Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20131118 13:33:32 :202.212.4.172 :SC=mymenu_to04 newif=1 suid=00012T90S23yUbhD0T6nOTrvfzOpk
+20131118 13:33:54 :202.212.4.172 :SC=anetm_to04 sCptok=aDX55000012T90S23yUbhD0T6nOTrvfzOpkapdvoicemusic Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20131118 13:33:54 :202.212.4.172 :SC=mymenu_to04 newif=1 suid=00012T90S23yUbhD0T6nOTrvfzOpk

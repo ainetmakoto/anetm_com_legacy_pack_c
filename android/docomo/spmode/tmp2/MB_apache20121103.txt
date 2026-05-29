@@ -1,0 +1,6 @@
+20121103 11:14:54 :150.70.172.232 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20121103 11:14:54 :150.70.172.232 :SC=anetm_to06 newif= suid=
+20121103 20:50:12 :110.163.11.22 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=ChdNXHtVs再BDvmLksc合V8jsY Dumy=end 
+20121103 20:50:17 :202.212.4.172 :SC=anetm_to04 sCptok=CKpaKomissionshot Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20121103 20:50:17 :202.212.4.172 :SC=anetm_to04 newif= suid=
+20121103 20:50:21 :110.163.11.22 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=ChdNXHtVs再BDvmLksc合V8jsY Dumy=end 

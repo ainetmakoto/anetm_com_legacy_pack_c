@@ -1,0 +1,227 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Ebisgao</title>
+
+	<!-- jquery core [css] -->
+	<link rel="stylesheet" type="text/css" href="./jquery-ui-1.9.1.custom/css/ui-lightness/jquery-ui-1.9.1.custom.min.css" />
+	<link rel="stylesheet" type="text/css" href="./jquery.mobile.custom_1.2.0/jquery.mobile-1.2.0.min.css" />
+
+	<!-- datebox [css] -->
+	<link rel="stylesheet" type="text/css" href="./jqm-datebox_1.1.1/jqm-datebox-1.1.1.css" /> 
+
+	<!-- fullcalender [css] -->
+	<link rel='stylesheet' type='text/css' href='./fullcalendar/fullcalendar.css' />
+	<link rel='stylesheet' type='text/css' href='./fullcalendar/fullcalendar.print.css' media='print' />
+
+	<!-- jquery core [js] -->
+	<script type="text/javascript" src="./jquery_1.8.2/jquery-1.8.2.min.js"></script> 
+	<script type='text/javascript' src="./jquery-ui-1.9.1.custom/js/jquery-ui-1.9.1.custom.min.js"></script>
+	<script type="text/javascript" src="./jquery.mobile.custom_1.2.0/jquery.mobile-1.2.0.min.js"></script>
+
+	<!-- DateBox core [js] -->
+	<script type="text/javascript" src="./jqm-datebox_1.1.1/jqm-datebox-1.1.1.core.min.js"></script>
+	<!-- DateBox CalBox mode -->
+	<script type="text/javascript" src="./jqm-datebox_1.1.1/jqm-datebox-1.1.1.mode.calbox.custom.js"></script>
+	<!-- DateBox DateBox mode -->
+	<script type="text/javascript" src="./jqm-datebox_1.1.1/jqm-datebox-1.1.1.mode.datebox.min.js"></script>
+	<!-- DateBox FlipBox mode -->
+	<script type="text/javascript" src="./jqm-datebox_1.1.1/jqm-datebox-1.1.1.mode.flipbox.min.js"></script>
+	<!-- 以下は日本語表記のために必要 -->
+	<script type="text/javascript" src="./jqm-datebox_1.1.1/jquery.mobile.datebox.i18n.ja.utf8.js"></script>
+
+	<!-- fullcalender [js] -->
+	<script type='text/javascript' src='./fullcalendar/fullcalendarCustom.js'></script>
+
+	<!-- 以下はjqplot -->
+	<!--[if lt IE 9]>
+	    <script language="javascript" type="text/javascript" src="./jqplot/excanvas.min.js"></script>
+	<![endif]-->
+	<script language="javascript" type="text/javascript" src="./jqplot/jquery.jqplot.min.js"></script>
+	<script language="javascript" type="text/javascript" src="./jqplot/plugins/jqplot.barRenderer.min.js"></script>
+	<script language="javascript" type="text/javascript" src="./jqplot/plugins/jqplot.categoryAxisRenderer.min.js"></script>
+	<!-- なぜかエラーになる。
+	<script language="javascript" type="text/javascript" src="./jqplot/plugins/jqplot.enhancedLegendRenderer.min.js></script>
+	 -->
+	<link rel="stylesheet" type="text/css" href="./jqplot/jquery.jqplot.min.css" />
+
+	<!-- 外部利用のJS -->
+	<script type="text/javascript" src="./format.js"></script>
+	<script type="text/javascript" src="./md5.js"></script>
+
+	<!-- sample.html用 -->
+	<script type="text/javascript" src="./sample_common.js"></script>
+	<script type="text/javascript" src="./sample_jqm_common.js"></script>
+	<script type="text/javascript" src="./sample_jqm_schedule.js"></script>
+	<script type="text/javascript" src="./sample_jqm_negotiation.js"></script>
+	<script type="text/javascript" src="./sample_jqm_calculation.js"></script>
+<style type="text/css">
+<!--
+.wordbreak{
+overflow: visible;
+white-space: normal;
+}
+
+.ui-field-contain, fieldset.ui-field-contain {
+	padding: 0 0; margin: 0; border-width: 0 0 1px 0; overflow: visible;
+}
+A { text-decoration: none; }
+.ui-header .ui-btn-inner,
+.ui-header .ui-btn-icon-top 
+.ui-btn-inner, .ui-header 
+.ui-btn-icon-right 
+.ui-btn-inner, 
+.ui-header .ui-btn-icon-bottom .ui-btn-inner, 
+.ui-header .ui-btn-icon-left .ui-btn-inner {
+	padding-top: 5px !important;
+	padding-bottom: 5px !important;
+}
+
+#calendar {
+	margin: 0 auto;
+	text-align: center;
+	font-size: 12px;
+}
+:disabled { background-color: #cccccc; color: #00ffff;}
+
+.ui-pageNAMI {
+    background: transparent url(./images/background_wave2.png);
+
+}
+
+.calctablepage_th {
+	border-top: 1px solid #993333;
+	border-right: 0px solid #999933;
+	border-bottom: 1px solid #333399;
+	border-left: 0px solid #339933;
+	background-color: #3333ff;
+	color: #fffafa;
+	font-size:small;
+	font-weight: normal;
+	
+}
+.calctablepage_trOddRow {
+	border-top: 1px solid #993333;
+	border-right: 0px solid #999933;
+	border-bottom: 1px solid #333399;
+	border-left: 0px solid #339933;
+	background-color: #fffafa;
+	font-size:small;
+	font-weight: normal;
+}
+.calctablepage_trEvenRow {
+	border-top: 1px solid #993333;
+	border-right: 0px solid #999933;
+	border-bottom: 1px solid #333399;
+	border-left: 0px solid #339933;
+	background-color: #9999ff;
+	color: #fffafa;
+	font-size:small;
+	font-weight: normal;
+}
+.trOddRow {
+}
+-->
+</style>
+
+<style type="text/css">
+<!--
+ul.icon-menu {
+    display: none;
+}
+ul.newnegotiation_sub_menu {
+    display: none;
+}
+-->
+</style>
+
+<style type="text/css">
+<!-- ボタンのアイコン変更に挑戦
+.ui-icon-myapp-custom {
+	background: url("custom.png") no-repeat rgba(0, 0, 0, 0.4) !important;
+}
+@media only screen and (-webkit-min-device-pixel-ratio: 2) {
+	// declarations go here
+	.ui-icon-myapp-custom {
+		background: url("custom_2x.png") no-repeat rgba(0, 0, 0, 0.4) !important;
+		background-size: 18px 18px;
+	}
+	// more declarations here
+}
+
+-->
+</style>
+
+<script language="JavaScript">
+function execute() {
+	console.debug("execute start.");
+	$('#checkNumeric-result').text(checkNumeric($('#checkNumeric').val()));
+	$('#checkDate-result').text(checkDate($('#checkDate').val()));
+	$('#checkDatetime-result').text(checkDatetime($('#checkDatetime').val()));
+	$('#checkTime-result').text(checkTime($('#checkTime').val()));
+	$('#compareDatetime-result').text(compareDatetime($('#compareDatetime1').val(), $('#compareDatetime2').val()));
+}
+
+function clearTest() {
+	console.debug("clear start.");
+	$('#checkNumeric-result').text("???");
+	$('#checkDate-result').text("???");
+	$('#checkDatetime-result').text("???");
+	$('#checkTime-result').text("???");
+	$('#compareDatetime-result').text("???");
+}
+</script>
+
+</head>
+
+<body>
+<!--
+  -- 設定ページ basic
+  -------------------------------------------------------------------------------------->
+<div id="environmentpage" data-role="page" data-title="ログイン" style="position:static" data-add-back-btn="true" data-back-btn-text="戻る">
+	<div data-role="header" data-position="fixed" data-tap-toggle="false" class="ui-bar-b">
+		<h1 id="header_loginout">ログイン</h1>
+	</div>
+	<br>
+	<div data-role="fieldcontain" style="border:0px;">
+		<div class="ui-grid ui-bar ui-bar-c" style="border:0px;">
+			<label for="checkNumeric" class="cssTextLabelSize">checkNumeric()</label>
+			<input type="text" id="checkNumeric" name="checkNumeric" value="" maxlength="24" autocomplete="on" placeholder="checkNumeric"/>
+			<span id="checkNumeric-result"></spn>
+		</div>
+		<div class="ui-grid ui-bar ui-bar-c" style="border:0px;">
+			<label for="checkDate" class="cssTextLabelSize">checkDate()</label>
+			<input type="text" id="checkDate" name="checkDate" value="" maxlength="24" autocomplete="on" placeholder="checkDate"/>
+			<span id="checkDate-result"></spn>
+		</div>
+		<div class="ui-grid ui-bar ui-bar-c" style="border:0px;">
+			<label for="checkDatetime" class="cssTextLabelSize">checkDatetime()</label>
+			<input type="text" id="checkDatetime" name="checkDate" value="" maxlength="24" autocomplete="on" placeholder="checkDatetime"/>
+			<span id="checkDatetime-result"></spn>
+		</div>
+		<div class="ui-grid ui-bar ui-bar-c" style="border:0px;">
+			<label for="checkTime" class="cssTextLabelSize">checkTime()</label>
+			<input type="text" id="checkTime" name="checkTime" value="" maxlength="24" autocomplete="on" placeholder="checkTime"/>
+			<span id="checkTime-result"></spn>
+		</div>
+		<div class="ui-grid ui-bar ui-bar-c" style="border:0px;">
+			<label for="compareDatetime1" class="cssTextLabelSize">compareDatetime()</label>
+			<input type="text" id="compareDatetime1" name="compareDatetime1" value="" maxlength="24" autocomplete="on" placeholder="compareDatetime1"/>
+			<input type="text" id="compareDatetime2" name="compareDatetime2" value="" maxlength="24" autocomplete="on" placeholder="compareDatetime2"/>
+			<span id="compareDatetime-result"></spn>
+		</div>
+		<br>
+	</div>
+	<div data-role="footer" data-position="fixed" data-tap-toggle="false" class="ui-bar-b">
+		<div data-role="navbar" data-iconpos="left">
+			<ul>
+				<li><a href="#" data-icon="check" class="ui-btn-active" onclick="execute();">OK</a></li>
+				<li><a href="#" data-icon="delete" class="ui-btn-active" onclick="clearTest();">Clear</a></li>
+			</ul>
+		</div> 
+	</div> 
+</div>
+</body>
+</html> 

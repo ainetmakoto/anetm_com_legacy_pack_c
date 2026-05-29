@@ -1,0 +1,472 @@
+*banclilck_hikari_Texture,
+*banhai_Texture,
+*bankurotkr2_hikari_Texture,
+*bankurotkr_hikari_Texture,
+*bankurotkr_nage01_Texture,
+*bankurotkr_nage02_Texture,
+*bankurotkr_nage03_Texture,
+*bankuro_hikari_Texture,
+*bansirotkr2_hikari_Texture,
+*bansirotkr_hikari_Texture,
+*bansirotkr_nage01_Texture,
+*bansirotkr_nage02_Texture,
+*bansirotkr_nage03_Texture,
+*bansiro_hikari_Texture,
+*banspamoji_hikari_Texture,
+*banspa_hikari_Texture,
+*blackhaifun_Texture,
+*blacknumber0_Texture,
+*blacknumber1_Texture,
+*blacknumber2_Texture,
+*blacknumber3_Texture,
+*blacknumber4_Texture,
+*blacknumber5_Texture,
+*blacknumber6_Texture,
+*blacknumber7_Texture,
+*blacknumber8_Texture,
+*blacknumber9_Texture,
+*blackscore_Texture,
+*blackstage_Texture,
+*fukidasi_aka_Texture,
+*fukidasi_ao_Texture,
+*fukidasi_fukamidori_Texture,
+*fukidasi_kiiro_Texture,
+*fukidasi_kuro_Texture,
+*fukidasi_midori_Texture,
+*fukidasi_mizuiro_Texture,
+*fukidasi_orange_Texture,
+*fukidasi_pink_Texture,
+*glayhaifun_Texture,
+*glaynumber0_Texture,
+*glaynumber1_Texture,
+*glaynumber2_Texture,
+*glaynumber3_Texture,
+*glaynumber4_Texture,
+*glaynumber5_Texture,
+*glaynumber6_Texture,
+*glaynumber7_Texture,
+*glaynumber8_Texture,
+*glaynumber9_Texture,
+*glayscore_Texture,
+*glaystage_Texture,
+*haifun_Texture,
+*hai_kuro_1_Texture,
+*hai_siro_1_Texture,
+*highscore_Texture,
+*kuro_siro_1_hikari_Texture,
+*kuro_siro_2_hikari_Texture,
+*mask_koma1_Texture,
+*murasaki_tukuru_banzai_01_Texture,
+*murasaki_tukuru_banzai_02_Texture,
+*murasaki_tukuru_eimin_01_Texture,
+*murasaki_tukuru_eimin_02_Texture,
+*murasaki_tukuru_futeru_01_Texture,
+*murasaki_tukuru_gejimayu_01_Texture,
+*murasaki_tukuru_gennari_01_Texture,
+*murasaki_tukuru_gennari_02_Texture,
+*murasaki_tukuru_gokigennaname_01_Texture,
+*murasaki_tukuru_mabataki_01_Texture,
+*murasaki_tukuru_mabataki_02_Texture,
+*murasaki_tukuru_neru_01_Texture,
+*murasaki_tukuru_neru_02_Texture,
+*murasaki_tukuru_right_banzai_01_Texture,
+*murasaki_tukuru_right_banzai_02_Texture,
+*murasaki_tukuru_right_eimin_01_Texture,
+*murasaki_tukuru_right_eimin_02_Texture,
+*murasaki_tukuru_right_futeru_01_Texture,
+*murasaki_tukuru_right_gejimayu_01_Texture,
+*murasaki_tukuru_right_gennari_01_Texture,
+*murasaki_tukuru_right_gennari_02_Texture,
+*murasaki_tukuru_right_gokigennaname_01_Texture,
+*murasaki_tukuru_right_mabataki_01_Texture,
+*murasaki_tukuru_right_mabataki_02_Texture,
+*murasaki_tukuru_right_neru_01_Texture,
+*murasaki_tukuru_right_neru_02_Texture,
+*murasaki_tukuru_right_rikimi_01_Texture,
+*murasaki_tukuru_right_rikimi_02_Texture,
+*murasaki_tukuru_right_ririsii_01_Texture,
+*murasaki_tukuru_right_sirafu_01_Texture,
+*murasaki_tukuru_right_sirafu_02_Texture,
+*murasaki_tukuru_right_sirafu_03_Texture,
+*murasaki_tukuru_right_sirafu_04_Texture,
+*murasaki_tukuru_right_sokoonantoka_01_Texture,
+*murasaki_tukuru_right_syokku_01_Texture,
+*murasaki_tukuru_right_uturo_01_Texture,
+*murasaki_tukuru_right_uturo_02_Texture,
+*murasaki_tukuru_right_warau_01_Texture,
+*murasaki_tukuru_right_warau_02_Texture,
+*murasaki_tukuru_rikimi_01_Texture,
+*murasaki_tukuru_rikimi_02_Texture,
+*murasaki_tukuru_ririsii_01_Texture,
+*murasaki_tukuru_sirafu_01_Texture,
+*murasaki_tukuru_sirafu_02_Texture,
+*murasaki_tukuru_sirafu_03_Texture,
+*murasaki_tukuru_sirafu_04_Texture,
+*murasaki_tukuru_sokoonantoka_01_Texture,
+*murasaki_tukuru_syokku_01_Texture,
+*murasaki_tukuru_uturo_01_Texture,
+*murasaki_tukuru_uturo_02_Texture,
+*murasaki_tukuru_warau_01_Texture,
+*murasaki_tukuru_warau_02_Texture,
+*number0_Texture,
+*number1_Texture,
+*number2_Texture,
+*number3_Texture,
+*number4_Texture,
+*number5_Texture,
+*number6_Texture,
+*number7_Texture,
+*number8_Texture,
+*number9_Texture,
+*quiz00_Texture,
+*quiz01_Texture,
+*quiz02_Texture,
+*quiz03_Texture,
+*quiz04_Texture,
+*quiz05_Texture,
+*quiz06_Texture,
+*quiz07_Texture,
+*quiz08_Texture,
+*quiz09_Texture,
+*quiz0k_Texture,
+*quiz0m_Texture,
+*quiz0p_Texture,
+*quiz0q_Texture,
+*quiz0w_Texture,
+*quizsend_Texture,
+*redhaifun_Texture,
+*rednumber0_Texture,
+*rednumber1_Texture,
+*rednumber2_Texture,
+*rednumber3_Texture,
+*rednumber4_Texture,
+*rednumber5_Texture,
+*rednumber6_Texture,
+*rednumber7_Texture,
+*rednumber8_Texture,
+*rednumber9_Texture,
+*redscore_Texture,
+*redstage_Texture,
+*score_Texture,
+*siro_kuro_1_hikari_Texture,
+*siro_kuro_2_hikari_Texture,
+*sitaji_cmd01_Texture,
+*sitaji_cmd02_Texture,
+*sitaji_cmd03_Texture,
+*sitaji_cmd04_Texture,
+*sitaji_cmd05_Texture,
+*space__Texture,
+*space_01_Texture,
+*space_02_Texture,
+*stage_Texture,
+*stage_nomal_Texture,
+*tukuru_banzai_01_Texture,
+*tukuru_banzai_02_Texture,
+*tukuru_eimin_01_Texture,
+*tukuru_eimin_02_Texture,
+*tukuru_futeru_01_Texture,
+*tukuru_gejimayu_01_Texture,
+*tukuru_gennari_01_Texture,
+*tukuru_gennari_02_Texture,
+*tukuru_gokigennaname_01_Texture,
+*tukuru_mabataki_01_Texture,
+*tukuru_mabataki_02_Texture,
+*tukuru_neru_01_Texture,
+*tukuru_neru_02_Texture,
+*tukuru_right_banzai_01_Texture,
+*tukuru_right_banzai_02_Texture,
+*tukuru_right_eimin_01_Texture,
+*tukuru_right_eimin_02_Texture,
+*tukuru_right_futeru_01_Texture,
+*tukuru_right_gejimayu_01_Texture,
+*tukuru_right_gennari_01_Texture,
+*tukuru_right_gennari_02_Texture,
+*tukuru_right_gokigennaname_01_Texture,
+*tukuru_right_mabataki_01_Texture,
+*tukuru_right_mabataki_02_Texture,
+*tukuru_right_neru_01_Texture,
+*tukuru_right_neru_02_Texture,
+*tukuru_right_rikimi_01_Texture,
+*tukuru_right_rikimi_02_Texture,
+*tukuru_right_ririsii_01_Texture,
+*tukuru_right_sirafu_01_Texture,
+*tukuru_right_sirafu_02_Texture,
+*tukuru_right_sirafu_03_Texture,
+*tukuru_right_sirafu_04_Texture,
+*tukuru_right_sokoonantoka_01_Texture,
+*tukuru_right_syokku_01_Texture,
+*tukuru_right_uturo_01_Texture,
+*tukuru_right_uturo_02_Texture,
+*tukuru_right_warau_01_Texture,
+*tukuru_right_warau_02_Texture,
+*tukuru_rikimi_01_Texture,
+*tukuru_rikimi_02_Texture,
+*tukuru_ririsii_01_Texture,
+*tukuru_sirafu_01_Texture,
+*tukuru_sirafu_02_Texture,
+*tukuru_sirafu_03_Texture,
+*tukuru_sirafu_04_Texture,
+*tukuru_sokoonantoka_01_Texture,
+*tukuru_syokku_01_Texture,
+*tukuru_uturo_01_Texture,
+*tukuru_uturo_02_Texture,
+*tukuru_warau_01_Texture,
+*tukuru_warau_02_Texture,
+*vvbansirotkr_nage01_Texture,
+*whitehaifun_Texture,
+*whitenumber0_Texture,
+*whitenumber1_Texture,
+*whitenumber2_Texture,
+*whitenumber3_Texture,
+*whitenumber4_Texture,
+*whitenumber5_Texture,
+*whitenumber6_Texture,
+*whitenumber7_Texture,
+*whitenumber8_Texture,
+*whitenumber9_Texture,
+*whitescore_Texture,
+*whitestage_Texture,
+*wwbankurotkr_nage03_Texture,
+*wwbansirotkr_nage03_Texture,
+
+
+
+
+
+banclilck_hikari_Texture = [[HPTexture alloc] initWithFile:@"banclilck_hikari.png"];
+banhai_Texture = [[HPTexture alloc] initWithFile:@"banhai.png"];
+bankurotkr2_hikari_Texture = [[HPTexture alloc] initWithFile:@"bankurotkr2_hikari.png"];
+bankurotkr_hikari_Texture = [[HPTexture alloc] initWithFile:@"bankurotkr_hikari.png"];
+bankurotkr_nage01_Texture = [[HPTexture alloc] initWithFile:@"bankurotkr_nage01.png"];
+bankurotkr_nage02_Texture = [[HPTexture alloc] initWithFile:@"bankurotkr_nage02.png"];
+bankurotkr_nage03_Texture = [[HPTexture alloc] initWithFile:@"bankurotkr_nage03.png"];
+bankuro_hikari_Texture = [[HPTexture alloc] initWithFile:@"bankuro_hikari.png"];
+bansirotkr2_hikari_Texture = [[HPTexture alloc] initWithFile:@"bansirotkr2_hikari.png"];
+bansirotkr_hikari_Texture = [[HPTexture alloc] initWithFile:@"bansirotkr_hikari.png"];
+bansirotkr_nage01_Texture = [[HPTexture alloc] initWithFile:@"bansirotkr_nage01.png"];
+bansirotkr_nage02_Texture = [[HPTexture alloc] initWithFile:@"bansirotkr_nage02.png"];
+bansirotkr_nage03_Texture = [[HPTexture alloc] initWithFile:@"bansirotkr_nage03.png"];
+bansiro_hikari_Texture = [[HPTexture alloc] initWithFile:@"bansiro_hikari.png"];
+banspamoji_hikari_Texture = [[HPTexture alloc] initWithFile:@"banspamoji_hikari.png"];
+banspa_hikari_Texture = [[HPTexture alloc] initWithFile:@"banspa_hikari.png"];
+blackhaifun_Texture = [[HPTexture alloc] initWithFile:@"blackhaifun.png"];
+blacknumber0_Texture = [[HPTexture alloc] initWithFile:@"blacknumber0.png"];
+blacknumber1_Texture = [[HPTexture alloc] initWithFile:@"blacknumber1.png"];
+blacknumber2_Texture = [[HPTexture alloc] initWithFile:@"blacknumber2.png"];
+blacknumber3_Texture = [[HPTexture alloc] initWithFile:@"blacknumber3.png"];
+blacknumber4_Texture = [[HPTexture alloc] initWithFile:@"blacknumber4.png"];
+blacknumber5_Texture = [[HPTexture alloc] initWithFile:@"blacknumber5.png"];
+blacknumber6_Texture = [[HPTexture alloc] initWithFile:@"blacknumber6.png"];
+blacknumber7_Texture = [[HPTexture alloc] initWithFile:@"blacknumber7.png"];
+blacknumber8_Texture = [[HPTexture alloc] initWithFile:@"blacknumber8.png"];
+blacknumber9_Texture = [[HPTexture alloc] initWithFile:@"blacknumber9.png"];
+blackscore_Texture = [[HPTexture alloc] initWithFile:@"blackscore.png"];
+blackstage_Texture = [[HPTexture alloc] initWithFile:@"blackstage.png"];
+fukidasi_aka_Texture = [[HPTexture alloc] initWithFile:@"fukidasi_aka.png"];
+fukidasi_ao_Texture = [[HPTexture alloc] initWithFile:@"fukidasi_ao.png"];
+fukidasi_fukamidori_Texture = [[HPTexture alloc] initWithFile:@"fukidasi_fukamidori.png"];
+fukidasi_kiiro_Texture = [[HPTexture alloc] initWithFile:@"fukidasi_kiiro.png"];
+fukidasi_kuro_Texture = [[HPTexture alloc] initWithFile:@"fukidasi_kuro.png"];
+fukidasi_midori_Texture = [[HPTexture alloc] initWithFile:@"fukidasi_midori.png"];
+fukidasi_mizuiro_Texture = [[HPTexture alloc] initWithFile:@"fukidasi_mizuiro.png"];
+fukidasi_orange_Texture = [[HPTexture alloc] initWithFile:@"fukidasi_orange.png"];
+fukidasi_pink_Texture = [[HPTexture alloc] initWithFile:@"fukidasi_pink.png"];
+glayhaifun_Texture = [[HPTexture alloc] initWithFile:@"glayhaifun.png"];
+glaynumber0_Texture = [[HPTexture alloc] initWithFile:@"glaynumber0.png"];
+glaynumber1_Texture = [[HPTexture alloc] initWithFile:@"glaynumber1.png"];
+glaynumber2_Texture = [[HPTexture alloc] initWithFile:@"glaynumber2.png"];
+glaynumber3_Texture = [[HPTexture alloc] initWithFile:@"glaynumber3.png"];
+glaynumber4_Texture = [[HPTexture alloc] initWithFile:@"glaynumber4.png"];
+glaynumber5_Texture = [[HPTexture alloc] initWithFile:@"glaynumber5.png"];
+glaynumber6_Texture = [[HPTexture alloc] initWithFile:@"glaynumber6.png"];
+glaynumber7_Texture = [[HPTexture alloc] initWithFile:@"glaynumber7.png"];
+glaynumber8_Texture = [[HPTexture alloc] initWithFile:@"glaynumber8.png"];
+glaynumber9_Texture = [[HPTexture alloc] initWithFile:@"glaynumber9.png"];
+glayscore_Texture = [[HPTexture alloc] initWithFile:@"glayscore.png"];
+glaystage_Texture = [[HPTexture alloc] initWithFile:@"glaystage.png"];
+haifun_Texture = [[HPTexture alloc] initWithFile:@"haifun.png"];
+hai_kuro_1_Texture = [[HPTexture alloc] initWithFile:@"hai_kuro_1.png"];
+hai_siro_1_Texture = [[HPTexture alloc] initWithFile:@"hai_siro_1.png"];
+highscore_Texture = [[HPTexture alloc] initWithFile:@"highscore.png"];
+kuro_siro_1_hikari_Texture = [[HPTexture alloc] initWithFile:@"kuro_siro_1_hikari.png"];
+kuro_siro_2_hikari_Texture = [[HPTexture alloc] initWithFile:@"kuro_siro_2_hikari.png"];
+mask_koma1_Texture = [[HPTexture alloc] initWithFile:@"mask_koma1.png"];
+murasaki_tukuru_banzai_01_Texture = [[HPTexture alloc] initWithFile:@"murasaki_tukuru_banzai_01.png"];
+murasaki_tukuru_banzai_02_Texture = [[HPTexture alloc] initWithFile:@"murasaki_tukuru_banzai_02.png"];
+murasaki_tukuru_eimin_01_Texture = [[HPTexture alloc] initWithFile:@"murasaki_tukuru_eimin_01.png"];
+murasaki_tukuru_eimin_02_Texture = [[HPTexture alloc] initWithFile:@"murasaki_tukuru_eimin_02.png"];
+murasaki_tukuru_futeru_01_Texture = [[HPTexture alloc] initWithFile:@"murasaki_tukuru_futeru_01.png"];
+murasaki_tukuru_gejimayu_01_Texture = [[HPTexture alloc] initWithFile:@"murasaki_tukuru_gejimayu_01.png"];
+murasaki_tukuru_gennari_01_Texture = [[HPTexture alloc] initWithFile:@"murasaki_tukuru_gennari_01.png"];
+murasaki_tukuru_gennari_02_Texture = [[HPTexture alloc] initWithFile:@"murasaki_tukuru_gennari_02.png"];
+murasaki_tukuru_gokigennaname_01_Texture = [[HPTexture alloc] initWithFile:@"murasaki_tukuru_gokigennaname_01.png"];
+murasaki_tukuru_mabataki_01_Texture = [[HPTexture alloc] initWithFile:@"murasaki_tukuru_mabataki_01.png"];
+murasaki_tukuru_mabataki_02_Texture = [[HPTexture alloc] initWithFile:@"murasaki_tukuru_mabataki_02.png"];
+murasaki_tukuru_neru_01_Texture = [[HPTexture alloc] initWithFile:@"murasaki_tukuru_neru_01.png"];
+murasaki_tukuru_neru_02_Texture = [[HPTexture alloc] initWithFile:@"murasaki_tukuru_neru_02.png"];
+murasaki_tukuru_right_banzai_01_Texture = [[HPTexture alloc] initWithFile:@"murasaki_tukuru_right_banzai_01.png"];
+murasaki_tukuru_right_banzai_02_Texture = [[HPTexture alloc] initWithFile:@"murasaki_tukuru_right_banzai_02.png"];
+murasaki_tukuru_right_eimin_01_Texture = [[HPTexture alloc] initWithFile:@"murasaki_tukuru_right_eimin_01.png"];
+murasaki_tukuru_right_eimin_02_Texture = [[HPTexture alloc] initWithFile:@"murasaki_tukuru_right_eimin_02.png"];
+murasaki_tukuru_right_futeru_01_Texture = [[HPTexture alloc] initWithFile:@"murasaki_tukuru_right_futeru_01.png"];
+murasaki_tukuru_right_gejimayu_01_Texture = [[HPTexture alloc] initWithFile:@"murasaki_tukuru_right_gejimayu_01.png"];
+murasaki_tukuru_right_gennari_01_Texture = [[HPTexture alloc] initWithFile:@"murasaki_tukuru_right_gennari_01.png"];
+murasaki_tukuru_right_gennari_02_Texture = [[HPTexture alloc] initWithFile:@"murasaki_tukuru_right_gennari_02.png"];
+murasaki_tukuru_right_gokigennaname_01_Texture = [[HPTexture alloc] initWithFile:@"murasaki_tukuru_right_gokigennaname_01.png"];
+murasaki_tukuru_right_mabataki_01_Texture = [[HPTexture alloc] initWithFile:@"murasaki_tukuru_right_mabataki_01.png"];
+murasaki_tukuru_right_mabataki_02_Texture = [[HPTexture alloc] initWithFile:@"murasaki_tukuru_right_mabataki_02.png"];
+murasaki_tukuru_right_neru_01_Texture = [[HPTexture alloc] initWithFile:@"murasaki_tukuru_right_neru_01.png"];
+murasaki_tukuru_right_neru_02_Texture = [[HPTexture alloc] initWithFile:@"murasaki_tukuru_right_neru_02.png"];
+murasaki_tukuru_right_rikimi_01_Texture = [[HPTexture alloc] initWithFile:@"murasaki_tukuru_right_rikimi_01.png"];
+murasaki_tukuru_right_rikimi_02_Texture = [[HPTexture alloc] initWithFile:@"murasaki_tukuru_right_rikimi_02.png"];
+murasaki_tukuru_right_ririsii_01_Texture = [[HPTexture alloc] initWithFile:@"murasaki_tukuru_right_ririsii_01.png"];
+murasaki_tukuru_right_sirafu_01_Texture = [[HPTexture alloc] initWithFile:@"murasaki_tukuru_right_sirafu_01.png"];
+murasaki_tukuru_right_sirafu_02_Texture = [[HPTexture alloc] initWithFile:@"murasaki_tukuru_right_sirafu_02.png"];
+murasaki_tukuru_right_sirafu_03_Texture = [[HPTexture alloc] initWithFile:@"murasaki_tukuru_right_sirafu_03.png"];
+murasaki_tukuru_right_sirafu_04_Texture = [[HPTexture alloc] initWithFile:@"murasaki_tukuru_right_sirafu_04.png"];
+murasaki_tukuru_right_sokoonantoka_01_Texture = [[HPTexture alloc] initWithFile:@"murasaki_tukuru_right_sokoonantoka_01.png"];
+murasaki_tukuru_right_syokku_01_Texture = [[HPTexture alloc] initWithFile:@"murasaki_tukuru_right_syokku_01.png"];
+murasaki_tukuru_right_uturo_01_Texture = [[HPTexture alloc] initWithFile:@"murasaki_tukuru_right_uturo_01.png"];
+murasaki_tukuru_right_uturo_02_Texture = [[HPTexture alloc] initWithFile:@"murasaki_tukuru_right_uturo_02.png"];
+murasaki_tukuru_right_warau_01_Texture = [[HPTexture alloc] initWithFile:@"murasaki_tukuru_right_warau_01.png"];
+murasaki_tukuru_right_warau_02_Texture = [[HPTexture alloc] initWithFile:@"murasaki_tukuru_right_warau_02.png"];
+murasaki_tukuru_rikimi_01_Texture = [[HPTexture alloc] initWithFile:@"murasaki_tukuru_rikimi_01.png"];
+murasaki_tukuru_rikimi_02_Texture = [[HPTexture alloc] initWithFile:@"murasaki_tukuru_rikimi_02.png"];
+murasaki_tukuru_ririsii_01_Texture = [[HPTexture alloc] initWithFile:@"murasaki_tukuru_ririsii_01.png"];
+murasaki_tukuru_sirafu_01_Texture = [[HPTexture alloc] initWithFile:@"murasaki_tukuru_sirafu_01.png"];
+murasaki_tukuru_sirafu_02_Texture = [[HPTexture alloc] initWithFile:@"murasaki_tukuru_sirafu_02.png"];
+murasaki_tukuru_sirafu_03_Texture = [[HPTexture alloc] initWithFile:@"murasaki_tukuru_sirafu_03.png"];
+murasaki_tukuru_sirafu_04_Texture = [[HPTexture alloc] initWithFile:@"murasaki_tukuru_sirafu_04.png"];
+murasaki_tukuru_sokoonantoka_01_Texture = [[HPTexture alloc] initWithFile:@"murasaki_tukuru_sokoonantoka_01.png"];
+murasaki_tukuru_syokku_01_Texture = [[HPTexture alloc] initWithFile:@"murasaki_tukuru_syokku_01.png"];
+murasaki_tukuru_uturo_01_Texture = [[HPTexture alloc] initWithFile:@"murasaki_tukuru_uturo_01.png"];
+murasaki_tukuru_uturo_02_Texture = [[HPTexture alloc] initWithFile:@"murasaki_tukuru_uturo_02.png"];
+murasaki_tukuru_warau_01_Texture = [[HPTexture alloc] initWithFile:@"murasaki_tukuru_warau_01.png"];
+murasaki_tukuru_warau_02_Texture = [[HPTexture alloc] initWithFile:@"murasaki_tukuru_warau_02.png"];
+number0_Texture = [[HPTexture alloc] initWithFile:@"number0.png"];
+number1_Texture = [[HPTexture alloc] initWithFile:@"number1.png"];
+number2_Texture = [[HPTexture alloc] initWithFile:@"number2.png"];
+number3_Texture = [[HPTexture alloc] initWithFile:@"number3.png"];
+number4_Texture = [[HPTexture alloc] initWithFile:@"number4.png"];
+number5_Texture = [[HPTexture alloc] initWithFile:@"number5.png"];
+number6_Texture = [[HPTexture alloc] initWithFile:@"number6.png"];
+number7_Texture = [[HPTexture alloc] initWithFile:@"number7.png"];
+number8_Texture = [[HPTexture alloc] initWithFile:@"number8.png"];
+number9_Texture = [[HPTexture alloc] initWithFile:@"number9.png"];
+quiz00_Texture = [[HPTexture alloc] initWithFile:@"quiz00.png"];
+quiz01_Texture = [[HPTexture alloc] initWithFile:@"quiz01.png"];
+quiz02_Texture = [[HPTexture alloc] initWithFile:@"quiz02.png"];
+quiz03_Texture = [[HPTexture alloc] initWithFile:@"quiz03.png"];
+quiz04_Texture = [[HPTexture alloc] initWithFile:@"quiz04.png"];
+quiz05_Texture = [[HPTexture alloc] initWithFile:@"quiz05.png"];
+quiz06_Texture = [[HPTexture alloc] initWithFile:@"quiz06.png"];
+quiz07_Texture = [[HPTexture alloc] initWithFile:@"quiz07.png"];
+quiz08_Texture = [[HPTexture alloc] initWithFile:@"quiz08.png"];
+quiz09_Texture = [[HPTexture alloc] initWithFile:@"quiz09.png"];
+quiz0k_Texture = [[HPTexture alloc] initWithFile:@"quiz0k.png"];
+quiz0m_Texture = [[HPTexture alloc] initWithFile:@"quiz0m.png"];
+quiz0p_Texture = [[HPTexture alloc] initWithFile:@"quiz0p.png"];
+quiz0q_Texture = [[HPTexture alloc] initWithFile:@"quiz0q.png"];
+quiz0w_Texture = [[HPTexture alloc] initWithFile:@"quiz0w.png"];
+quizsend_Texture = [[HPTexture alloc] initWithFile:@"quizsend.png"];
+redhaifun_Texture = [[HPTexture alloc] initWithFile:@"redhaifun.png"];
+rednumber0_Texture = [[HPTexture alloc] initWithFile:@"rednumber0.png"];
+rednumber1_Texture = [[HPTexture alloc] initWithFile:@"rednumber1.png"];
+rednumber2_Texture = [[HPTexture alloc] initWithFile:@"rednumber2.png"];
+rednumber3_Texture = [[HPTexture alloc] initWithFile:@"rednumber3.png"];
+rednumber4_Texture = [[HPTexture alloc] initWithFile:@"rednumber4.png"];
+rednumber5_Texture = [[HPTexture alloc] initWithFile:@"rednumber5.png"];
+rednumber6_Texture = [[HPTexture alloc] initWithFile:@"rednumber6.png"];
+rednumber7_Texture = [[HPTexture alloc] initWithFile:@"rednumber7.png"];
+rednumber8_Texture = [[HPTexture alloc] initWithFile:@"rednumber8.png"];
+rednumber9_Texture = [[HPTexture alloc] initWithFile:@"rednumber9.png"];
+redscore_Texture = [[HPTexture alloc] initWithFile:@"redscore.png"];
+redstage_Texture = [[HPTexture alloc] initWithFile:@"redstage.png"];
+score_Texture = [[HPTexture alloc] initWithFile:@"score.png"];
+siro_kuro_1_hikari_Texture = [[HPTexture alloc] initWithFile:@"siro_kuro_1_hikari.png"];
+siro_kuro_2_hikari_Texture = [[HPTexture alloc] initWithFile:@"siro_kuro_2_hikari.png"];
+sitaji_cmd01_Texture = [[HPTexture alloc] initWithFile:@"sitaji_cmd01.png"];
+sitaji_cmd02_Texture = [[HPTexture alloc] initWithFile:@"sitaji_cmd02.png"];
+sitaji_cmd03_Texture = [[HPTexture alloc] initWithFile:@"sitaji_cmd03.png"];
+sitaji_cmd04_Texture = [[HPTexture alloc] initWithFile:@"sitaji_cmd04.png"];
+sitaji_cmd05_Texture = [[HPTexture alloc] initWithFile:@"sitaji_cmd05.png"];
+space__Texture = [[HPTexture alloc] initWithFile:@"space_.png"];
+space_01_Texture = [[HPTexture alloc] initWithFile:@"space_01.png"];
+space_02_Texture = [[HPTexture alloc] initWithFile:@"space_02.png"];
+stage_Texture = [[HPTexture alloc] initWithFile:@"stage.png"];
+stage_nomal_Texture = [[HPTexture alloc] initWithFile:@"stage_nomal.png"];
+tukuru_banzai_01_Texture = [[HPTexture alloc] initWithFile:@"tukuru_banzai_01.png"];
+tukuru_banzai_02_Texture = [[HPTexture alloc] initWithFile:@"tukuru_banzai_02.png"];
+tukuru_eimin_01_Texture = [[HPTexture alloc] initWithFile:@"tukuru_eimin_01.png"];
+tukuru_eimin_02_Texture = [[HPTexture alloc] initWithFile:@"tukuru_eimin_02.png"];
+tukuru_futeru_01_Texture = [[HPTexture alloc] initWithFile:@"tukuru_futeru_01.png"];
+tukuru_gejimayu_01_Texture = [[HPTexture alloc] initWithFile:@"tukuru_gejimayu_01.png"];
+tukuru_gennari_01_Texture = [[HPTexture alloc] initWithFile:@"tukuru_gennari_01.png"];
+tukuru_gennari_02_Texture = [[HPTexture alloc] initWithFile:@"tukuru_gennari_02.png"];
+tukuru_gokigennaname_01_Texture = [[HPTexture alloc] initWithFile:@"tukuru_gokigennaname_01.png"];
+tukuru_mabataki_01_Texture = [[HPTexture alloc] initWithFile:@"tukuru_mabataki_01.png"];
+tukuru_mabataki_02_Texture = [[HPTexture alloc] initWithFile:@"tukuru_mabataki_02.png"];
+tukuru_neru_01_Texture = [[HPTexture alloc] initWithFile:@"tukuru_neru_01.png"];
+tukuru_neru_02_Texture = [[HPTexture alloc] initWithFile:@"tukuru_neru_02.png"];
+tukuru_right_banzai_01_Texture = [[HPTexture alloc] initWithFile:@"tukuru_right_banzai_01.png"];
+tukuru_right_banzai_02_Texture = [[HPTexture alloc] initWithFile:@"tukuru_right_banzai_02.png"];
+tukuru_right_eimin_01_Texture = [[HPTexture alloc] initWithFile:@"tukuru_right_eimin_01.png"];
+tukuru_right_eimin_02_Texture = [[HPTexture alloc] initWithFile:@"tukuru_right_eimin_02.png"];
+tukuru_right_futeru_01_Texture = [[HPTexture alloc] initWithFile:@"tukuru_right_futeru_01.png"];
+tukuru_right_gejimayu_01_Texture = [[HPTexture alloc] initWithFile:@"tukuru_right_gejimayu_01.png"];
+tukuru_right_gennari_01_Texture = [[HPTexture alloc] initWithFile:@"tukuru_right_gennari_01.png"];
+tukuru_right_gennari_02_Texture = [[HPTexture alloc] initWithFile:@"tukuru_right_gennari_02.png"];
+tukuru_right_gokigennaname_01_Texture = [[HPTexture alloc] initWithFile:@"tukuru_right_gokigennaname_01.png"];
+tukuru_right_mabataki_01_Texture = [[HPTexture alloc] initWithFile:@"tukuru_right_mabataki_01.png"];
+tukuru_right_mabataki_02_Texture = [[HPTexture alloc] initWithFile:@"tukuru_right_mabataki_02.png"];
+tukuru_right_neru_01_Texture = [[HPTexture alloc] initWithFile:@"tukuru_right_neru_01.png"];
+tukuru_right_neru_02_Texture = [[HPTexture alloc] initWithFile:@"tukuru_right_neru_02.png"];
+tukuru_right_rikimi_01_Texture = [[HPTexture alloc] initWithFile:@"tukuru_right_rikimi_01.png"];
+tukuru_right_rikimi_02_Texture = [[HPTexture alloc] initWithFile:@"tukuru_right_rikimi_02.png"];
+tukuru_right_ririsii_01_Texture = [[HPTexture alloc] initWithFile:@"tukuru_right_ririsii_01.png"];
+tukuru_right_sirafu_01_Texture = [[HPTexture alloc] initWithFile:@"tukuru_right_sirafu_01.png"];
+tukuru_right_sirafu_02_Texture = [[HPTexture alloc] initWithFile:@"tukuru_right_sirafu_02.png"];
+tukuru_right_sirafu_03_Texture = [[HPTexture alloc] initWithFile:@"tukuru_right_sirafu_03.png"];
+tukuru_right_sirafu_04_Texture = [[HPTexture alloc] initWithFile:@"tukuru_right_sirafu_04.png"];
+tukuru_right_sokoonantoka_01_Texture = [[HPTexture alloc] initWithFile:@"tukuru_right_sokoonantoka_01.png"];
+tukuru_right_syokku_01_Texture = [[HPTexture alloc] initWithFile:@"tukuru_right_syokku_01.png"];
+tukuru_right_uturo_01_Texture = [[HPTexture alloc] initWithFile:@"tukuru_right_uturo_01.png"];
+tukuru_right_uturo_02_Texture = [[HPTexture alloc] initWithFile:@"tukuru_right_uturo_02.png"];
+tukuru_right_warau_01_Texture = [[HPTexture alloc] initWithFile:@"tukuru_right_warau_01.png"];
+tukuru_right_warau_02_Texture = [[HPTexture alloc] initWithFile:@"tukuru_right_warau_02.png"];
+tukuru_rikimi_01_Texture = [[HPTexture alloc] initWithFile:@"tukuru_rikimi_01.png"];
+tukuru_rikimi_02_Texture = [[HPTexture alloc] initWithFile:@"tukuru_rikimi_02.png"];
+tukuru_ririsii_01_Texture = [[HPTexture alloc] initWithFile:@"tukuru_ririsii_01.png"];
+tukuru_sirafu_01_Texture = [[HPTexture alloc] initWithFile:@"tukuru_sirafu_01.png"];
+tukuru_sirafu_02_Texture = [[HPTexture alloc] initWithFile:@"tukuru_sirafu_02.png"];
+tukuru_sirafu_03_Texture = [[HPTexture alloc] initWithFile:@"tukuru_sirafu_03.png"];
+tukuru_sirafu_04_Texture = [[HPTexture alloc] initWithFile:@"tukuru_sirafu_04.png"];
+tukuru_sokoonantoka_01_Texture = [[HPTexture alloc] initWithFile:@"tukuru_sokoonantoka_01.png"];
+tukuru_syokku_01_Texture = [[HPTexture alloc] initWithFile:@"tukuru_syokku_01.png"];
+tukuru_uturo_01_Texture = [[HPTexture alloc] initWithFile:@"tukuru_uturo_01.png"];
+tukuru_uturo_02_Texture = [[HPTexture alloc] initWithFile:@"tukuru_uturo_02.png"];
+tukuru_warau_01_Texture = [[HPTexture alloc] initWithFile:@"tukuru_warau_01.png"];
+tukuru_warau_02_Texture = [[HPTexture alloc] initWithFile:@"tukuru_warau_02.png"];
+vvbansirotkr_nage01_Texture = [[HPTexture alloc] initWithFile:@"vvbansirotkr_nage01.png"];
+whitehaifun_Texture = [[HPTexture alloc] initWithFile:@"whitehaifun.png"];
+whitenumber0_Texture = [[HPTexture alloc] initWithFile:@"whitenumber0.png"];
+whitenumber1_Texture = [[HPTexture alloc] initWithFile:@"whitenumber1.png"];
+whitenumber2_Texture = [[HPTexture alloc] initWithFile:@"whitenumber2.png"];
+whitenumber3_Texture = [[HPTexture alloc] initWithFile:@"whitenumber3.png"];
+whitenumber4_Texture = [[HPTexture alloc] initWithFile:@"whitenumber4.png"];
+whitenumber5_Texture = [[HPTexture alloc] initWithFile:@"whitenumber5.png"];
+whitenumber6_Texture = [[HPTexture alloc] initWithFile:@"whitenumber6.png"];
+whitenumber7_Texture = [[HPTexture alloc] initWithFile:@"whitenumber7.png"];
+whitenumber8_Texture = [[HPTexture alloc] initWithFile:@"whitenumber8.png"];
+whitenumber9_Texture = [[HPTexture alloc] initWithFile:@"whitenumber9.png"];
+whitescore_Texture = [[HPTexture alloc] initWithFile:@"whitescore.png"];
+whitestage_Texture = [[HPTexture alloc] initWithFile:@"whitestage.png"];
+wwbankurotkr_nage03_Texture = [[HPTexture alloc] initWithFile:@"wwbankurotkr_nage03.png"];
+wwbansirotkr_nage03_Texture = [[HPTexture alloc] initWithFile:@"wwbansirotkr_nage03.png"];
+
+
+
+
+
+
+

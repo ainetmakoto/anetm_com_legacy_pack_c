@@ -1,0 +1,15 @@
+20130708 19:24:03 :202.212.4.172 :SC=anetm_to04 sCptok=AJN15900012Rnf9AluOkCBgXT6K4XaQcOp4apdvoicemusic Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20130708 19:24:03 :202.212.4.172 :SC=mymenu_to04 newif=1 suid=00012Rnf9AluOkCBgXT6K4XaQcOp4
+20130708 19:24:22 :202.212.4.172 :SC=anetm_to05 sSpnm=20130708192403AJN159 sCptok= sSpsppr=AJN15900012Rnf9AluOkCBgXT6K4XaQcOp4apdvoicemusic sSlcd=400138707887 sDate=2013-07-08 19:24:22 sType=USER sPric=100 sStkn=t5ggpvPed//VPunujtDdI4SGmUtyzkU00uZIm8rkOq7+/AIXrjWhLQ52j2dVoxPFnj8TLnaUAAk= Dumy=end  
+20130708 19:24:22 :202.212.4.172 :SC=mymenu_to05 newif=1 suid=
+20130708 19:24:26 :1.79.67.91 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=t5ggpvPed%2F%2FVPunujtDdI4SGmUtyzkU00uZIm8rkOq7%2B%2FAIXrjWhLQ52j2dVoxPFnj8TLnaUAAk%3D Dumy=end  
+20130708 19:24:26 :1.79.67.91 :SC=mymenu_to06 newif=1 suid=
+20130708 21:02:40 :202.212.4.172 :SC=mymenu_to04 sCptok=VL245100012SLPTRadhDt0HNdYo4EXOlOqaregmymenugame Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20130708 21:02:51 :202.212.4.172 :SC=mymenu_to05 sSpnm=20130708210240VL2451 sCptok= sSpsppr=VL245100012SLPTRadhDt0HNdYo4EXOlOqaregmymenugame sSlcd=200038205680 sDate=2013-07-08 21:02:51 sType=USER12 sPric=0 sStkn=Dj+J/1i2FklUOQ/GT5fBfTFYDeZw3EMLlK5ufwmPnuGzvVfYwzQiShRmvN9hCA9pikLdmo6duCI= Dumy=end  
+20130708 21:02:56 :1.78.22.165 :SC=mymenu_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=Dj%2BJ%2F1i2FklUOQ%2FGT5fBfTFYDeZw3EMLlK5ufwmPnuGzvVfYwzQiShRmvN9hCA9pikLdmo6duCI%3D Dumy=end  
+20130708 21:03:35 :1.78.22.165 :SC=mymenu_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=Dj%2BJ%2F1i2FklUOQ%2FGT5fBfTFYDeZw3EMLlK5ufwmPnuGzvVfYwzQiShRmvN9hCA9pikLdmo6duCI%3D Dumy=end  
+20130708 21:03:53 :202.212.4.172 :SC=mymenu_to04 sCptok=VL245100012SLPTRadhDt0HNdYo4EXOlOqaregmymenugame Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20130708 22:09:43 :150.70.97.114 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20130708 22:09:43 :150.70.97.114 :SC=anetm_to06 newif= suid=
+20130708 22:11:22 :150.70.75.161 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20130708 22:11:22 :150.70.75.161 :SC=anetm_to06 newif= suid=

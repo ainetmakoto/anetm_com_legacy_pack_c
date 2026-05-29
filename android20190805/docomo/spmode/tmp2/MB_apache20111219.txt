@@ -1,0 +1,8 @@
+20111219 01:29:55 :49.98.10.73 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=TsT¦4lfYexqVQapOeun0lZEkyW Dumy=end 
+20111219 01:30:06 :202.212.4.172 :SC=anetm_to04 sCptok=u1T11Treversiplus Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20111219 01:30:06 :202.212.4.172 :SC=anetm_to04 newif= suid=
+20111219 01:30:38 :202.212.4.172 :SC=anetm_to05 sSpnm=20111219013006u1T11T sCptok= sSpsppr=u1T11Treversiplus sSlcd=500015696849 sDate=2011-12-19 01:30:06 sType=USER sPric=110 sStkn=g/eUprVRvSxJwJK3rPg0Y6nJKtzzphwwPhBA1ePy4dFS43jDN+nIsIgn6p5IE73DvCJiNH26mjc= Dumy=end  
+20111219 01:30:38 :202.212.4.172 :SC=anetm_to05 newif= suid=
+20111219 01:30:43 :49.98.10.73 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=g%2FeUprVRvSxJwJK3rPg0Y6nJKtzzphwwPhBA1ePy4dFS43jDN%2BnIsIgn6p5IE73DvCJiNH26mjc%3D Dumy=end  
+20111219 01:30:43 :49.98.10.73 :SC=anetm_to06 newif= suid=
+20111219 15:38:48 :1.72.8.48 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=u5ei7yyWrjwSS§kRftaeD9kJEd Dumy=end 

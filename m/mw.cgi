@@ -1,0 +1,79 @@
+#!/usr/local/bin/perl
+$PCMOJPATH='/home/homepage/public_html/m';
+#$PCMOJPATH='/home/homepage/public_html/test/m';
+
+$StrQuery = '';
+$StrQuery = $ENV{'QUERY_STRING'};
+$zm="$sec$hour$mon$min$mday$year$Ipnam";
+
+$le=length($StrQuery)-2;
+$StrQuery2=substr($StrQuery,2,$le);
+
+	print "Content-type: text/html\n\n";
+
+	print "<html><!-- #BeginTemplate \"/Templates/etmpspd.dwt\" -->\n";
+	print "<head>\n";
+	print "<title>バーチャルコネクション</title>\n";
+	print "<meta http-equiv=\"Content-Type\" content=\"text/html; charset=Shift_JIS\">\n";
+	print "</head>\n";
+	print "<body bgcolor=\"#FFFFFF\">\n";
+	print "<center>しばらくお待ちください・・・</center>\n";
+	print "<form action=j.cgi method=POST name=Form>\n";
+	print "<SCRIPT language=JavaScript>\n";
+	print "<!--\n";
+	print "	history.go(1);\n";
+
+	print "if (!navigator.cookieEnabled ){\n";
+	print "	document.location.href = 'http://anetm.com/m/cookiechk.htm';\n";
+	print "}else{\n";
+
+	print "\n";
+	print "myNOWUD = '$StrQuery2';\n";
+	print "\n";
+	print "myUD = doLoadCookie('ud=');\n";
+	print "myMP = doLoadCookie('mp=');\n";
+	print "myWWS = doLoadCookie('wws=');\n";
+	print "myTIE = doLoadCookie('tie=');\n";
+	print "myAD = doLoadCookie('ad=');\n";
+	print "\n";
+	print "\n";
+	print "	setTimeout(\"doDSPPAGE()\", 3000);\n";
+	print "}\n";
+	print "\n";
+	print "function doLoadCookie(strobjName)\n";
+	print "{\n";
+	print "   objData = \"\";\n";
+	print "   objName = strobjName;\n";
+	print "   objCookie = document.cookie + \";\";\n";
+	print "\n";
+	print "\n";
+	print "   sta = objCookie.indexOf(objName);\n";
+	print "   if (sta != -1){\n";
+	print "     end = objCookie.indexOf(\";\",sta);\n";
+	print "     objData = unescape(objCookie.substring(sta + objName.length,end));\n";
+	print "\n";
+	print "   }\n";
+	print "   return objData;\n";
+	print "\n";
+	print "}\n";
+	print "\n";
+	print "function doDeleCookie(strobjName)\n";
+	print "{\n";
+	print "   objName = strobjName;\n";
+	print "   document.cookie = objName + \"=;expires=Thu,01-Jan-70 00:00:01 GMT\";\n";
+	print "\n";
+	print "}\n";
+	print "\n";
+	print "function doDSPPAGE()\n";
+	print "{\n";
+	print "top.location.href = 'http://anetm.com/m/mwx.cgi?x=$sec&AC=$StrQuery2&z=$zm&AC=$StrQuery2';\n";
+	print "}\n";
+	print "//-->\n";
+	print "</SCRIPT>\n";
+	print "</form>\n";
+	print "</body>\n";
+	print "<!-- #EndTemplate -->\n";
+	print "</html>\n";
+
+
+exit;

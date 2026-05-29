@@ -1,0 +1,1 @@
+20130208 20:23:20 :Err:0:150.70.75.161 :  SSTKN = ''   and concat(SP5YMD,SP5TIM) >= '2013020820:16:20'  Dumy=end  

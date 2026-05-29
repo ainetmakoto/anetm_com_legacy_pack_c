@@ -1,0 +1,17 @@
+20130108 15:48:26 :49.96.59.246 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=Tub0NoeLCSzwsMB78THQ73aGFc Dumy=end 
+20130108 15:48:34 :202.212.4.172 :SC=anetm_to04 sCptok=QFnDFkvoicemusic Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20130108 15:48:34 :202.212.4.172 :SC=anetm_to04 newif= suid=
+20130108 15:49:05 :202.212.4.172 :SC=anetm_to05 sSpnm=20130108154834QFnDFk sCptok= sSpsppr=QFnDFkvoicemusic sSlcd=500108873782 sDate=2013-01-08 15:48:34 sType=USER sPric=100 sStkn=QYmxTK1xTwZyrAWWP83oBkBgblWzs2o1+T35iPRsHYXU2KB2v4rm9jlSBMxgeio+mT1aHtktaPU= Dumy=end  
+20130108 15:49:05 :202.212.4.172 :SC=anetm_to05 newif= suid=
+20130108 15:49:11 :49.96.59.246 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=QYmxTK1xTwZyrAWWP83oBkBgblWzs2o1%2BT35iPRsHYXU2KB2v4rm9jlSBMxgeio%2BmT1aHtktaPU%3D Dumy=end  
+20130108 15:49:11 :49.96.59.246 :SC=anetm_to06 newif= suid=
+20130108 15:50:51 :49.96.59.246 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=QYmxTK1xTwZyrAWWP83oBkBgblWzs2o1%2BT35iPRsHYXU2KB2v4rm9jlSBMxgeio%2BmT1aHtktaPU%3D Dumy=end  
+20130108 15:50:51 :49.96.59.246 :SC=anetm_to06 newif= suid=
+20130108 15:58:02 :202.212.4.172 :SC=mymenu_to04 sCptok=pFw48100012SzDDhrUrzBDazEBuIchmyOm2regmymenuem Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20130108 15:58:15 :202.212.4.172 :SC=mymenu_to05 sSpnm=20130108155802pFw481 sCptok= sSpsppr=pFw48100012SzDDhrUrzBDazEBuIchmyOm2regmymenuem sSlcd=500108876136 sDate=2013-01-08 15:58:14 sType=USER12 sPric=0 sStkn=sPmkfS8HKZSFZ01HS3lnjbIjlly1K8n49It4Tgn/ey4mqOPeqEiHozlSBMxgeio+tI4Ovnr3pN4= Dumy=end  
+20130108 15:58:18 :49.96.59.246 :SC=mymenu_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=sPmkfS8HKZSFZ01HS3lnjbIjlly1K8n49It4Tgn%2Fey4mqOPeqEiHozlSBMxgeio%2BtI4Ovnr3pN4%3D Dumy=end  
+20130108 16:00:32 :49.96.59.246 :SC=mymenu_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=sPmkfS8HKZSFZ01HS3lnjbIjlly1K8n49It4Tgn%2Fey4mqOPeqEiHozlSBMxgeio%2BtI4Ovnr3pN4%3D Dumy=end  
+20130108 19:35:06 :150.70.172.235 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20130108 19:35:06 :150.70.172.235 :SC=anetm_to06 newif= suid=
+20130108 22:49:18 :150.70.75.161 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20130108 22:49:18 :150.70.75.161 :SC=anetm_to06 newif= suid=

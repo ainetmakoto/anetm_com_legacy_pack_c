@@ -1,0 +1,26 @@
+#!/bin/sh
+
+cd /virtual/hotel/public_html/www.hotelnow.jp/hayama/
+#PHP
+/usr/local/bin/php /virtual/hotel/public_html/www.hotelnow.jp/hayama/resclenbat.php
+#PHP
+/usr/local/bin/php /virtual/hotel/public_html/www.hotelnow.jp/hayama/resentyoselbat.php
+#PHP
+/usr/local/bin/php /virtual/hotel/public_html/www.hotelnow.jp/hayama/resentyoautocanbat.php
+
+#PHP
+/usr/local/bin/php /virtual/hotel/public_html/www.hotelnow.jp/hayama/resclenbat.php
+#PHP
+/usr/local/bin/php /virtual/hotel/public_html/www.hotelnow.jp/hayama/resentyoselbat.php
+#PHP
+/usr/local/bin/php /virtual/hotel/public_html/www.hotelnow.jp/hayama/resentyoautocanbat.php
+#PHP
+/usr/local/bin/php /virtual/hotel/public_html/www.hotelnow.jp/hayama/resentyo0autocanbat.php
+#PHP
+/usr/local/bin/php /virtual/hotel/public_html/www.hotelnow.jp/hayama/resentyo1autocanbat.php
+#PHP
+/usr/local/bin/php /virtual/hotel/public_html/www.hotelnow.jp/hayama/resentyoonenextselbat.php
+
+
+exit
+

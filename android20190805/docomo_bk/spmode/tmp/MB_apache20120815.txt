@@ -1,0 +1,18 @@
+20120815 00:12:54 :1.78.42.56 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=bK38CleVXssVVdsJmls7§J4b9b Dumy=end 
+20120815 00:13:01 :202.212.4.172 :SC=anetm_to04 sCptok=t0Ci0Creversiplus Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20120815 00:13:01 :202.212.4.172 :SC=anetm_to04 newif= suid=
+20120815 00:13:18 :202.212.4.172 :SC=anetm_to05 sSpnm=20120815001301t0Ci0C sCptok= sSpsppr=t0Ci0Creversiplus sSlcd=500065329100 sDate=2012-08-15 00:13:01 sType=USER sPric=110 sStkn=1RvXKSSf14b1MpWLyLLet6plMe0Gci6hXwOmgX0UGFXJPxrMjUwftBx3MAN0Xk8W4Zvfa2f6oIs= Dumy=end  
+20120815 00:13:18 :202.212.4.172 :SC=anetm_to05 newif= suid=
+20120815 00:13:24 :1.78.42.56 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=1RvXKSSf14b1MpWLyLLet6plMe0Gci6hXwOmgX0UGFXJPxrMjUwftBx3MAN0Xk8W4Zvfa2f6oIs%3D Dumy=end  
+20120815 00:13:24 :1.78.42.56 :SC=anetm_to06 newif= suid=
+20120815 07:09:42 :183.74.195.134 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=jEAE95f0ULB¦tLA6x§cgJfIuoX Dumy=end 
+20120815 07:09:52 :202.212.4.172 :SC=anetm_to04 sCptok=h79P79missionshot Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20120815 07:09:52 :202.212.4.172 :SC=anetm_to04 newif= suid=
+20120815 07:10:43 :202.212.4.172 :SC=anetm_to04 sCptok=h79P79missionshot Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20120815 07:10:43 :202.212.4.172 :SC=anetm_to04 newif= suid=
+20120815 07:10:45 :183.74.195.134 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=jEAE95f0ULB¦tLA6x§cgJfIuoX Dumy=end 
+20120815 09:52:22 :150.70.75.161 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20120815 09:52:22 :150.70.75.161 :SC=anetm_to06 newif= suid=
+20120815 17:59:08 :150.70.75.161 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20120815 17:59:08 :150.70.75.161 :SC=anetm_to06 newif= suid=
+20120815 23:19:10 :1.79.8.2 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=Qy0XudoFkYDutLA68TAK43§YuW Dumy=end 

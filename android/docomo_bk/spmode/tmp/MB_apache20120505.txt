@@ -1,0 +1,15 @@
+20120505 11:15:37 :202.212.4.172 :SC=mymenu_to04 sCptok=TBF20400012UAtW0AYMpc6RjD84Rb6uROmkdelmymenugps Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20120505 11:15:47 :202.212.4.172 :SC=mymenu_to05 sSpnm= sCptok= sSpsppr=TBF20400012UAtW0AYMpc6RjD84Rb6uROmkdelmymenugps sSlcd=500029864234 sDate=2012-05-05 11:15:37 sType=USER3 sPric=0 sStkn=gXiHGoW5N1JIg0I1XKRHf835gaM/eZM0KIfUvSc80B/km3AGcOWW5gI5cG+ePEpsdJaxADYg0/I= Dumy=end  
+20120505 11:15:52 :49.98.8.131 :SC=mymenu_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=gXiHGoW5N1JIg0I1XKRHf835gaM%2FeZM0KIfUvSc80B%2Fkm3AGcOWW5gI5cG%2BePEpsdJaxADYg0%2FI%3D Dumy=end  
+20120505 12:11:07 :202.212.4.172 :SC=mymenu_to04 sCptok=yCA16200012S44t6wva8X0PReGqUAh3DOsmregmymenugps Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20120505 12:22:14 :1.72.0.1 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=UZOaTZUMJzaIZX5yBWq4dS9lsY Dumy=end 
+20120505 12:22:59 :1.72.0.1 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=UZOaTZUMJzaIZX5yBWq4dS9lsY Dumy=end 
+20120505 19:31:23 :202.212.4.172 :SC=mymenu_to04 sCptok=GJV19500012ScNMoCF5Lx1oAB0fUcgtDOtMdelmymenugps Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20120505 19:54:01 :202.212.4.172 :SC=mymenu_to04 sCptok=tJs29200012RpLxzPNhga8CK59LHGWauOokdelmymenugps Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20120505 19:54:13 :202.212.4.172 :SC=mymenu_to05 sSpnm= sCptok= sSpsppr=tJs29200012RpLxzPNhga8CK59LHGWauOokdelmymenugps sSlcd=500028279943 sDate=2012-05-05 19:54:01 sType=USER3 sPric=0 sStkn=gaEglVyR4nFnKwRqoe19zlNDOeT7XFdkVimyXKvOWeRJcmMfjrWLccZAZsBUswIJzEAiiO9KyEw= Dumy=end  
+20120505 21:58:01 :1.78.14.183 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=lrewweTCyKXhoIFsHMGPyKrWvW Dumy=end 
+20120505 22:19:02 :49.98.8.148 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=io65T§X2ixiGZX59wf8HqCiJEe Dumy=end 
+20120505 22:19:33 :202.212.4.172 :SC=anetm_to04 sCptok=2MJ5MIreversiplus Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20120505 22:19:33 :202.212.4.172 :SC=anetm_to04 newif= suid=
+20120505 22:19:44 :49.98.8.148 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=io65T§X2ixiGZX59wf8HqCiJEe Dumy=end 
+20120505 22:20:44 :49.98.8.148 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=ctIGUxz8TNYRQapO¦bt7§H4azW Dumy=end 

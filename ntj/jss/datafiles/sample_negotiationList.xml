@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ebisgao version="1.0">
+	<businessList>
+		<business BUSINESS_ID="nego_id_01" BUSINESS_NAME="アザラシ観光タワー建設商談" REVISION="1" ALARM="true">
+			<!-- 商談基本情報 -->
+			<item id="PRIORITY" 	value="priority_high" />
+			<item id="STAGE" 		value="salesstage_excavation" />
+			<item id="STAGE_NAME" 	value="商談発掘" />
+			<item id="RANK" 		value="F" />
+			<item id="RANK_NAME" 	value="F" />
+			<item id="RANK_DATE" 	value="" />
+
+			<!-- 商談詳細情報 -->
+			<item id="ORDER_ID" 	value="nezu@cec-ltd.co.jp" />
+			<item id="ORDER_NAME" 	value="根津 義広" />
+			<item id="ORDER_POST_ID" 	value="CSA" />
+			<item id="ORDER_POST_NAME" 	value="CS事業部 CSA" />
+			<item id="ACCEPT_POST_ID" 	value="CSA" />
+			<item id="ACCEPT_POST_NAME" value="CS事業部 CSA" />
+			<item id="SALES_POST_ID" 	value="CSD" />
+			<item id="SALES_POST_NAME"  value="CS事業部 CSD" />
+			<item id="STOCK_KIND" 		value="0" />
+			<item id="CUSTOMER_KIND" 	value="1" />
+			<item id="CHANGE_DATE" 		value="" />
+			<item id="ORDER_TIME" 		value="2012/12/31" />
+			<item id="ORDER_AMOUNT" 	value="10000" />
+			<item id="INSPECT_TIME" 	value="" />
+			<item id="CONTRACT_TYPE" 	value="工事進行基準のコード" />
+			<item id="CONTRACT_TYPE_NAME" value="工事進行基準" />
+			<item id="PERIOD_FROM" 		value="" />
+			<item id="PERIOD_TO" 		value="" />
+			<item id="SALES_SUM" 		value="" />
+			<item id="COST_SUM" 		value="" />
+			<item id="PROFIT_SUM" 		value="" />
+			<item id="PROFIT_RATE" 		value="" />
+			<item id="PRODUCT_ID" 		value="000024" />
+			<item id="PRODUCT_NAME" 	value="Ralc" />
+			<item id="CUTOVER" 			value="" />
+			<item id="BRIEF" 			value="" />
+			<item id="CLIENT_NAME" 		value="北海道海洋物産「海の家」" />
+			<item id="CLIENT_ID" 		value="000001" />
+			<item id="PERSON" 			value="" />
+			<item id="DEVELOPMENT" 		value="" />
+			<item id="LOST_REASON" 		value="" />
+			<item id="CREATE_ID" 		value="loginID()" />
+			<item id="CREATE_NAME" 		value="loginName()" />
+			<item id="CREATE_DATE" 		value="" />
+			<item id="UPDATE_ID" 		value="loginID()" />
+			<item id="UPDATE_NAME" 		value="loginName()" />
+			<item id="UPDATE_DATE" 		value="" />
+			<item id="DELETE_FLG" 		value="false" />
+			<item id="DELETE_INFO" 		value="" />
+
+			<!-- 商談発掘ステージチェック -->
+			<item id="COMPANY_DESCRIPTION_FLAG" value="yet" />
+			<item id="PRODUCT_DESCRIPTION_FLAG" value="pre" />
+			<item id="DEMONSTRATION_FLAG" 		value="non" />
+			<item id="OUR_SERVICES_FLAG" 		value="pre" />
+			<item id="CASE_STUDIES_FLAG" 		value="non" />
+			<item id="PROJECT_NAME" 			value="えびすさん" />
+			<item id="BACKGROUND" 				value="" />
+			<item id="PURPOSE" 					value="" />
+			<item id="GOAL" 					value="" />
+			<item id="SETTLEMENT_AUTHORITY" 	value="" />
+			<item id="CONSTRUCTION_PERIOD">
+				<item id="CONSTRUCTION_PERIOD_START" value="" >
+				</item>
+				<item id="CONSTRUCTION_PERIOD_END" value="" >
+				</item>
+			</item>
+			<item id="OPERATING_SEASON" 		value="" />
+			<item id="BUDGET" 					value="" />
+
+			<!-- 商談情報整理ステージチェック -->
+			<item id="BUSINESS_ISSUES" value="" />
+			<item id="RFP_AVAILABLE">
+				<item id="RFP_AVAILABLE_FLAG" value="pre" >
+				</item>
+				<item id="RFP_AVAILABLE_FILE" value="" >
+				</item>
+			</item>
+			<item id="CONFLICT_FLAG" value="non" />
+			<item id="COMPARE_ARTICLE" 			value="" />
+			<item id="CONFLICT_MEASURES" 		value="" />
+			<item id="CONFIRM_DECISION_PROCESS">
+				<item id="CONFIRM_DECISION_PROCESS_FLAG" value="true" >
+				</item>
+				<item id="CONFIRM_DECISION_PROCESS" value="" >
+				</item>
+			</item>
+			<item id="CONFIRM_CRITERIA_DECISION">
+				<item id="CONFIRM_CRITERIA_DECISION_FLAG" value="true" >
+				</item>
+				<item id="CONFIRM_CRITERIA_DECISION" value="" >
+				</item>
+			</item>
+
+			<!-- 提案ステージチェック -->
+			<item id="PROPOSAL_PRESENT">
+				<item id="PROPOSAL_PRESENT_FLAG" value="true" >
+				</item>
+				<item id="PROPOSAL_PRESENT_FILE" value="" >
+				</item>
+			</item>
+
+			<!-- 見積提示ステージチェック -->
+			<item id="CONFIRM_PRESENT_ESTIMATES">
+				<item id="CONFIRM_PRESENT_ESTIMATES_ORDER_AMOUNT_FLAG" value="true" >
+				</item>
+				<item id="CONFIRM_PRESENT_ESTIMATES_ORDER_TIMING_FLAG" value="false" >
+				</item>
+<!-- いらない
+				<item id="CONFIRM_PRESENT_ESTIMATES_ORDER_AMOUNT" value="" >
+				</item>
+				<item id="CONFIRM_PRESENT_ESTIMATES_ORDER_TIMING" value="" >
+				</item>
+-->
+			</item>
+			<item id="OFFICIAL_ESTIMATES_PRESENT">
+				<item id="OFFICIAL_ESTIMATES_PRESENT_FLAG" value="true" >
+				</item>
+				<item id="OFFICIAL_ESTIMATES_PRESENT_FILE" value="" >
+				</item>
+			</item>
+
+			<!-- 契約手続きステージチェック -->
+			<item id="CONFIRM_PRESENT_ESTIMATES">
+				<item id="CONTRACT_PROCEDURES_AGREEMENT_CONTRACT_PROCEDURES_FLAG" value="" >
+				</item>
+				<item id="CONTRACT_PROCEDURES_AGREEMENT_CONTRACT_TERMS_FLAG" value="" >
+				</item>
+				<item id="CONTRACT_PROCEDURES_OBTAINING_CERTIFICATE_UNOFFICIAL_ANNOUNCEMENT_FLAG" value="" >
+				</item>
+				<item id="CONTRACT_PROCEDURES_OBTAINING_CERTIFICATE_UNOFFICIAL_ANNOUNCEMENT_FILE" value="" >
+				</item>
+				<item id="CONTRACT_PROCEDURES_PASSAGE_CONFIRMATION_INTERNAL_MEMO_FLAG" value="" >
+				</item>
+				<item id="CONTRACT_PROCEDURES_CONTRACT_ENTERED_INTO_FLAG" value="" >
+				</item>
+				<item id="CONTRACT_PROCEDURES_CONTRACT_ENTERED_INTO_FILE" value="" >
+				</item>
+				<item id="CONTRACT_PROCEDURES_OBTAIN_EVIDENCE_FLAG" value="" >
+				</item>
+				<item id="CONTRACT_PROCEDURES_OBTAIN_EVIDENCE_FILE" value="" >
+				</item>
+			</item>
+
+			<!-- 訪問履歴 -->
+			<ScheduleList>
+				<Schedule id="sche_nezu_20121003103132003"/>
+				<Schedule id="sche_nezu_20121002103132001"/>
+				<Schedule id="sche_nezu_20121001103132001"/>
+				<Schedule id="sche_nezu_20121017103132001"/>
+				<Schedule id="sche_nezu_20121017103132002"/>
+				<Schedule id="sche_nezu_20121017103132003"/>
+			</ScheduleList>
+
+			<!-- 工事進行基準/保守 -->
+			<costPlans>
+				<costPlan YEAR_MONTH="2012/11" SALES="1,000" COST="800" PROFIT="" PROFIT_RATE="" CREATE_ID="" CREATE_NAME="" CREATE_DATE="" />
+			</costPlans>
+		</business>
+	</businessList>
+</ebisgao>

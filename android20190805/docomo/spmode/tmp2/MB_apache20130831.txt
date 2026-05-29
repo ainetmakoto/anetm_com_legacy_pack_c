@@ -1,0 +1,6 @@
+20130831 13:34:40 :202.212.4.172 :SC=anetm_to04 sCptok=YDX52000012UDoTitcA7MBfOBLYCpERSOqCapdvoicemusic Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20130831 13:34:40 :202.212.4.172 :SC=mymenu_to04 newif=1 suid=00012UDoTitcA7MBfOBLYCpERSOqC
+20130831 18:59:20 :150.70.97.113 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20130831 18:59:20 :150.70.97.113 :SC=anetm_to06 newif= suid=
+20130831 19:00:34 :150.70.75.161 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20130831 19:00:34 :150.70.75.161 :SC=anetm_to06 newif= suid=

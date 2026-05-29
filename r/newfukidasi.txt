@@ -1,0 +1,134 @@
+banspamoji_hikari.png
+banspamoji_hikari2.png
+ban_draw.png
+kuronoban.png
+kuronobantosiro_1.png
+kuronobantosiro_2.png
+kuronoban_1.png
+kuronoban_win.png
+new_fukidasi_syo_01.png
+new_fukidasi_syo_02.png
+new_fukidasi_syo_03.png
+new_gamefinish.png
+new_gamefinish_1.png
+new_gamefinish_2.png
+new_gamelosefinish.png
+new_gamelosefinish_1.png
+new_gamelosefinish_2.png
+new_gamestart.png
+new_gamestart_1.png
+new_gamestart_2.png
+new_gamewinfinish.png
+new_gamewinfinish_1.png
+new_gamewinfinish_2.png
+sironoban.png
+sironobantokuro_1.png
+sironobantokuro_2.png
+sironoban_1.png
+sironoban_win.png
+teki_new_fukidasi_syo_01.png
+teki_new_fukidasi_syo_02.png
+teki_new_fukidasi_syo_03.png
+
+
+
+
+
+banspamoji_hikari_Texture
+banspamoji_hikari2_Texture
+ban_draw_Texture
+kuronoban_Texture
+kuronobantosiro_1_Texture
+kuronobantosiro_2_Texture
+kuronoban_1_Texture
+kuronoban_win_Texture
+new_fukidasi_syo_01_Texture
+new_fukidasi_syo_02_Texture
+new_fukidasi_syo_03_Texture
+new_gamefinish_Texture
+new_gamefinish_1_Texture
+new_gamefinish_2_Texture
+new_gamelosefinish_Texture
+new_gamelosefinish_1_Texture
+new_gamelosefinish_2_Texture
+new_gamestart_Texture
+new_gamestart_1_Texture
+new_gamestart_2_Texture
+new_gamewinfinish_Texture
+new_gamewinfinish_1_Texture
+new_gamewinfinish_2_Texture
+sironoban_Texture
+sironobantokuro_1_Texture
+sironobantokuro_2_Texture
+sironoban_1_Texture
+sironoban_win_Texture
+teki_new_fukidasi_syo_01_Texture
+teki_new_fukidasi_syo_02_Texture
+teki_new_fukidasi_syo_03_Texture
+
+
+*banspamoji_hikari_Texture,
+*banspamoji_hikari2_Texture,
+*ban_draw_Texture,
+*kuronoban_Texture,
+*kuronobantosiro_1_Texture,
+*kuronobantosiro_2_Texture,
+*kuronoban_1_Texture,
+*kuronoban_win_Texture,
+*new_fukidasi_syo_01_Texture,
+*new_fukidasi_syo_02_Texture,
+*new_fukidasi_syo_03_Texture,
+*new_gamefinish_Texture,
+*new_gamefinish_1_Texture,
+*new_gamefinish_2_Texture,
+*new_gamelosefinish_Texture,
+*new_gamelosefinish_1_Texture,
+*new_gamelosefinish_2_Texture,
+*new_gamestart_Texture,
+*new_gamestart_1_Texture,
+*new_gamestart_2_Texture,
+*new_gamewinfinish_Texture,
+*new_gamewinfinish_1_Texture,
+*new_gamewinfinish_2_Texture,
+*sironoban_Texture,
+*sironobantokuro_1_Texture,
+*sironobantokuro_2_Texture,
+*sironoban_1_Texture,
+*sironoban_win_Texture,
+*teki_new_fukidasi_syo_01_Texture,
+*teki_new_fukidasi_syo_02_Texture,
+*teki_new_fukidasi_syo_03_Texture,
+
+
+banspamoji_hikari_Texture = [[HPTexture alloc] initWithFile:@"banspamoji_hikari.png"];
+banspamoji_hikari2_Texture = [[HPTexture alloc] initWithFile:@"banspamoji_hikari2.png"];
+ban_draw_Texture = [[HPTexture alloc] initWithFile:@"ban_draw.png"];
+kuronoban_Texture = [[HPTexture alloc] initWithFile:@"kuronoban.png"];
+kuronobantosiro_1_Texture = [[HPTexture alloc] initWithFile:@"kuronobantosiro_1.png"];
+kuronobantosiro_2_Texture = [[HPTexture alloc] initWithFile:@"kuronobantosiro_2.png"];
+kuronoban_1_Texture = [[HPTexture alloc] initWithFile:@"kuronoban_1.png"];
+kuronoban_win_Texture = [[HPTexture alloc] initWithFile:@"kuronoban_win.png"];
+new_fukidasi_syo_01_Texture = [[HPTexture alloc] initWithFile:@"new_fukidasi_syo_01.png"];
+new_fukidasi_syo_02_Texture = [[HPTexture alloc] initWithFile:@"new_fukidasi_syo_02.png"];
+new_fukidasi_syo_03_Texture = [[HPTexture alloc] initWithFile:@"new_fukidasi_syo_03.png"];
+new_gamefinish_Texture = [[HPTexture alloc] initWithFile:@"new_gamefinish.png"];
+new_gamefinish_1_Texture = [[HPTexture alloc] initWithFile:@"new_gamefinish_1.png"];
+new_gamefinish_2_Texture = [[HPTexture alloc] initWithFile:@"new_gamefinish_2.png"];
+new_gamelosefinish_Texture = [[HPTexture alloc] initWithFile:@"new_gamelosefinish.png"];
+new_gamelosefinish_1_Texture = [[HPTexture alloc] initWithFile:@"new_gamelosefinish_1.png"];
+new_gamelosefinish_2_Texture = [[HPTexture alloc] initWithFile:@"new_gamelosefinish_2.png"];
+new_gamestart_Texture = [[HPTexture alloc] initWithFile:@"new_gamestart.png"];
+new_gamestart_1_Texture = [[HPTexture alloc] initWithFile:@"new_gamestart_1.png"];
+new_gamestart_2_Texture = [[HPTexture alloc] initWithFile:@"new_gamestart_2.png"];
+new_gamewinfinish_Texture = [[HPTexture alloc] initWithFile:@"new_gamewinfinish.png"];
+new_gamewinfinish_1_Texture = [[HPTexture alloc] initWithFile:@"new_gamewinfinish_1.png"];
+new_gamewinfinish_2_Texture = [[HPTexture alloc] initWithFile:@"new_gamewinfinish_2.png"];
+sironoban_Texture = [[HPTexture alloc] initWithFile:@"sironoban.png"];
+sironobantokuro_1_Texture = [[HPTexture alloc] initWithFile:@"sironobantokuro_1.png"];
+sironobantokuro_2_Texture = [[HPTexture alloc] initWithFile:@"sironobantokuro_2.png"];
+sironoban_1_Texture = [[HPTexture alloc] initWithFile:@"sironoban_1.png"];
+sironoban_win_Texture = [[HPTexture alloc] initWithFile:@"sironoban_win.png"];
+teki_new_fukidasi_syo_01_Texture = [[HPTexture alloc] initWithFile:@"teki_new_fukidasi_syo_01.png"];
+teki_new_fukidasi_syo_02_Texture = [[HPTexture alloc] initWithFile:@"teki_new_fukidasi_syo_02.png"];
+teki_new_fukidasi_syo_03_Texture = [[HPTexture alloc] initWithFile:@"teki_new_fukidasi_syo_03.png"];
+

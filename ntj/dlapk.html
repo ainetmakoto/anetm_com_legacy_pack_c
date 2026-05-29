@@ -1,0 +1,102 @@
+  <head>
+    <script type="text/javascript">
+	function getSercerfile(url){
+	alert("appmk download start!");
+
+		var method = "GET";
+		var xmlhttp = false;
+		var adress = url;
+		xmlhttp = new XMLHttpRequest();
+		xmlhttp.open(method, adress, true);
+
+		//受信時に起動するイベント
+		xmlhttp.onreadystatechange = function() {
+			// 正常に送信
+			if (xmlhttp.readyState == 4 && xmlhttp.status == 200) {
+//				alert(xmlhttp.responseText);
+				//コールバック
+			        //on_loaded(httpoj);
+	alert("appmk download OK!");
+
+			}
+		}
+		xmlhttp.setRequestHeader("Content-Type" , "application/x-www-form-urlencoded");
+		if(method == "GET"){
+			// GETで送信時
+			xmlhttp.send("");	// URLに変数内容を書き込んだので空データを送信
+		} else {
+			// POSTで送信時
+			xmlhttp.send(data);
+		}
+	}
+
+
+
+function getSercerfile2(url){
+location.href=url;
+}
+
+    </script>
+  </head>
+<h1>■T2アプリダウンロード</h1>
+<br />
+<br />
+●phpバージョン
+<br />
+<br />
+<form name="test3">
+<input type="button" value="T2appmk.apk" onClick="getSercerfile2('http://www.anetm.com/ntj/dl.php');">
+</form>
+●JavaScriptバージョン
+<br />
+<br />
+<form name="test">
+<input type="button" value="T2appmk.apk" onClick="getSercerfile('http://www.anetm.com/ntj/T2appmk.apk');">
+</form>
+<form name="test2">
+<input type="button" value="T2appmk.apk" onClick="getSercerfile2('http://www.anetm.com/ntj/T2appmk.apk');">
+</form>
+
+<br />
+<br />
+
+
+
+●href バージョン
+<br />
+<br />
+<a href="http://www.anetm.com/ntj/dl.php">php T2appmk.apk</a>
+<br />
+<br />
+<a href="http://www.anetm.com/ntj/T2appmk.apk">T2appmk.apk</a>
+<br />
+<a href="http://www.anetm.com/ntj/T2fileman.apk">T2fileman.apk</a>
+<br />
+<a href="http://www.anetm.com/ntj/T2ids.apk">T2ids.apk</a>
+<br />
+<a href="http://www.anetm.com/ntj/T2sys.apk">T2sys.apk</a>
+<br />
+<hr />
+<a href="http://61.121.247.23/ntj/T2appmk.apk">T2appmk.apk</a>
+<br />
+<a href="http://61.121.247.23/ntj/T2fileman.apk">T2fileman.apk</a>
+<br />
+<a href="http://61.121.247.23/ntj/T2ids.apk">T2ids.apk</a>
+<br />
+<a href="http://61.121.247.23/ntj/T2sys.apk">T2sys.apk</a>
+<br />
+<hr />
+<a href="http://www.anetm.com/ntj/t2sxml2ios/setumei/abc.pdf">abc.pdf</a>
+<br />
+<a href="http://www.anetm.com/ntj/t2sxml2ios/setumei/app1.txt">app1.txt</a>
+<br />
+<a href="http://www.anetm.com/ntj/t2sxml2ios/setumei/502135849.jpg">502135849.jpg</a>
+<br />
+<a href="http://www.anetm.com/ntj/t2sxml2ios/setumei/app1.html">app1.html</a>
+<br />
+
+<hr />
+Ainetmakoto(c) 2012
+
+
+

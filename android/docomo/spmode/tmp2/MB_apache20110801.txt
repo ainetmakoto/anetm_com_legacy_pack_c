@@ -1,0 +1,13 @@
+20110801 02:03:34 :1.66.97.51 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=y9ZV5DQ0wMd0DvmLhwfiHdBlrX Dumy=end 
+20110801 10:33:36 :49.98.10.39 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=FlIuwM7TySdNZX59tk2BoFhOEc Dumy=end 
+20110801 10:33:48 :202.212.4.172 :SC=anetm_to04 sCptok=bAXLAXgpsrecorderx Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20110801 15:11:50 :49.98.11.39 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=SNix6fkitfaRS§kR¦b9IvMtQEd Dumy=end 
+20110801 17:34:35 :1.72.3.218 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=CoYDJbDTxTaNXZwFrip3§KtSFb Dumy=end 
+20110801 17:35:00 :202.212.4.172 :SC=anetm_to04 sCptok=aHY5HWgpsrecorderx Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20110801 17:36:32 :202.212.4.172 :SC=anetm_to05 sSpnm=20110801173500aHY5HW sCptok= sSpsppr=aHY5HWgpsrecorderx sSlcd=500003583902 sDate=2011-08-01 17:35:00 sType=USER sPric=110 sStkn=gGndTjIrY6DSkLCHj1aRfyTwydyrYh6+Z9kmUMyBCWHW18aH+mYH/1yVrfMuTMH2 Dumy=end  
+20110801 17:36:57 :1.72.3.218 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=gGndTjIrY6DSkLCHj1aRfyTwydyrYh6%2BZ9kmUMyBCWHW18aH%2BmYH%2F1yVrfMuTMH2 Dumy=end  
+20110801 21:13:20 :110.163.227.108 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=Kw1Yw¦rGuG4upHErHMJSxLsPDb Dumy=end 
+20110801 21:44:58 :49.98.7.135 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=YNfJvp9QJYrYjVKhVCPYF8nRAa Dumy=end 
+20110801 21:45:11 :202.212.4.172 :SC=anetm_to04 sCptok=xLjsLivoicemusic Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20110801 21:45:30 :202.212.4.172 :SC=anetm_to05 sSpnm=20110801214511xLjsLi sCptok= sSpsppr=xLjsLivoicemusic sSlcd=500003605073 sDate=2011-08-01 21:45:11 sType=USER sPric=100 sStkn=je0zETgLpUsJCgE8tEMTOxoeT88yy7TEHd/DERnK+2fzrUpV9HFHanvZJdWVMvtx Dumy=end  
+20110801 21:45:39 :49.98.7.135 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=je0zETgLpUsJCgE8tEMTOxoeT88yy7TEHd%2FDERnK%2B2fzrUpV9HFHanvZJdWVMvtx Dumy=end  

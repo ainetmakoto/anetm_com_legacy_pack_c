@@ -1,0 +1,632 @@
+20120605 11:31:16 :114.179.106.39 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum =  
+usernum =  
+token =  
+----------------------------------------- 
+20120605 11:31:16 :114.179.106.39 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 10114 
+usernum =  
+token =  
+----------------------------------------- 
+20120605 11:32:15 :114.179.106.39 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 10114 
+usernum =  
+token =  
+----------------------------------------- 
+20120605 11:34:15 :114.179.106.39 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 10114 
+usernum =  
+token =  
+----------------------------------------- 
+20120605 11:36:16 :114.179.106.39 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 10114 
+usernum =  
+token =  
+----------------------------------------- 
+20120605 11:38:15 :114.179.106.39 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 10114 
+usernum =  
+token =  
+----------------------------------------- 
+20120605 11:40:15 :114.179.106.39 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 10114 
+usernum =  
+token =  
+----------------------------------------- 
+20120605 11:42:15 :114.179.106.39 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 10114 
+usernum =  
+token =  
+----------------------------------------- 
+20120605 11:44:15 :114.179.106.39 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 10114 
+usernum =  
+token =  
+----------------------------------------- 
+20120605 11:46:15 :114.179.106.39 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 10114 
+usernum =  
+token =  
+----------------------------------------- 
+20120605 11:48:15 :114.179.106.39 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 10114 
+usernum =  
+token =  
+----------------------------------------- 
+20120605 11:50:15 :114.179.106.39 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 10114 
+usernum =  
+token =  
+----------------------------------------- 
+20120605 11:52:15 :114.179.106.39 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 10114 
+usernum =  
+token =  
+----------------------------------------- 
+20120605 11:54:15 :114.179.106.39 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 10114 
+usernum =  
+token =  
+----------------------------------------- 
+20120605 11:56:15 :114.179.106.39 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 10114 
+usernum =  
+token =  
+----------------------------------------- 
+20120605 11:58:15 :114.179.106.39 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 10114 
+usernum =  
+token =  
+----------------------------------------- 
+20120605 12:00:16 :114.179.106.39 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 10114 
+usernum =  
+token =  
+----------------------------------------- 
+20120605 12:02:15 :114.179.106.39 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 10114 
+usernum =  
+token =  
+----------------------------------------- 
+20120605 12:04:16 :114.179.106.39 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 10114 
+usernum =  
+token =  
+----------------------------------------- 
+20120605 12:06:15 :114.179.106.39 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 10114 
+usernum =  
+token =  
+----------------------------------------- 
+20120605 12:08:15 :114.179.106.39 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 10114 
+usernum =  
+token =  
+----------------------------------------- 
+20120605 12:10:15 :114.179.106.39 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 10114 
+usernum =  
+token =  
+----------------------------------------- 
+20120605 12:12:15 :114.179.106.39 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 10114 
+usernum =  
+token =  
+----------------------------------------- 
+20120605 12:14:15 :114.179.106.39 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 10114 
+usernum =  
+token =  
+----------------------------------------- 
+20120605 12:16:16 :114.179.106.39 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 10114 
+usernum =  
+token =  
+----------------------------------------- 
+20120605 12:18:15 :114.179.106.39 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 10114 
+usernum =  
+token =  
+----------------------------------------- 
+20120605 12:20:15 :114.179.106.39 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 10114 
+usernum =  
+token =  
+----------------------------------------- 
+20120605 12:22:15 :114.179.106.39 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 10114 
+usernum =  
+token =  
+----------------------------------------- 
+20120605 12:24:15 :114.179.106.39 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 10114 
+usernum =  
+token =  
+----------------------------------------- 
+20120605 12:26:15 :114.179.106.39 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 10114 
+usernum =  
+token =  
+----------------------------------------- 
+20120605 12:28:16 :114.179.106.39 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 10114 
+usernum =  
+token =  
+----------------------------------------- 
+20120605 12:30:15 :114.179.106.39 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 10114 
+usernum =  
+token =  
+----------------------------------------- 
+20120605 12:32:15 :114.179.106.39 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 10114 
+usernum =  
+token =  
+----------------------------------------- 
+20120605 12:34:16 :114.179.106.39 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 10114 
+usernum =  
+token =  
+----------------------------------------- 
+20120605 12:36:15 :114.179.106.39 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 10114 
+usernum =  
+token =  
+----------------------------------------- 
+20120605 12:38:15 :114.179.106.39 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 10114 
+usernum =  
+token =  
+----------------------------------------- 
+20120605 12:40:16 :114.179.106.39 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 10114 
+usernum =  
+token =  
+----------------------------------------- 
+20120605 12:42:15 :114.179.106.39 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 10114 
+usernum =  
+token =  
+----------------------------------------- 
+20120605 12:44:15 :114.179.106.39 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 10114 
+usernum =  
+token =  
+----------------------------------------- 
+20120605 12:46:16 :114.179.106.39 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 10114 
+usernum =  
+token =  
+----------------------------------------- 
+20120605 12:48:15 :114.179.106.39 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 10114 
+usernum =  
+token =  
+----------------------------------------- 
+20120605 12:50:15 :114.179.106.39 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 10114 
+usernum =  
+token =  
+----------------------------------------- 
+20120605 12:52:16 :114.179.106.39 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 10114 
+usernum =  
+token =  
+----------------------------------------- 
+20120605 12:54:15 :114.179.106.39 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 10114 
+usernum =  
+token =  
+----------------------------------------- 
+20120605 12:56:15 :114.179.106.39 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 10114 
+usernum =  
+token =  
+----------------------------------------- 
+20120605 12:58:16 :114.179.106.39 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 10114 
+usernum =  
+token =  
+----------------------------------------- 
+20120605 13:00:15 :114.179.106.39 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 10114 
+usernum =  
+token =  
+----------------------------------------- 
+20120605 13:02:15 :114.179.106.39 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 10114 
+usernum =  
+token =  
+----------------------------------------- 
+20120605 13:04:15 :114.179.106.39 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 10114 
+usernum =  
+token =  
+----------------------------------------- 
+20120605 13:06:15 :114.179.106.39 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 10114 
+usernum =  
+token =  
+----------------------------------------- 
+20120605 13:08:15 :114.179.106.39 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 10114 
+usernum =  
+token =  
+----------------------------------------- 
+20120605 13:10:16 :114.179.106.39 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 10114 
+usernum =  
+token =  
+----------------------------------------- 
+20120605 13:12:15 :114.179.106.39 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 10114 
+usernum =  
+token =  
+----------------------------------------- 
+20120605 13:14:15 :114.179.106.39 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 10114 
+usernum =  
+token =  
+----------------------------------------- 
+20120605 13:15:56 :114.179.106.39 :SC=login 
+----------------------------------------- 
+SC = login 
+userid = isi 
+pass = isipass 
+servicenum = selfservicenum 
+devicenum = selfdevicenum 
+----------------------------------------- 
+20120605 13:15:56 :114.179.106.39 :SC=login 
+----------------------------------------- 
+SC = login 
+userid = isi 
+pass = isipass 
+servicenum = selfservicenum 
+devicenum = selfdevicenum 
+----------------------------------------- 
+20120605 13:15:57 :114.179.106.39 :SC=appgetlist 
+----------------------------------------- 
+SC = appgetlist 
+servicenum = 1 
+devicenum = 10114 
+usernum = 0001 
+token = user20120217140400_5 
+lang = jp 
+kind = 1 
+----------------------------------------- 
+20120605 13:15:58 :114.179.106.39 :SC=appgetlist 
+----------------------------------------- 
+SC = appgetlist 
+servicenum = 1 
+devicenum = 10114 
+usernum = 0001 
+token = user20120217140400_5 
+lang = jp 
+kind = 1 
+----------------------------------------- 
+20120605 13:16:15 :114.179.106.39 :SC=msggetlist 
+----------------------------------------- 
+SC = msggetlist 
+servicenum = 1 
+devicenum = 10114 
+usernum = 0001 
+token = user20120217140400_5 
+lang = jp 
+----------------------------------------- 
+20120605 13:16:15 :114.179.106.39 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 10114 
+usernum = 0001 
+token = user20120217140400_5 
+----------------------------------------- 
+20120605 13:16:30 :114.179.106.39 :SC=filegetlist 
+----------------------------------------- 
+SC = filegetlist 
+servicenum = 1 
+devicenum = 10114 
+usernum = 0001 
+token = user20120217140400_5 
+lang = jp 
+kind = 2 
+----------------------------------------- 
+20120605 13:16:34 :114.179.106.39 :SC=explanationdownload 
+----------------------------------------- 
+SC = explanationdownload 
+servicenum = 1 
+devicenum = 10114 
+usernum = 0001 
+token = user20120217140400_5 
+contentnum = 001 
+lang = jp 
+----------------------------------------- 
+20120605 13:16:37 :114.179.106.39 :SC=filegetdownload 
+----------------------------------------- 
+SC = filegetdownload 
+servicenum = 1 
+devicenum = 10114 
+usernum = 0001 
+token = user20120217140400_5 
+contentnum = 001 
+----------------------------------------- 
+20120605 13:16:44 :114.179.106.39 :SC=filegetdownload 
+----------------------------------------- 
+SC = filegetdownload 
+servicenum = 1 
+devicenum = 10114 
+usernum = 0001 
+token = user20120217140400_5 
+contentnum = 001 
+----------------------------------------- 
+20120605 13:16:59 :114.179.106.39 :SC=explanationdownload 
+----------------------------------------- 
+SC = explanationdownload 
+servicenum = 1 
+devicenum = 10114 
+usernum = 0001 
+token = user20120217140400_5 
+contentnum = 001 
+lang = jp 
+----------------------------------------- 
+20120605 13:17:11 :114.179.106.39 :SC=appgetlist 
+----------------------------------------- 
+SC = appgetlist 
+servicenum = 1 
+devicenum = 10114 
+usernum = 0001 
+token = user20120217140400_5 
+lang = jp 
+kind = 1 
+----------------------------------------- 
+20120605 13:18:15 :114.179.106.39 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 10114 
+usernum =  
+token =  
+----------------------------------------- 
+20120605 13:20:15 :114.179.106.39 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 10114 
+usernum =  
+token =  
+----------------------------------------- 
+20120605 13:22:16 :114.179.106.39 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 10114 
+usernum =  
+token =  
+----------------------------------------- 
+20120605 13:22:59 :114.179.106.39 :SC=login 
+----------------------------------------- 
+SC = login 
+userid = isi 
+pass = isipass 
+servicenum = selfservicenum 
+devicenum = selfdevicenum 
+----------------------------------------- 
+20120605 13:22:59 :114.179.106.39 :SC=appgetlist 
+----------------------------------------- 
+SC = appgetlist 
+servicenum = 1 
+devicenum = 10114 
+usernum = 0001 
+token = user20120217140400_5 
+lang = jp 
+kind = 1 
+----------------------------------------- 
+20120605 13:23:02 :114.179.106.39 :SC=appgetlist 
+----------------------------------------- 
+SC = appgetlist 
+servicenum = 1 
+devicenum = 10114 
+usernum = 0001 
+token = user20120217140400_5 
+lang = jp 
+kind = 1 
+----------------------------------------- 
+20120605 13:23:10 :114.179.106.39 :SC=explanationdownload 
+----------------------------------------- 
+SC = explanationdownload 
+servicenum = 1 
+devicenum = 10114 
+usernum = 0001 
+token = user20120217140400_5 
+contentnum = 01 
+lang = jp 
+----------------------------------------- 
+20120605 13:23:13 :114.179.106.39 :SC=explanationdownload 
+----------------------------------------- 
+SC = explanationdownload 
+servicenum = 1 
+devicenum = 10114 
+usernum = 0001 
+token = user20120217140400_5 
+contentnum = 01 
+lang = jp 
+----------------------------------------- 
+20120605 13:24:15 :114.179.106.39 :SC=msggetlist 
+----------------------------------------- 
+SC = msggetlist 
+servicenum = 1 
+devicenum = 10114 
+usernum = 0001 
+token = user20120217140400_5 
+lang = jp 
+----------------------------------------- 
+20120605 13:24:16 :114.179.106.39 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = 10114 
+usernum = 0001 
+token = user20120217140400_5 
+----------------------------------------- 

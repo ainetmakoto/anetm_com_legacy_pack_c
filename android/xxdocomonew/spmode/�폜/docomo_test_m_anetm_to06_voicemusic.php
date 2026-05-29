@@ -1,0 +1,26 @@
+<?php
+//メインのルーチン
+// 文字セットの定義
+define("CHARSET", "SJIS");
+
+$debug_sql='';
+
+//docomo サーバへのコールストリング()()
+$docomo_call_str = "";
+
+////////////////////////////////////////////////////
+
+$sscname='voicemusic';  //VoiceMusic のサブphp
+
+////////////////////////////////////////////////////
+
+$SC="anetm_to06";
+
+$testflg=1;  //テスト
+//$testflg=0;  //本番
+
+
+//サブ
+require_once("./mainsub.php");
+
+?>

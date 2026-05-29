@@ -1,0 +1,512 @@
+20120712 14:48:28 :180.4.246.57 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum =  
+usernum =  
+token =  
+----------------------------------------- 
+20120712 14:48:29 :180.4.246.57 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = t2sid001 
+usernum =  
+token =  
+----------------------------------------- 
+20120712 14:48:29 :180.4.246.57 :SC=iosdevicetorkn 
+----------------------------------------- 
+SC = iosdevicetorkn 
+servicenum = 1 
+devicenum = t2sid001 
+usernum =  
+token =  
+iosdevicetorkn = bb0b64b77ebcac2092f6fe644d4db04e39d577c9228cf2187d8f87877aff8234 
+----------------------------------------- 
+20120712 14:48:38 :180.4.246.57 :SC=login 
+----------------------------------------- 
+SC = login 
+userid = isi 
+pass = isipass 
+servicenum = selfservicenum 
+devicenum = selfdevicenum 
+----------------------------------------- 
+20120712 14:48:38 :180.4.246.57 :SC=appgetlist 
+----------------------------------------- 
+SC = appgetlist 
+servicenum = 1 
+devicenum = t2sid001 
+usernum = 0001 
+token = user20120217140400_5 
+lang = jp 
+kind = 1 
+----------------------------------------- 
+20120712 14:48:44 :180.4.246.57 :SC=filegetlist 
+----------------------------------------- 
+SC = filegetlist 
+servicenum = 1 
+devicenum = t2sid001 
+usernum = 0001 
+token = user20120217140400_5 
+lang = jp 
+kind = 2 
+----------------------------------------- 
+20120712 14:48:50 :180.4.246.57 :SC=explanationdownload 
+----------------------------------------- 
+SC = explanationdownload 
+servicenum = 1 
+devicenum = t2sid001 
+usernum = 0001 
+token = user20120217140400_5 
+contentnum = 005 
+lang = jp 
+----------------------------------------- 
+20120712 14:49:28 :180.4.246.57 :SC=msggetlist 
+----------------------------------------- 
+SC = msggetlist 
+servicenum = 1 
+devicenum = t2sid001 
+usernum = 0001 
+token = user20120217140400_5 
+lang = jp 
+----------------------------------------- 
+20120712 14:49:28 :180.4.246.57 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = t2sid001 
+usernum = 0001 
+token = user20120217140400_5 
+----------------------------------------- 
+20120712 14:51:28 :180.4.246.57 :SC=msggetlist 
+----------------------------------------- 
+SC = msggetlist 
+servicenum = 1 
+devicenum = t2sid001 
+usernum = 0001 
+token = user20120217140400_5 
+lang = jp 
+----------------------------------------- 
+20120712 14:51:28 :180.4.246.57 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = t2sid001 
+usernum = 0001 
+token = user20120217140400_5 
+----------------------------------------- 
+20120712 14:53:28 :180.4.246.57 :SC=msggetlist 
+----------------------------------------- 
+SC = msggetlist 
+servicenum = 1 
+devicenum = t2sid001 
+usernum = 0001 
+token = user20120217140400_5 
+lang = jp 
+----------------------------------------- 
+20120712 14:53:28 :180.4.246.57 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = t2sid001 
+usernum = 0001 
+token = user20120217140400_5 
+----------------------------------------- 
+20120712 14:55:28 :180.4.246.57 :SC=msggetlist 
+----------------------------------------- 
+SC = msggetlist 
+servicenum = 1 
+devicenum = t2sid001 
+usernum = 0001 
+token = user20120217140400_5 
+lang = jp 
+----------------------------------------- 
+20120712 14:55:28 :180.4.246.57 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = t2sid001 
+usernum = 0001 
+token = user20120217140400_5 
+----------------------------------------- 
+20120712 14:57:28 :180.4.246.57 :SC=msggetlist 
+----------------------------------------- 
+SC = msggetlist 
+servicenum = 1 
+devicenum = t2sid001 
+usernum = 0001 
+token = user20120217140400_5 
+lang = jp 
+----------------------------------------- 
+20120712 14:57:28 :180.4.246.57 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = t2sid001 
+usernum = 0001 
+token = user20120217140400_5 
+----------------------------------------- 
+20120712 15:15:14 :180.4.246.57 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum =  
+usernum =  
+token =  
+----------------------------------------- 
+20120712 15:15:15 :180.4.246.57 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = t2sid001 
+usernum =  
+token =  
+----------------------------------------- 
+20120712 15:15:15 :180.4.246.57 :SC=iosdevicetorkn 
+----------------------------------------- 
+SC = iosdevicetorkn 
+servicenum = 1 
+devicenum = t2sid001 
+usernum =  
+token =  
+iosdevicetorkn = bb0b64b77ebcac2092f6fe644d4db04e39d577c9228cf2187d8f87877aff8234 
+----------------------------------------- 
+20120712 15:15:22 :180.4.246.57 :SC=login 
+----------------------------------------- 
+SC = login 
+userid = isi 
+pass = isipass 
+servicenum = selfservicenum 
+devicenum = selfdevicenum 
+----------------------------------------- 
+20120712 15:15:22 :180.4.246.57 :SC=appgetlist 
+----------------------------------------- 
+SC = appgetlist 
+servicenum = 1 
+devicenum = t2sid001 
+usernum = 0001 
+token = user20120217140400_5 
+lang = jp 
+kind = 1 
+----------------------------------------- 
+20120712 15:15:28 :180.4.246.57 :SC=filegetlist 
+----------------------------------------- 
+SC = filegetlist 
+servicenum = 1 
+devicenum = t2sid001 
+usernum = 0001 
+token = user20120217140400_5 
+lang = jp 
+kind = 2 
+----------------------------------------- 
+20120712 15:15:29 :180.4.246.57 :SC=explanationdownload 
+----------------------------------------- 
+SC = explanationdownload 
+servicenum = 1 
+devicenum = t2sid001 
+usernum = 0001 
+token = user20120217140400_5 
+contentnum = 005 
+lang = jp 
+----------------------------------------- 
+20120712 15:15:32 :180.4.246.57 :SC=filegetdownload 
+----------------------------------------- 
+SC = filegetdownload 
+servicenum = 1 
+devicenum = t2sid001 
+usernum = 0001 
+token = user20120217140400_5 
+contentnum = 005 
+----------------------------------------- 
+20120712 15:16:14 :180.4.246.57 :SC=msggetlist 
+----------------------------------------- 
+SC = msggetlist 
+servicenum = 1 
+devicenum = t2sid001 
+usernum = 0001 
+token = user20120217140400_5 
+lang = jp 
+----------------------------------------- 
+20120712 15:16:14 :180.4.246.57 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = t2sid001 
+usernum = 0001 
+token = user20120217140400_5 
+----------------------------------------- 
+20120712 15:18:14 :180.4.246.57 :SC=msggetlist 
+----------------------------------------- 
+SC = msggetlist 
+servicenum = 1 
+devicenum = t2sid001 
+usernum = 0001 
+token = user20120217140400_5 
+lang = jp 
+----------------------------------------- 
+20120712 15:18:14 :180.4.246.57 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = t2sid001 
+usernum = 0001 
+token = user20120217140400_5 
+----------------------------------------- 
+20120712 15:20:14 :180.4.246.57 :SC=msggetlist 
+----------------------------------------- 
+SC = msggetlist 
+servicenum = 1 
+devicenum = t2sid001 
+usernum = 0001 
+token = user20120217140400_5 
+lang = jp 
+----------------------------------------- 
+20120712 15:20:14 :180.4.246.57 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = t2sid001 
+usernum = 0001 
+token = user20120217140400_5 
+----------------------------------------- 
+20120712 15:22:14 :180.4.246.57 :SC=msggetlist 
+----------------------------------------- 
+SC = msggetlist 
+servicenum = 1 
+devicenum = t2sid001 
+usernum = 0001 
+token = user20120217140400_5 
+lang = jp 
+----------------------------------------- 
+20120712 15:22:14 :180.4.246.57 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = t2sid001 
+usernum = 0001 
+token = user20120217140400_5 
+----------------------------------------- 
+20120712 15:24:14 :180.4.246.57 :SC=msggetlist 
+----------------------------------------- 
+SC = msggetlist 
+servicenum = 1 
+devicenum = t2sid001 
+usernum = 0001 
+token = user20120217140400_5 
+lang = jp 
+----------------------------------------- 
+20120712 15:24:14 :180.4.246.57 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = t2sid001 
+usernum = 0001 
+token = user20120217140400_5 
+----------------------------------------- 
+20120712 15:26:14 :180.4.246.57 :SC=msggetlist 
+----------------------------------------- 
+SC = msggetlist 
+servicenum = 1 
+devicenum = t2sid001 
+usernum = 0001 
+token = user20120217140400_5 
+lang = jp 
+----------------------------------------- 
+20120712 15:26:15 :180.4.246.57 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = t2sid001 
+usernum = 0001 
+token = user20120217140400_5 
+----------------------------------------- 
+20120712 15:28:14 :180.4.246.57 :SC=msggetlist 
+----------------------------------------- 
+SC = msggetlist 
+servicenum = 1 
+devicenum = t2sid001 
+usernum = 0001 
+token = user20120217140400_5 
+lang = jp 
+----------------------------------------- 
+20120712 15:28:14 :180.4.246.57 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = t2sid001 
+usernum = 0001 
+token = user20120217140400_5 
+----------------------------------------- 
+20120712 15:30:14 :180.4.246.57 :SC=msggetlist 
+----------------------------------------- 
+SC = msggetlist 
+servicenum = 1 
+devicenum = t2sid001 
+usernum = 0001 
+token = user20120217140400_5 
+lang = jp 
+----------------------------------------- 
+20120712 15:30:14 :180.4.246.57 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = t2sid001 
+usernum = 0001 
+token = user20120217140400_5 
+----------------------------------------- 
+20120712 15:32:14 :180.4.246.57 :SC=msggetlist 
+----------------------------------------- 
+SC = msggetlist 
+servicenum = 1 
+devicenum = t2sid001 
+usernum = 0001 
+token = user20120217140400_5 
+lang = jp 
+----------------------------------------- 
+20120712 15:32:15 :180.4.246.57 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = t2sid001 
+usernum = 0001 
+token = user20120217140400_5 
+----------------------------------------- 
+20120712 15:36:23 :180.4.246.57 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum =  
+usernum =  
+token =  
+----------------------------------------- 
+20120712 15:36:23 :180.4.246.57 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = t2sid001 
+usernum =  
+token =  
+----------------------------------------- 
+20120712 15:36:23 :180.4.246.57 :SC=iosdevicetorkn 
+----------------------------------------- 
+SC = iosdevicetorkn 
+servicenum = 1 
+devicenum = t2sid001 
+usernum = 0001 
+token = user20120217140400_5 
+iosdevicetorkn = bb0b64b77ebcac2092f6fe644d4db04e39d577c9228cf2187d8f87877aff8234 
+----------------------------------------- 
+20120712 15:36:27 :180.4.246.57 :SC=filegetlist 
+----------------------------------------- 
+SC = filegetlist 
+servicenum = 1 
+devicenum = t2sid001 
+usernum = 0001 
+token = user20120217140400_5 
+lang = jp 
+kind = 2 
+----------------------------------------- 
+20120712 15:36:30 :180.4.246.57 :SC=explanationdownload 
+----------------------------------------- 
+SC = explanationdownload 
+servicenum = 1 
+devicenum = t2sid001 
+usernum = 0001 
+token = user20120217140400_5 
+contentnum = 005 
+lang = jp 
+----------------------------------------- 
+20120712 15:36:32 :180.4.246.57 :SC=filegetdownload 
+----------------------------------------- 
+SC = filegetdownload 
+servicenum = 1 
+devicenum = t2sid001 
+usernum = 0001 
+token = user20120217140400_5 
+contentnum = 005 
+----------------------------------------- 
+20120712 15:37:22 :180.4.246.57 :SC=msggetlist 
+----------------------------------------- 
+SC = msggetlist 
+servicenum = 1 
+devicenum = t2sid001 
+usernum = 0001 
+token = user20120217140400_5 
+lang = jp 
+----------------------------------------- 
+20120712 15:37:22 :180.4.246.57 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = t2sid001 
+usernum = 0001 
+token = user20120217140400_5 
+----------------------------------------- 
+20120712 15:39:22 :180.4.246.57 :SC=msggetlist 
+----------------------------------------- 
+SC = msggetlist 
+servicenum = 1 
+devicenum = t2sid001 
+usernum = 0001 
+token = user20120217140400_5 
+lang = jp 
+----------------------------------------- 
+20120712 15:39:22 :180.4.246.57 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = t2sid001 
+usernum = 0001 
+token = user20120217140400_5 
+----------------------------------------- 
+20120712 15:41:23 :180.4.246.57 :SC=msggetlist 
+----------------------------------------- 
+SC = msggetlist 
+servicenum = 1 
+devicenum = t2sid001 
+usernum = 0001 
+token = user20120217140400_5 
+lang = jp 
+----------------------------------------- 
+20120712 15:41:23 :180.4.246.57 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = t2sid001 
+usernum = 0001 
+token = user20120217140400_5 
+----------------------------------------- 
+20120712 15:43:22 :180.4.246.57 :SC=msggetlist 
+----------------------------------------- 
+SC = msggetlist 
+servicenum = 1 
+devicenum = t2sid001 
+usernum = 0001 
+token = user20120217140400_5 
+lang = jp 
+----------------------------------------- 
+20120712 15:43:22 :180.4.246.57 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = t2sid001 
+usernum = 0001 
+token = user20120217140400_5 
+----------------------------------------- 
+20120712 15:45:22 :180.4.246.57 :SC=msggetlist 
+----------------------------------------- 
+SC = msggetlist 
+servicenum = 1 
+devicenum = t2sid001 
+usernum = 0001 
+token = user20120217140400_5 
+lang = jp 
+----------------------------------------- 
+20120712 15:45:22 :180.4.246.57 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = t2sid001 
+usernum = 0001 
+token = user20120217140400_5 
+----------------------------------------- 

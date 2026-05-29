@@ -1,0 +1,10 @@
+20120317 00:38:00 :202.212.4.172 :SC=mymenu_to04 sCptok=j0c30800012U9HCDkdZMF1WLNxhfDsSWOpEregmymenugps Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20120317 00:38:30 :202.212.4.172 :SC=mymenu_to05 sSpnm=20120317003800j0c308 sCptok= sSpsppr=j0c30800012U9HCDkdZMF1WLNxhfDsSWOpEregmymenugps sSlcd=500031380006 sDate=2012-03-17 00:38:00 sType=USER12 sPric=0 sStkn=2PKd5tCAw5Cm7D+zHWgQpBkTNHBCJqzrk1L0M8MSxiq++P+CVM0zAggr9tPg8ydLbgrC3lnCt/M= Dumy=end  
+20120317 00:38:34 :1.78.32.152 :SC=mymenu_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=2PKd5tCAw5Cm7D%2BzHWgQpBkTNHBCJqzrk1L0M8MSxiq%2B%2BP%2BCVM0zAggr9tPg8ydLbgrC3lnCt%2FM%3D Dumy=end  
+20120317 16:44:44 :49.98.7.158 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=MrbKPd§747WACwnMh7PXC8iOBa Dumy=end 
+20120317 16:44:55 :202.212.4.172 :SC=anetm_to04 sCptok=jGjPGjgpsrecorderx Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20120317 16:44:55 :202.212.4.172 :SC=anetm_to04 newif= suid=
+20120317 16:45:50 :49.98.7.158 :SC=anetm_to08 sSpnm=20120317164455jGjPGj sSpsppr=jGjPGjgpsrecorderx sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20120317 16:45:50 :49.98.7.158 :SC=anetm_to08 newif= suid=
+20120317 16:45:57 :49.98.7.158 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=MrbKPd§747WACwnMh7PXC8iOBa Dumy=end 
+20120317 21:00:03 :1.78.28.208 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=CIC9b§aOiXZ0Ko¦B5Yu9kYDjsX Dumy=end 

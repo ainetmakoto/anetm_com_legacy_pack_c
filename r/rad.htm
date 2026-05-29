@@ -1,0 +1,77 @@
+<html><!-- #BeginTemplate "/Templates/etmpspd.dwt" -->
+<head>
+<title>七福神のメールでビンゴ！</title>
+<meta http-equiv="Content-Type" content="text/html; charset=Shift_JIS">
+</head>
+<body bgcolor="#FFFFFF">
+<center>しばらくお待ちください・・・</center>
+<form action=r.cgi method=POST name=Form3>
+<SCRIPT language=JavaScript>
+<!--
+
+myNOWUD = '';
+
+myTAG1 = '';
+myTAG2 = '';
+myTAG3 = '';
+myTAG4 = '';
+myTAG5 = '';
+myTAG6 = '';
+myTAG7 = '';
+
+myUD = doLoadCookie('ud=');
+myMP = doLoadCookie('mp=');
+myAD = doLoadCookie('ad=');
+
+myGY = doLoadCookie('gy=');
+myO = doLoadCookie('oy=');
+mySY = doLoadCookie('sy=');
+
+myAT = doLoadCookie('at=');
+myPC = doLoadCookie('pc=');
+
+myCN = doLoadCookie('cn=');
+
+myKE = doLoadCookie('ke=');
+myN = doLoadCookie('nn=');
+myKI = doLoadCookie('ki=');
+
+if (myAD == ""){
+
+	document.location.href = 'http://anetm.com/m/';
+}else{
+	document.location.href = myAD;
+}
+
+
+function doLoadCookie(strobjName)
+{
+   objData = "";
+   objName = strobjName;
+   objCookie = document.cookie + ";";
+
+
+   sta = objCookie.indexOf(objName);
+   if (sta != -1){
+     end = objCookie.indexOf(";",sta);
+     objData = unescape(objCookie.substring(sta + objName.length,end));
+
+   }
+   return objData;
+
+}
+
+function doDeleCookie(strobjName)
+{
+   objName = strobjName;
+   document.cookie = objName + "=;expires=Thu,01-Jan-70 00:00:01 GMT";
+
+}
+
+
+//-->
+</SCRIPT>
+</form>
+</body>
+<!-- #EndTemplate -->
+</html>

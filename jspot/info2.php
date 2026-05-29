@@ -1,0 +1,4 @@
+<?PHP
+
+system("pwd");
+?>

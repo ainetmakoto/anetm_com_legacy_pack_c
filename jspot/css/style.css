@@ -1,0 +1,91 @@
+/* CSS Document */
+
+i {
+    margin-right:0.2em;
+}
+
+.brand-title-admin{
+    display: inline-block;
+    margin-bottom: 0px;
+    margin-left: 0.3em;
+    font-weight: 400;
+    text-align: center;
+    white-space: nowrap;
+    vertical-align: middle;
+    cursor: pointer;
+    -moz-user-select: none;
+    background-image: none;
+    border: 1px solid transparent;
+
+    color: #FFF;
+    background-color: #428BCA;
+    border-color: #357EBD;
+
+    padding: 1px 5px;
+    font-size: 12px;
+    line-height: 1.5;
+    border-radius: 3px;
+}
+.brand-title-center{
+    display: inline-block;
+    margin-bottom: 0px;
+    margin-left: 0.3em;
+    font-weight: 400;
+    text-align: center;
+    white-space: nowrap;
+    vertical-align: middle;
+    cursor: pointer;
+    -moz-user-select: none;
+    background-image: none;
+    border: 1px solid transparent;
+
+    color: #FFF;
+    background-color: #EC971F;
+    border-color: #985F0D;
+
+    padding: 1px 5px;
+    font-size: 12px;
+    line-height: 1.5;
+    border-radius: 3px;
+}
+.brand-title-branch{
+    display: inline-block;
+    margin-bottom: 0px;
+    margin-left: 0.3em;
+    font-weight: 400;
+    text-align: center;
+    white-space: nowrap;
+    vertical-align: middle;
+    cursor: pointer;
+    -moz-user-select: none;
+    background-image: none;
+    border: 1px solid transparent;
+
+    color: #FFF;
+    background-color: #449D44;
+    border-color: #398439;
+
+    padding: 1px 5px;
+    font-size: 12px;
+    line-height: 1.5;
+    border-radius: 3px;
+}
+
+.badge-default {
+  background-color: #777;
+}
+.badge-primary {
+  background-color: #428bca;
+}
+.badge-success {
+  background-color: #5cb85c;
+}
+.badge-info {
+  background-color: #5bc0de;
+}
+.badge-warning {
+  background-color: #f0ad4e;
+}
+.badge-danger {
+  background-color: #d9534f;
+}

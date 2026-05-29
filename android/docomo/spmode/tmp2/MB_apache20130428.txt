@@ -1,0 +1,5 @@
+20130428 07:31:35 :202.212.4.172 :SC=mymenu_to04 sCptok=U7V51500012Sgsptltxr4I3jtkMfJqEGOu8delmymenugps Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20130428 07:31:57 :202.212.4.172 :SC=mymenu_to05 sSpnm= sCptok= sSpsppr=U7V51500012Sgsptltxr4I3jtkMfJqEGOu8delmymenugps sSlcd=200015108362 sDate=2013-04-28 07:31:57 sType=USER3 sPric=0 sStkn=+XJ2ha5NkQ26RJFnO0sX/VEvHHWVlZGM+8zn2Z1wNm4LxIBuz1CbLFz5S3L0aH1vg31xqfFYozI= Dumy=end  
+20130428 07:32:00 :1.79.71.65 :SC=mymenu_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=%2BXJ2ha5NkQ26RJFnO0sX%2FVEvHHWVlZGM%2B8zn2Z1wNm4LxIBuz1CbLFz5S3L0aH1vg31xqfFYozI%3D Dumy=end  
+20130428 11:08:14 :202.212.4.172 :SC=anetm_to04 sCptok=0B740300012ScFCe68Bb2HmFW5QgNOj2Ormapdgpsrecorderx Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20130428 11:08:14 :202.212.4.172 :SC=mymenu_to04 newif=1 suid=00012ScFCe68Bb2HmFW5QgNOj2Orm

@@ -1,0 +1,12 @@
+20131222 06:04:16 :202.212.4.172 :SC=anetm_to04 sCptok=k1m29300012TLQucZpp08IKFeaT7Sb6NOnIapdvoicemusic Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20131222 06:04:16 :202.212.4.172 :SC=mymenu_to04 newif=1 suid=00012TLQucZpp08IKFeaT7Sb6NOnI
+20131222 08:43:17 :202.212.4.172 :SC=anetm_to04 sCptok=k1m29300012TLQucZpp08IKFeaT7Sb6NOnIapdvoicemusic Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20131222 08:43:17 :202.212.4.172 :SC=mymenu_to04 newif=1 suid=00012TLQucZpp08IKFeaT7Sb6NOnI
+20131222 18:12:52 :202.212.4.172 :SC=mymenu_to04 sCptok=kIC10900012SNeYlBGRG1ICwybD6dobBOs4regmymenugps Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20131222 18:13:07 :49.96.236.165 :SC=mymenu_to08 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20131222 21:10:38 :202.212.4.172 :SC=mymenu_to04 sCptok=PLA51100012Sr877TeQeGCdLiVj3oFShOsCregmymenugps Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20131222 21:10:53 :202.212.4.172 :SC=mymenu_to05 sSpnm=20131222211038PLA511 sCptok= sSpsppr=PLA51100012Sr877TeQeGCdLiVj3oFShOsCregmymenugps sSlcd=200069210924 sDate=2013-12-22 21:10:53 sType=USER12 sPric=0 sStkn=WjPaEtDMUPhrgabvNB4TAfwktIKlmMhytCWrbtZ9FrEUwq/S9htyEf8fIsper6jF8KvsnnzLenA= Dumy=end  
+20131222 21:11:07 :49.98.171.184 :SC=mymenu_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=WjPaEtDMUPhrgabvNB4TAfwktIKlmMhytCWrbtZ9FrEUwq%2FS9htyEf8fIsper6jF8KvsnnzLenA%3D Dumy=end  
+20131222 22:48:10 :202.212.4.172 :SC=mymenu_to04 sCptok=2Mn56300012UF85TYsxrW234ewNkcLTuOtkdelmymenugame Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20131222 22:48:31 :202.212.4.172 :SC=mymenu_to05 sSpnm= sCptok= sSpsppr=2Mn56300012UF85TYsxrW234ewNkcLTuOtkdelmymenugame sSlcd=500113001223 sDate=2013-12-22 22:48:31 sType=USER3 sPric=0 sStkn=pW7G13i2ClfNyAhGkIPs+NvZsmn11KI9ldvNji2F3SER9zWxv+o3ccU5XURn1YN7kE3ygfw5yr4= Dumy=end  
+20131222 22:48:40 :49.98.166.250 :SC=mymenu_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=pW7G13i2ClfNyAhGkIPs%2BNvZsmn11KI9ldvNji2F3SER9zWxv%2Bo3ccU5XURn1YN7kE3ygfw5yr4%3D Dumy=end  

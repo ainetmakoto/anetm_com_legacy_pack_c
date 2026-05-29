@@ -1,0 +1,4 @@
+20160112 17:10:43 :202.212.4.172 :SC=mymenu_to04 sCptok=cHA20300012SfYXbeFF74HYaOEdU3U1wOmEdelmymenuem Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20160112 17:10:47 :49.104.17.160 :SC=mymenu_to08 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20160112 17:11:29 :202.212.4.172 :SC=anetm_to04 sCptok=DHB51300012SfYXbeFF74HYaOEdU3U1wOmEapdvoicemusic Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20160112 17:11:29 :202.212.4.172 :SC=mymenu_to04 newif=1 suid=00012SfYXbeFF74HYaOEdU3U1wOmE

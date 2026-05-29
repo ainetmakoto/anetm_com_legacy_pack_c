@@ -1,0 +1,24 @@
+<html>
+ <script type="text/javascript">
+ function check(f){
+ flg=(f.elements('n1').selectedIndex==4);
+ if (!flg) f.elements('n2').value='';
+ f.elements('n2').parentNode.style.visibility=flg?'visible':'hidden';
+ }
+ </script>
+ 
+<body>
+ <form action="" method="">
+ <select name="n1" onchange="check(this.form)">
+ <option value="0">
+ <option value="1">選択1
+ <option value="2">選択2
+ <option value="3">選択3
+ <option value="4">その他
+ </select>
+ <span style="visibility:hidden;">
+ フリー入力：<input type="text" size=30 name="n2">
+ </span>
+ </form>
+ </body>
+ </html>

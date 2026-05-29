@@ -1,0 +1,2 @@
+20121003 12:10:41 :HIT!:1.66.102.94 :  SSTKN = '0QOifKlyp4oIiupnWjvjDN6Ab6Yoj0+WJBvBcjJ5Cw3cUv2u8x95Bsv5rFnL1c2bEtJNvpyrj0k='   and concat(SP5YMD,SP5TIM) >= '2012100312:03:41'  Dumy=end  
+20121003 13:16:47 :Err:0:150.70.194.169 :  SSTKN = ''   and concat(SP5YMD,SP5TIM) >= '2012100313:09:47'  Dumy=end  

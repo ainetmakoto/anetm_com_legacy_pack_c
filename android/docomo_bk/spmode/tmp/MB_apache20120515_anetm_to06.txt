@@ -1,0 +1,10 @@
+20120515 00:04:38 :110.163.6.163 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20120515 00:04:38 :110.163.6.163 :SC=anetm_to06 newif= suid=
+20120515 00:07:39 :110.163.225.234 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20120515 00:07:39 :110.163.225.234 :SC=anetm_to06 newif= suid=
+20120515 00:17:06 :110.163.6.8 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20120515 00:17:06 :110.163.6.8 :SC=anetm_to06 newif= suid=
+20120515 01:01:52 :150.70.75.161 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20120515 01:01:52 :150.70.75.161 :SC=anetm_to06 newif= suid=
+20120515 16:41:51 :150.70.97.43 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20120515 16:41:51 :150.70.97.43 :SC=anetm_to06 newif= suid=

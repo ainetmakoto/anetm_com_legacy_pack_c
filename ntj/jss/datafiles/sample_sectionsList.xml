@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ebisgao version="1.0">
+	<SectionsList>
+		<Section id="CS" name="クラウドサービス事業部" abbreviated_name="CS事業部">
+			<Section id="CSA" name="クラウドアプリケーションサービス部" abbreviated_name="CSA">
+				<Staff id="hiroyuki@cec-ltd.co.jp" name="濱脇広行" />
+				<Staff id="m-Tuj@cec-ltd.co.jp" name="辻正人" />
+				<Staff id="goa@cec-ltd.co.jp" name="柳沢洋一" />
+				<Staff id="M.Yokoi@cec-ltd.co.jp" name="横井みよ子" />
+				<Staff id="nezu@cec-ltd.co.jp" name="根津義広" />
+			</Section>
+			<Section id="CSB" name="クラウド基盤サービス部" abbreviated_name="CS基">
+				<Staff id="toshida@cec-ltd.co.jp" name="土志田宏人" />
+			</Section>
+			<Section id="CSD" name="データセンターサービス部" abbreviated_name="CSD">
+				<Staff id="mazda@cec-ltd.co.jp" name="松田慎一" />
+			</Section>
+			<Staff id="katayama@cec-ltd.co.jp" name="片山事業部長" />
+		</Section>
+	</SectionsList>
+</ebisgao>

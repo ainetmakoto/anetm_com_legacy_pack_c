@@ -1,0 +1,1121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ebisgao version="1.0">
+	<businessControlSets>
+		<item id="BUSINESS_ID" title="商談番号" page="negotiationbasepage">
+			<control controlType="text"
+					 valueId="BUSINESS_ID"
+					 settingValueAttr="BUSINESS_ID"
+					 gettingValueAttr="BUSINESS_ID"
+					 controlName=""
+					 required="true"
+					 maxSize="">
+			</control>
+		</item>
+		<item id="REVISION" title="版数" page="negotiationbasepage">
+			<control controlType="text"
+					 valueId="BUSINESS_ID"
+					 settingValueAttr="REVISION"
+					 gettingValueAttr="REVISION"
+					 controlName=""
+					 required="false"
+					 maxSize="">
+			</control>
+		</item>
+		<item id="BUSINESS_NAME" title="商談名称" page="negotiationbasepage">
+			<control controlType="text"
+					 valueId="BUSINESS_ID"
+					 settingValueAttr="val()"
+					 gettingValueAttr="val()"
+					 controlName=""
+					 required="true"
+					 maxSize="">
+			</control>
+		</item>
+		<item id="PRIORITY" title="優先度" page="negotiationbasepage">
+			<control controlType="dropDownList"
+					 valueId="PRIORITY"
+					 settingValueAttr="select()"
+					 gettingValueAttr="val()"
+					 controlName=""
+					 required="true"
+					 maxSize="">
+			</control>
+		</item>
+		<item id="STAGE" title="セールスステージ" page="negotiationbasepage">
+			<control controlType="dropDownList"
+					 valueId="STAGE"
+					 settingValueAttr="select()"
+					 gettingValueAttr="val()"
+					 controlName=""
+					 required="true"
+					 maxSize="">
+			</control>
+		</item>
+		<item id="STAGE_NAME" title="セールスステージ名称" page="negotiationbasepage">
+			<control controlType="dropDownList"
+					 valueId="STAGE"
+					 settingValueAttr=""
+					 gettingValueAttr="valName()"
+					 controlName="STAGE"
+					 required="true"
+					 maxSize="">
+			</control>
+		</item>
+		<item id="RANK" title="商談ランク" page="negotiationbasepage">
+			<control controlType="dropDownList"
+					 valueId="RANK"
+					 settingValueAttr="select()"
+					 gettingValueAttr="val()"
+					 controlName=""
+					 required="true"
+					 maxSize="">
+			</control>
+		</item>
+		<item id="RANK_NAME" title="商談ランク名称" page="negotiationbasepage">
+			<control controlType="dropDownList"
+					 valueId="RANK"
+					 settingValueAttr=""
+					 gettingValueAttr="valName()"
+					 controlName="RANK"
+					 required="true"
+					 maxSize="">
+			</control>
+		</item>
+		<item id="RANK_DATE" title="ランク変更日" page="negotiationbasepage">
+		</item>
+		<item id="PRODUCT_ID" title="商材" page="negotiationdetailpage_1">
+			<control controlType="text"
+					 valueId="PRODUCT_ID"
+					 settingValueAttr="PRODUCT_ID"
+					 gettingValueAttr="PRODUCT_ID"
+					 controlName=""
+					 required="false"
+					 maxSize="">
+			</control>
+		</item>
+		<item id="PRODUCT_NAME" title="商材名称" page="negotiationdetailpage_1">
+			<control controlType="dropDownList"
+					 valueId="PRODUCT_ID"
+					 settingValueAttr="val()"
+					 gettingValueAttr="val()"
+					 controlName=""
+					 required="false"
+					 maxSize="">
+			</control>
+		</item>
+		<item id="ORDER_ID" title="営業担当ID" page="negotiationdetailpage_2">
+			<control controlType="text"
+					 valueId="ORDER_ID"
+					 settingValueAttr="ORDER_ID"
+					 gettingValueAttr="ORDER_ID"
+					 controlName=""
+					 required="true"
+					 maxSize="">
+			</control>
+		</item>
+		<item id="ORDER_NAME" title="営業担当者名称" page="negotiationdetailpage_2">
+			<control controlType="text"
+					 valueId="ORDER_ID"
+					 settingValueAttr="val()"
+					 gettingValueAttr="val()"
+					 controlName="ORDER_NAME"
+					 required="false"
+					 maxSize="">
+			</control>
+		</item>
+		<item id="ORDER_POST_ID" title="営業担当部門ID" page="negotiationdetailpage_2">
+			<control controlType="text"
+					 valueId="ORDER_POST_ID"
+					 settingValueAttr="ORDER_POST_ID"
+					 gettingValueAttr="ORDER_POST_ID"
+					 controlName=""
+					 required="false"
+					 maxSize="">
+			</control>
+		</item>
+		<item id="ORDER_POST_NAME" title="営業担当部門名称" page="negotiationdetailpage_2">
+			<control controlType="text"
+					 valueId="ORDER_POST_ID"
+					 settingValueAttr="val()"
+					 gettingValueAttr="val()"
+					 controlName="ORDER_POST_NAME"
+					 required="false"
+					 maxSize="">
+			</control>
+		</item>
+		<item id="ACCEPT_POST_ID" title="受注担当部門ID" page="negotiationdetailpage_2">
+			<control controlType="text"
+					 valueId="ACCEPT_POST_ID"
+					 settingValueAttr="ACCEPT_POST_ID"
+					 gettingValueAttr="ACCEPT_POST_ID"
+					 controlName=""
+					 required="false"
+					 maxSize="">
+			</control>
+		</item>
+		<item id="ACCEPT_POST_NAME" title="受注担当部門名称" page="negotiationdetailpage_2">
+			<control controlType="text"
+					 valueId="ACCEPT_POST_ID"
+					 settingValueAttr="val()"
+					 gettingValueAttr="val()"
+					 controlName="ACCEPT_POST_NAME"
+					 required="false"
+					 maxSize="">
+			</control>
+		</item>
+		<item id="SALES_POST_ID" title="売上担当部門ID" page="negotiationdetailpage_2">
+			<control controlType="text"
+					 valueId="SALES_POST_ID"
+					 settingValueAttr="SALES_POST_ID"
+					 gettingValueAttr="SALES_POST_ID"
+					 controlName=""
+					 required="false"
+					 maxSize="">
+			</control>
+		</item>
+		<item id="SALES_POST_NAME" title="売上担当部門名称" page="negotiationdetailpage_2">
+			<control controlType="text"
+					 valueId="SALES_POST_ID"
+					 settingValueAttr="val()"
+					 gettingValueAttr="val()"
+					 controlName="SALES_POST_NAME"
+					 required="false"
+					 maxSize="">
+			</control>
+		</item>
+		<item id="CHANGE_DATE" title="受注情報変更日" page="">
+		</item>
+		<item id="ORDER_TIME" title="受注予定時期" page="negotiationbasepage">
+			<control controlType="date"
+					 valueId="SALES_POST_ID"
+					 settingValueAttr="val()"
+					 gettingValueAttr="val()"
+					 controlName=""
+					 required="false"
+					 maxSize="">
+				<conditions actionTiming="doBlur">
+					<condition property="value" value="">
+						<setting doAction="$('#CONFIRM_PRESENT_ESTIMATES_ORDER_TIMING-negotiationcheckpage_4').text($('#ORDER_TIME-negotiationbasepage').val());" />
+					</condition>
+				</conditions>
+			</control>
+		</item>
+		<item id="ORDER_AMOUNT" title="受注予定金額" page="negotiationbasepage">
+			<control controlType="money"
+					 valueId="ORDER_AMOUNT"
+					 settingValueAttr="val()"
+					 gettingValueAttr="val()"
+					 controlName=""
+					 required="true"
+					 maxSize="">
+				<conditions actionTiming="doBlur">
+					<condition property="value" value="">
+						<setting doAction="$('#CONFIRM_PRESENT_ESTIMATES_ORDER_AMOUNT-negotiationcheckpage_4').text($('#ORDER_AMOUNT-negotiationbasepage').val());" />
+					</condition>
+				</conditions>
+			</control>
+		</item>
+		<item id="INSPECT_TIME" title="検収予定時期" page="negotiationbasepage">
+			<control controlType="date"
+					 valueId="INSPECT_TIME"
+					 settingValueAttr="val()"
+					 gettingValueAttr="val()"
+					 controlName=""
+					 required="true"
+					 maxSize="">
+			</control>
+		</item>
+		<item id="CONTRACT_TYPE" title="契約形態" page="negotiationdetailpage_5">
+			<control controlType="dropDownList"
+					 valueId="CONTRACT_TYPE"
+					 settingValueAttr="select()"
+					 gettingValueAttr="val()"
+					 controlName=""
+					 required="false"
+					 maxSize="">
+				<conditions actionTiming="doChange">
+					<condition property="value" value="工事進行基準のコード,保守のコード">
+						<setting id="SALES_SUM" 			property="value" value="" />
+						<setting id="COST_SUM" 				property="value" value="" />
+						<setting id="PROFIT_SUM" 			property="value" value="" />
+						<setting id="SALES_SUM" 			property="readonly" value="true" />
+						<setting id="COST_SUM" 				property="readonly" value="true" />
+						<setting id="PROFIT_SUM" 			property="readonly" value="true" />
+					</condition>
+					<condition property="value" value="物販のコード,その他のコード">
+						<setting doAction="$('#COST_PLAN_TABLE-negotiationcostplanpage').find('div').remove();" />
+						<setting id="SALES_SUM" 			property="value" value="" />
+						<setting id="COST_SUM" 				property="value" value="" />
+						<setting id="PROFIT_SUM" 			property="value" value="" />
+						<setting id="SALES_SUM" 			property="readonly" value="false" />
+						<setting id="COST_SUM" 				property="readonly" value="false" />
+						<setting id="PROFIT_SUM" 			property="readonly" value="true" />
+					</condition>
+				</conditions>
+			</control>
+		</item>
+		<item id="CONTRACT_TYPE_NAME" title="契約形態名称" page="negotiationdetailpage_5">
+			<control controlType="dropDownList"
+					 valueId="CONTRACT_TYPE"
+					 settingValueAttr=""
+					 gettingValueAttr="valName()"
+					 controlName="CONTRACT_TYPE"
+					 required="false"
+					 maxSize="">
+			</control>
+		</item>
+		<item id="PERIOD_FROM" title="作業期間(FROM)" page="negotiationdetailpage_5">
+			<control controlType="date"
+					 valueId="PERIOD_FROM"
+					 settingValueAttr="val()"
+					 gettingValueAttr="val()"
+					 controlName=""
+					 required="false"
+					 maxSize="">
+			</control>
+		</item>
+		<item id="PERIOD_TO" title="作業期間(TO)" page="negotiationdetailpage_5">
+			<control controlType="date"
+					 valueId="PERIOD_TO"
+					 settingValueAttr="val()"
+					 gettingValueAttr="val()"
+					 controlName=""
+					 required="false"
+					 maxSize="">
+			</control>
+		</item>
+		<item id="SALES_SUM" title="売上計" page="negotiationdetailpage_5">
+			<control controlType="money"
+					 valueId="SALES_SUM"
+					 settingValueAttr="val()"
+					 gettingValueAttr="val()"
+					 controlName=""
+					 required="false"
+					 disabled="true"
+					 maxSize="">
+				<conditions actionTiming="doBlur">
+					<condition property="value" value="">
+						<setting doAction="$('#PROFIT_SUM-negotiationcheckpage_5').val(setProfitSum($('#SALES_SUM-negotiationcheckpage_5').val(), $('#COST_SUM-negotiationcheckpage_5').val()));" />
+					</condition>
+				</conditions>
+			</control>
+		</item>
+		<item id="COST_SUM" title="原価計" page="negotiationdetailpage_5">
+			<control controlType="money"
+					 valueId="COST_SUM"
+					 settingValueAttr="val()"
+					 gettingValueAttr="val()"
+					 controlName=""
+					 required="false"
+					 disabled="true"
+					 maxSize="">
+				<conditions actionTiming="doBlur">
+					<condition property="value" value="">
+						<setting doAction="$('#PROFIT_SUM-negotiationdetailpage_5').val(setProfitSum($('#SALES_SUM-negotiationdetailpage_5').val(), $('#COST_SUM-negotiationdetailpage_5').val()));" />
+					</condition>
+				</conditions>
+			</control>
+		</item>
+		<item id="PROFIT_SUM" title="粗利計" page="negotiationcostplanpage">
+			<control controlType="numeric"
+					 valueId="PROFIT_SUM"
+					 settingValueAttr="val()"
+					 gettingValueAttr="val()"
+					 controlName=""
+					 required="false"
+					 disabled="true"
+					 maxSize="">
+			</control>
+		</item>
+		<item id="PROFIT_RATE" title="粗利率" page="negotiationdetailpage_5">
+			<control controlType="numeric"
+					 valueId="PROFIT_RATE"
+					 settingValueAttr="val()"
+					 gettingValueAttr="val()"
+					 controlName=""
+					 required="false"
+					 maxSize=""
+					 digitsAfterDecimalPoint="2">
+			</control>
+		</item>
+		<item id="CUTOVER" title="稼働時期" page="negotiationdetailpage_1">
+			<control controlType="date"
+					 valueId="CUTOVER"
+					 settingValueAttr="val()"
+					 gettingValueAttr="val()"
+					 controlName=""
+					 required="false"
+					 maxSize="">
+			</control>
+		</item>
+		<item id="BRIEF" title="商談概要" page="negotiationdetailpage_3">
+			<control controlType="textarea"
+					 valueId="BRIEF"
+					 settingValueAttr="val()"
+					 gettingValueAttr="val()"
+					 controlName=""
+					 required="false"
+					 maxSize="">
+			</control>
+		</item>
+		<item id="STOCK_KIND" title="ストック区分" page="negotiationcheckpage_1" >
+			<control controlType="radioButton"
+					 valueId="STOCK_KIND"
+					 settingValueAttr="setRadio()"
+					 gettingValueAttr="getRadio()"
+					 controlName="STOCK_KIND"
+					 required="false"
+					 maxSize="">
+			</control>
+		</item>
+		<item id="CUSTOMER_KIND" title="顧客区分" page="negotiationdetailpage_4" >
+			<control controlType="radioButton"
+					 valueId="CUSTOMER_KIND"
+					 settingValueAttr="setRadio()"
+					 gettingValueAttr="getRadio()"
+					 controlName="CUSTOMER_KIND"
+					 required="false"
+					 maxSize="">
+			</control>
+		</item>
+		<item id="CLIENT_ID" title="顧客ID" page="negotiationbasepage">
+			<control controlType="text"
+					 valueId="CLIENT_ID"
+					 settingValueAttr="CLIENT_ID"
+					 gettingValueAttr="CLIENT_ID"
+					 controlName=""
+					 required="true"
+					 maxSize="">
+			</control>
+		</item>
+		<item id="CLIENT_NAME" title="顧客名称" page="negotiationbasepage">
+			<control controlType="text"
+					 valueId="CLIENT_ID"
+					 settingValueAttr="val()"
+					 gettingValueAttr="val()"
+					 controlName=""
+					 required="false"
+					 maxSize="">
+			</control>
+		</item>
+		<item id="PERSON" title="顧客担当者情報" page="negotiationdetailpage_4">
+			<control controlType="textarea"
+					 valueId="PERSON"
+					 settingValueAttr="val()"
+					 gettingValueAttr="val()"
+					 controlName=""
+					 required="false"
+					 maxSize="">
+			</control>
+		</item>
+		<item id="DEVELOPMENT" title="今後の展開" page="negotiationdetailpage_3">
+			<control controlType="textarea"
+					 valueId="DEVELOPMENT"
+					 settingValueAttr="val()"
+					 gettingValueAttr="val()"
+					 controlName=""
+					 required="false"
+					 maxSize="">
+			</control>
+		</item>
+		<item id="CREATE_ID" title="作成者ID" page="">
+		</item>
+		<item id="CREATE_NAME" title="作成者名称" page="">
+		</item>
+		<item id="CREATE_DATE" title="作成日" page="">
+		</item>
+		<item id="UPDATE_ID" title="更新者ID" page="">
+		</item>
+		<item id="UPDATE_NAME" title="更新者名称" page="">
+		</item>
+		<item id="UPDATE_DATE" title="更新日" page="">
+		</item>
+		<item id="DELETE_FLG" title="削除フラグ" page="">
+		</item>
+		<item id="DELETE_INFO" title="削除理由" page="">
+		</item>
+
+		<!-- 商談発掘ステージチェック -->
+		<item id="COMPANY_DESCRIPTION_FLAG" title="会社説明の有無" page="negotiationcheckpage_1" >
+			<control controlType="radioButton"
+					 valueId="COMPANY_DESCRIPTION_FLAG"
+					 settingValueAttr="setRadio()"
+					 gettingValueAttr="getRadio()"
+					 controlName="COMPANY_DESCRIPTION_FLAG"
+					 required="false"
+					 maxSize="">
+			</control>
+		</item>
+		<item id="PRODUCT_DESCRIPTION_FLAG" title="製品説明の有無" page="negotiationcheckpage_1" >
+			<control controlType="radioButton"
+					 valueId="PRODUCT_DESCRIPTION_FLAG"
+					 settingValueAttr="setRadio()"
+					 gettingValueAttr="getRadio()"
+					 controlName="PRODUCT_DESCRIPTION_FLAG"
+					 required="false"
+					 maxSize="">
+			</control>
+		</item>
+		<item id="DEMONSTRATION_FLAG" title="デモの有無" page="negotiationcheckpage_1" >
+			<control controlType="radioButton"
+					 valueId="DEMONSTRATION_FLAG"
+					 settingValueAttr="setRadio()"
+					 gettingValueAttr="getRadio()"
+					 controlName="DEMONSTRATION_FLAG"
+					 required="false"
+					 maxSize="">
+			</control>
+		</item>
+		<item id="OUR_SERVICES_FLAG" title="サービス紹介の有無" page="negotiationcheckpage_1" >
+			<control controlType="radioButton"
+					 valueId="OUR_SERVICES_FLAG"
+					 settingValueAttr="setRadio()"
+					 gettingValueAttr="getRadio()"
+					 controlName="OUR_SERVICES_FLAG"
+					 required="false"
+					 maxSize="">
+			</control>
+		</item>
+		<item id="CASE_STUDIES_FLAG" title="事例紹介の有無" page="negotiationcheckpage_1" >
+			<control controlType="radioButton"
+					 valueId="CASE_STUDIES_FLAG"
+					 settingValueAttr="setRadio()"
+					 gettingValueAttr="getRadio()"
+					 controlName="CASE_STUDIES_FLAG"
+					 required="false"
+					 maxSize="">
+			</control>
+		</item>
+		<item id="PROJECT_NAME" title="プロジェクト名" page="negotiationcheckpage_1" >
+			<control controlType="text"
+					 valueId="PROJECT_NAME"
+					 settingValueAttr="val()"
+					 gettingValueAttr="val()"
+					 controlName=""
+					 required="false"
+					 maxSize="">
+			</control>
+		</item>
+		<item id="BACKGROUND" value="背景" page="negotiationcheckpage_1" >
+			<control controlType="textarea"
+					 valueId="BACKGROUND"
+					 settingValueAttr="val()"
+					 gettingValueAttr="val()"
+					 controlName=""
+					 required="false"
+					 maxSize="">
+			</control>
+		</item>
+		<item id="PURPOSE" title="目的" page="negotiationcheckpage_1" >
+			<control controlType="textarea"
+					 valueId="PURPOSE"
+					 settingValueAttr="val()"
+					 gettingValueAttr="val()"
+					 controlName=""
+					 required="false"
+					 maxSize="">
+			</control>
+		</item>
+		<item id="GOAL" title="目標" page="negotiationcheckpage_1" >
+			<control controlType="textarea"
+					 valueId="GOAL"
+					 settingValueAttr="val()"
+					 gettingValueAttr="val()"
+					 controlName=""
+					 required="false"
+					 maxSize="">
+			</control>
+		</item>
+		<item id="SETTLEMENT_AUTHORITY" title="決済権限者" page="negotiationcheckpage_1" >
+			<control controlType="text"
+					 valueId="SETTLEMENT_AUTHORITY"
+					 settingValueAttr="val()"
+					 gettingValueAttr="val()"
+					 controlName=""
+					 required="false"
+					 maxSize="">
+			</control>
+		</item>
+		<item id="CONSTRUCTION_PERIOD" title="構築期間" page="negotiationcheckpage_1" >
+			<control controlType="date"
+					 valueId="CONSTRUCTION_PERIOD_START"
+					 settingValueAttr="val()"
+					 gettingValueAttr="val()"
+					 controlName=""
+					 required="false"
+					 maxSize="">
+			</control>
+			<control controlType="date"
+					 valueId="CONSTRUCTION_PERIOD_END"
+					 settingValueAttr="val()"
+					 gettingValueAttr="val()"
+					 controlName=""
+					 required="false"
+					 maxSize="">
+			</control>
+		</item>
+		<item id="OPERATING_SEASON" title="稼働時期" page="negotiationcheckpage_1" >
+			<control controlType="date"
+					 valueId="OPERATING_SEASON"
+					 settingValueAttr="val()"
+					 gettingValueAttr="val()"
+					 controlName=""
+					 required="false"
+					 maxSize="">
+			</control>
+		</item>
+		<item id="BUDGET" title="予算額" page="negotiationcheckpage_1" >
+			<control controlType="money"
+					 valueId="BUDGET"
+					 settingValueAttr="val()"
+					 gettingValueAttr="val()"
+					 controlName=""
+					 required="false"
+					 maxSize="">
+			</control>
+		</item>
+
+		<!-- 商談情報整理ステージチェック -->
+		<item id="BUSINESS_ISSUES" title="ビジネス課題" page="negotiationcheckpage_2">
+			<control controlType="textarea"
+					 valueId="BUSINESS_ISSUES"
+					 settingValueAttr="val()"
+					 gettingValueAttr="val()"
+					 controlName=""
+					 required="false"
+					 maxSize="">
+			</control>
+		</item>
+		<item id="RFP_AVAILABLE" title="RFP入手" page="negotiationcheckpage_2" >
+			<control controlType="radioButton"
+					 valueId="RFP_AVAILABLE_FLAG"
+					 settingValueAttr="setRadio()"
+					 gettingValueAttr="getRadio()"
+					 controlName="RFP_AVAILABLE_FLAG"
+					 required="false"
+					 maxSize="">
+			</control>
+			<control controlType="attachedFile"
+					 valueId="RFP_AVAILABLE_FILE"
+					 settingValueAttr="val()"
+					 gettingValueAttr="val()"
+					 controlName=""
+					 required="false"
+					 disabled="true"
+					 visibility="false"
+					 maxSize="">
+			</control>
+		</item>
+		<item id="CONFLICT_FLAG" title="競合" page="negotiationcheckpage_2">
+			<control controlType="radioButton"
+					 valueId="CONFLICT_FLAG"
+					 settingValueAttr="setRadio()"
+					 gettingValueAttr="getRadio()"
+					 controlName="CONFLICT_FLAG"
+					 required="false"
+					 maxSize="">
+			</control>
+		</item>
+		<item id="COMPARE_ARTICLE" title="比較資料" page="negotiationcheckpage_2">
+			<control controlType="attachedFile"
+					 valueId="COMPARE_ARTICLE"
+					 settingValueAttr="val()"
+					 gettingValueAttr="val()"
+					 controlName=""
+					 required="false"
+					 disabled="true"
+					 visibility="false"
+					 maxSize="">
+			</control>
+		</item>
+		<item id="CONFLICT_MEASURES" title="競合対策" page="negotiationcheckpage_2">
+			<control controlType="textarea"
+					 valueId="CONFLICT_MEASURES"
+					 settingValueAttr="val()"
+					 gettingValueAttr="val()"
+					 controlName=""
+					 required="false"
+					 maxSize="">
+			</control>
+		</item>
+		<item id="CONFIRM_DECISION_PROCESS" title="決定プロセス確認" page="negotiationcheckpage_2">
+			<control controlType="checkBox"
+					 valueId="CONFIRM_DECISION_PROCESS_FLAG"
+					 settingValueAttr="checkBox()"
+					 gettingValueAttr="checkBox()"
+					 controlName="CONFIRM_DECISION_PROCESS_FLAG"
+					 required="false"
+					 maxSize="">
+			</control>
+			<control controlType="textarea"
+					 valueId="CONFIRM_DECISION_PROCESS"
+					 settingValueAttr="val()"
+					 gettingValueAttr="val()"
+					 controlName=""
+					 required="false"
+					 maxSize="">
+			</control>
+		</item>
+		<item id="CONFIRM_CRITERIA_DECISION" title="決定判断基準確認" page="negotiationcheckpage_2">
+			<control controlType="checkBox"
+					 valueId="CONFIRM_CRITERIA_DECISION_FLAG"
+					 settingValueAttr="checkBox()"
+					 gettingValueAttr="checkBox()"
+					 controlName="CONFIRM_CRITERIA_DECISION_FLAG"
+					 required="false"
+					 maxSize="">
+			</control>
+			<control controlType="textarea"
+					 valueId="CONFIRM_CRITERIA_DECISION"
+					 settingValueAttr="val()"
+					 gettingValueAttr="val()"
+					 controlName=""
+					 required="false"
+					 maxSize="">
+			</control>
+		</item>
+
+		<!-- 提案ステージチェック -->
+		<item id="PROPOSAL_PRESENT" title="概算見積・提案書提示" page="negotiationcheckpage_3" >
+			<control controlType="checkBox"
+					 valueId="PROPOSAL_PRESENT_FLAG"
+					 settingValueAttr="checkBox()"
+					 gettingValueAttr="checkBox()"
+					 controlName="PROPOSAL_PRESENT_FLAG"
+					 required="false"
+					 maxSize="">
+			</control>
+			<control controlType="attachedFile"
+					 valueId="PROPOSAL_PRESENT_FILE"
+					 settingValueAttr="val()"
+					 gettingValueAttr="val()"
+					 controlName=""
+					 required="false"
+					 disabled="true"
+					 visibility="false"
+					 maxSize="">
+			</control>
+		</item>
+
+		<!-- 見積提示ステージチェック -->
+		<item id="CONFIRM_PRESENT_ESTIMATES" title="見積提示確認" page="negotiationcheckpage_4" >
+			<control controlType="checkBox"
+					 valueId="CONFIRM_PRESENT_ESTIMATES_ORDER_AMOUNT_FLAG"
+					 settingValueAttr="checkBox()"
+					 gettingValueAttr="checkBox()"
+					 controlName="CONFIRM_PRESENT_ESTIMATES_ORDER_AMOUNT_FLAG"
+					 required="false"
+					 maxSize="">
+			</control>
+			<control controlType="checkBox"
+					 valueId="CONFIRM_PRESENT_ESTIMATES_ORDER_TIMING_FLAG"
+					 settingValueAttr="checkBox()"
+					 gettingValueAttr="checkBox()"
+					 controlName="CONFIRM_PRESENT_ESTIMATES_ORDER_TIMING_FLAG"
+					 required="false"
+					 maxSize="">
+			</control>
+<!-- いらない
+			<control controlType="money"
+					 valueId="CONFIRM_PRESENT_ESTIMATES_ORDER_AMOUNT"
+					 settingValueAttr="text()"
+					 gettingValueAttr=""
+					 controlName=""
+					 required="false"
+					 maxSize="">
+			</control>
+			<control controlType="date"
+					 valueId="CONFIRM_PRESENT_ESTIMATES_ORDER_TIMING"
+					 settingValueAttr="text()"
+					 gettingValueAttr=""
+					 controlName=""
+					 required="false"
+					 maxSize="">
+			</control>
+-->
+		</item>
+		<item id="OFFICIAL_ESTIMATES_PRESENT" title="正式見積提示" page="negotiationcheckpage_4" >
+			<control controlType="checkBox"
+					 valueId="OFFICIAL_ESTIMATES_PRESENT_FLAG"
+					 settingValueAttr="checkBox()"
+					 gettingValueAttr="checkBox()"
+					 controlName="OFFICIAL_ESTIMATES_PRESENT_FLAG"
+					 required="false"
+					 maxSize="">
+			</control>
+			<control controlType="attachedFile"
+					 valueId="OFFICIAL_ESTIMATES_PRESENT_FILE"
+					 settingValueAttr="val()"
+					 gettingValueAttr="val()"
+					 controlName=""
+					 required="false"
+					 disabled="true"
+					 visibility="false"
+					 maxSize="">
+			</control>
+		</item>
+
+		<!-- 契約手続きステージチェック -->
+		<item id="CONFIRM_PRESENT_ESTIMATES" title="契約手続き確認" page="negotiationcheckpage_5" >
+			<control title="契約手続き合意の有無"
+					 controlType="checkBox"
+					 valueId="CONTRACT_PROCEDURES_AGREEMENT_CONTRACT_PROCEDURES_FLAG"
+					 settingValueAttr="checkBox()"
+					 gettingValueAttr="checkBox()"
+					 controlName="CONTRACT_PROCEDURES_AGREEMENT_CONTRACT_PROCEDURES_FLAG"
+					 required="false"
+					 maxSize="">
+			</control>
+			<control title="契約書条件合意の有無"
+					 controlType="checkBox"
+					 valueId="CONTRACT_PROCEDURES_AGREEMENT_CONTRACT_TERMS_FLAG"
+					 settingValueAttr="checkBox()"
+					 gettingValueAttr="checkBox()"
+					 controlName="CONTRACT_PROCEDURES_AGREEMENT_CONTRACT_TERMS_FLAG"
+					 required="false"
+					 maxSize="">
+			</control>
+			<control title="内示書入手の有無"
+					 controlType="checkBox"
+					 valueId="CONTRACT_PROCEDURES_OBTAINING_CERTIFICATE_UNOFFICIAL_ANNOUNCEMENT_FLAG"
+					 settingValueAttr="checkBox()"
+					 gettingValueAttr="checkBox()"
+					 controlName="CONTRACT_PROCEDURES_OBTAINING_CERTIFICATE_UNOFFICIAL_ANNOUNCEMENT_FLAG"
+					 required="false"
+					 maxSize="">
+			</control>
+			<control title="内示書ファイル"
+					 controlType="attachedFile"
+					 valueId="CONTRACT_PROCEDURES_OBTAINING_CERTIFICATE_UNOFFICIAL_ANNOUNCEMENT_FILE"
+					 settingValueAttr="val()"
+					 gettingValueAttr="val()"
+					 controlName=""
+					 required="false"
+					 disabled="true"
+					 visibility="false"
+					 maxSize="">
+			</control>
+			<control title="顧客稟議通過確認の有無"
+					 controlType="checkBox"
+					 valueId="CONTRACT_PROCEDURES_PASSAGE_CONFIRMATION_INTERNAL_MEMO_FLAG"
+					 settingValueAttr="checkBox()"
+					 gettingValueAttr="checkBox()"
+					 controlName="CONTRACT_PROCEDURES_PASSAGE_CONFIRMATION_INTERNAL_MEMO_FLAG"
+					 required="false"
+					 maxSize="">
+			</control>
+			<control title="契約書締結の有無"
+					 controlType="checkBox"
+					 valueId="CONTRACT_PROCEDURES_CONTRACT_ENTERED_INTO_FLAG"
+					 settingValueAttr="checkBox()"
+					 gettingValueAttr="checkBox()"
+					 controlName="CONTRACT_PROCEDURES_CONTRACT_ENTERED_INTO_FLAG"
+					 required="false"
+					 maxSize="">
+			</control>
+			<control title="契約書締結ファイル"
+					 controlType="attachedFile"
+					 valueId="CONTRACT_PROCEDURES_CONTRACT_ENTERED_INTO_FILE"
+					 settingValueAttr="val()"
+					 gettingValueAttr="val()"
+					 controlName=""
+					 required="false"
+					 disabled="true"
+					 visibility="false"
+					 maxSize="">
+			</control>
+			<control title="証憑取得の有無"
+					 controlType="checkBox"
+					 valueId="CONTRACT_PROCEDURES_OBTAIN_EVIDENCE_FLAG"
+					 settingValueAttr="checkBox()"
+					 gettingValueAttr="checkBox()"
+					 controlName="CONTRACT_PROCEDURES_OBTAIN_EVIDENCE_FLAG"
+					 required="false"
+					 maxSize="">
+			</control>
+			<control title="証憑ファイル"
+					 controlType="attachedFile"
+					 valueId="CONTRACT_PROCEDURES_OBTAIN_EVIDENCE_FILE"
+					 settingValueAttr="val()"
+					 gettingValueAttr="val()"
+					 controlName=""
+					 required="false"
+					 disabled="true"
+					 visibility="false"
+					 maxSize="">
+			</control>
+		</item>
+
+		<!-- 契約ステージチェック -->
+		<item id="" title="" page="negotiationcheckpage_6" >
+		</item>
+
+		<!-- 失注ステージチェック -->
+		<item id="LOST_REASON" title="失注理由" page="negotiationcheckpage_7" >
+			<control controlType="textarea"
+					 valueId="LOST_REASON"
+					 settingValueAttr="val()"
+					 gettingValueAttr="val()"
+					 controlName=""
+					 required="false"
+					 maxSize="">
+			</control>
+		</item>
+	</businessControlSets>
+
+	<!--
+	// =================================================================
+	// スワイプ制御情報
+	// =================================================================
+	-->
+	<businessSwipeControlSets>
+		<swipe page="negotiationbasepage" 		swipeleft="#negotiationdetailpage_1" swiperight="#negotiationcheckpage_7"/>
+		<swipe page="negotiationdetailpage_1" 	swipeleft="#negotiationdetailpage_2" swiperight="#negotiationbasepage"/>
+		<swipe page="negotiationdetailpage_2" 	swipeleft="#negotiationdetailpage_3" swiperight="#negotiationdetailpage_1"/>
+		<swipe page="negotiationdetailpage_3" 	swipeleft="#negotiationdetailpage_4" swiperight="#negotiationdetailpage_2"/>
+		<swipe page="negotiationdetailpage_4" 	swipeleft="#negotiationdetailpage_5" swiperight="#negotiationdetailpage_3"/>
+		<swipe page="negotiationdetailpage_5" 	swipeleft="#negotiationcostplanpage" swiperight="#negotiationdetailpage_4"/>
+		<swipe page="negotiationcostplanpage" 	swipeleft="#negotiationcheckpage_1"  swiperight="#negotiationdetailpage_5"/>
+		<swipe page="negotiationcheckpage_1" 	swipeleft="#negotiationcheckpage_2"  swiperight="#negotiationcostplanpage"/>
+		<swipe page="negotiationcheckpage_2" 	swipeleft="#negotiationcheckpage_3"  swiperight="#negotiationcheckpage_1"/>
+		<swipe page="negotiationcheckpage_3" 	swipeleft="#negotiationcheckpage_4"  swiperight="#negotiationcheckpage_2"/>
+		<swipe page="negotiationcheckpage_4" 	swipeleft="#negotiationcheckpage_5"  swiperight="#negotiationcheckpage_3"/>
+		<swipe page="negotiationcheckpage_5" 	swipeleft="#negotiationcheckpage_6"  swiperight="#negotiationcheckpage_4"/>
+		<swipe page="negotiationcheckpage_6" 	swipeleft="#negotiationcheckpage_7"  swiperight="#negotiationcheckpage_5"/>
+		<swipe page="negotiationcheckpage_7" 	swipeleft="#negotiationbasepage"	 swiperight="#negotiationcheckpage_6"/>
+	</businessSwipeControlSets>
+
+	<!--
+	// =================================================================
+	// 商談リスト制御情報
+	// =================================================================
+	-->
+	<htmlBusinessListControlSets>
+		<htmlContents appendTargetListId="#negotiation_list-negotiationlistpage" settingListCountId=""
+		html=
+			"&lt;li&gt;
+				&lt;a href='#negotiationbasepage' name='negotiationItem' BUSINESS_ID='#BUSINESS_ID#'&gt;
+					&lt;h3&gt; #BUSINESS_NAME# &lt;/h3&gt;
+					&lt;p&gt; #CLIENT_NAME# &lt;/p&gt;
+					&lt;p class='ui-li-aside' style='width:10%' &gt; &lt;img src='./images/crown#RANK#.gif' width='24' height='24' alt=''&gt;
+					&lt;br&gt; #STAGE_NAME# &lt;/p&gt;
+				&lt;/a&gt;
+			&lt;/li&gt;
+		"/>
+		<setItems>
+			<setItem item="BUSINESS_ID" targetString="#BUSINESS_ID#" />
+			<setItem item="BUSINESS_NAME" targetString="#BUSINESS_NAME#" />
+			<setItem item="CLIENT_NAME" targetString="#CLIENT_NAME#" />
+			<setItem item="RANK" targetString="#RANK#" />
+			<setItem item="STAGE_NAME" targetString="#STAGE_NAME#" />
+		</setItems>
+	</htmlBusinessListControlSets>
+
+	<!--
+	// =================================================================
+	// アラーム商談リスト制御情報
+	// =================================================================
+	-->
+	<htmlAlermBusinessListControlSets>
+		<htmlContents appendTargetListId="#alerm_negotiation_list-portalpage" settingListCountId="#alermnegotiationscount-portalpage"
+		html=
+			"&lt;li&gt;
+				&lt;a href='#negotiationbasepage' name='alermNegotiationItem' BUSINESS_ID='#BUSINESS_ID#'&gt;
+					&lt;h3&gt; #BUSINESS_NAME# &lt;/h3&gt;
+					&lt;p&gt; #CLIENT_NAME# &lt;/p&gt;
+					&lt;p class='ui-li-aside' style='width:10%' &gt; &lt;img src='./images/crown#RANK#.gif' width='24' height='24' alt=''&gt;
+					&lt;br&gt; #STAGE_NAME# &lt;/p&gt;
+				&lt;/a&gt;
+			&lt;/li&gt;
+		"/>
+		<setItems>
+			<setItem item="BUSINESS_ID" targetString="#BUSINESS_ID#" />
+			<setItem item="BUSINESS_NAME" targetString="#BUSINESS_NAME#" />
+			<setItem item="CLIENT_NAME" targetString="#CLIENT_NAME#" />
+			<setItem item="RANK" targetString="#RANK#" />
+			<setItem item="STAGE_NAME" targetString="#STAGE_NAME#" />
+		</setItems>
+	</htmlAlermBusinessListControlSets>
+
+	<!--
+	// =================================================================
+	// 商談選択リスト制御情報
+	// =================================================================
+	-->
+	<htmlSelectionBusinessListControlSets>
+		<htmlContents appendTargetListId="#negotiation_list-negotiationselectpage" settingListCountId=""
+		html=
+			"&lt;li&gt;
+				&lt;a href='#' name='negotiationSelectionItem' BUSINESS_ID='#BUSINESS_ID#'&gt;
+					&lt;h3&gt; #BUSINESS_NAME# &lt;/h3&gt;
+					&lt;p&gt; #CLIENT_NAME# &lt;/p&gt;
+					&lt;p class='ui-li-aside' style='width:10%' &gt; &lt;img src='./images/crown#RANK#.gif' width='24' height='24' alt=''&gt;
+					&lt;br&gt; #STAGE_NAME# &lt;/p&gt;
+				&lt;/a&gt;
+			&lt;/li&gt;
+		"/>
+		<setItems>
+			<setItem item="BUSINESS_ID" targetString="#BUSINESS_ID#" />
+			<setItem item="BUSINESS_NAME" targetString="#BUSINESS_NAME#" />
+			<setItem item="CLIENT_NAME" targetString="#CLIENT_NAME#" />
+			<setItem item="RANK" targetString="#RANK#" />
+			<setItem item="STAGE_NAME" targetString="#STAGE_NAME#" />
+		</setItems>
+	</htmlSelectionBusinessListControlSets>
+
+	<!--
+	// =================================================================
+	// 商談情報雛形（新規商談作成時に使用します）
+	// =================================================================
+	-->
+	<businessTemplate>
+		<business BUSINESS_ID="" BUSINESS_NAME="商談名を設定してください。" REVISION="1" ALARM="false">
+			<!-- 商談基本情報 -->
+			<item id="PRIORITY" 	value="priority_high" />
+			<item id="STAGE" 		value="salesstage_excavation" />
+			<item id="STAGE_NAME" 	value="商談発掘" />
+			<item id="RANK" 		value="FT" />
+			<item id="RANK_NAME" 	value="FT" />
+			<item id="RANK_DATE" 	value="" />
+
+			<!-- 商談詳細情報 -->
+			<item id="ORDER_ID" 		value="" />
+			<item id="ORDER_NAME" 		value="" />
+			<item id="ORDER_POST_ID" 	value="" />
+			<item id="ORDER_POST_NAME" 	value="" />
+			<item id="ACCEPT_POST_ID" 	value="" />
+			<item id="ACCEPT_POST_NAME" value="" />
+			<item id="SALES_POST_ID" 	value="" />
+			<item id="SALES_POST_NAME"  value="" />
+			<item id="STOCK_KIND" 		value="0" />
+			<item id="CUSTOMER_KIND" 	value="1" />
+			<item id="CHANGE_DATE" 		value="" />
+			<item id="ORDER_TIME" 		value="" />
+			<item id="ORDER_AMOUNT" 	value="" />
+			<item id="INSPECT_TIME" 	value="" />
+			<item id="CONTRACT_TYPE" 	value="" />
+			<item id="CONTRACT_TYPE_NAME" value="" />
+			<item id="PERIOD_FROM" 		value="" />
+			<item id="PERIOD_TO" 		value="" />
+			<item id="SALES_SUM" 		value="" />
+			<item id="COST_SUM" 		value="" />
+			<item id="PROFIT_SUM" 		value="" />
+			<item id="PROFIT_RATE" 		value="" />
+			<item id="PRODUCT_ID" 		value="" />
+			<item id="PRODUCT_NAME" 	value="" />
+			<item id="CUTOVER" 			value="" />
+			<item id="BRIEF" 			value="" />
+			<item id="CLIENT_NAME" 		value="顧客名を設定してください。" />
+			<item id="CLIENT_ID" 		value="" />
+			<item id="PERSON" 			value="" />
+			<item id="DEVELOPMENT" 		value="" />
+			<item id="LOST_REASON" 		value="" />
+			<item id="CREATE_ID" 		value="loginID()" />
+			<item id="CREATE_NAME" 		value="loginName()" />
+			<item id="CREATE_DATE" 		value="" />
+			<item id="UPDATE_ID" 		value="loginID()" />
+			<item id="UPDATE_NAME" 		value="loginName()" />
+			<item id="UPDATE_DATE" 		value="" />
+			<item id="DELETE_FLG" 		value="false" />
+			<item id="DELETE_INFO" 		value="" />
+
+			<!-- 商談発掘ステージチェック -->
+			<item id="COMPANY_DESCRIPTION_FLAG" value="yet" />
+			<item id="PRODUCT_DESCRIPTION_FLAG" value="yet" />
+			<item id="DEMONSTRATION_FLAG" 		value="yet" />
+			<item id="OUR_SERVICES_FLAG" 		value="yet" />
+			<item id="CASE_STUDIES_FLAG" 		value="yet" />
+			<item id="PROJECT_NAME" 			value="" />
+			<item id="BACKGROUND" 				value="" />
+			<item id="PURPOSE" 					value="" />
+			<item id="GOAL" 					value="" />
+			<item id="SETTLEMENT_AUTHORITY" 	value="" />
+			<item id="CONSTRUCTION_PERIOD">
+				<item id="CONSTRUCTION_PERIOD_START" value="" >
+				</item>
+				<item id="CONSTRUCTION_PERIOD_END" value="" >
+				</item>
+			</item>
+			<item id="OPERATING_SEASON" 		value="" />
+			<item id="BUDGET" 					value="" />
+
+			<!-- 商談情報整理ステージチェック -->
+			<item id="BUSINESS_ISSUES" value="" />
+			<item id="RFP_AVAILABLE">
+				<item id="RFP_AVAILABLE_FLAG" value="yet" >
+				</item>
+				<item id="RFP_AVAILABLE_FILE" value="" >
+				</item>
+			</item>
+			<item id="CONFLICT_FLAG" value="yet" />
+			<item id="COMPARE_ARTICLE" 			value="" />
+			<item id="CONFLICT_MEASURES" 		value="" />
+			<item id="CONFIRM_DECISION_PROCESS">
+				<item id="CONFIRM_DECISION_PROCESS_FLAG" value="false" >
+				</item>
+				<item id="CONFIRM_DECISION_PROCESS" value="" >
+				</item>
+			</item>
+			<item id="CONFIRM_CRITERIA_DECISION">
+				<item id="CONFIRM_CRITERIA_DECISION_FLAG" value="false" >
+				</item>
+				<item id="CONFIRM_CRITERIA_DECISION" value="" >
+				</item>
+			</item>
+
+			<!-- 提案ステージチェック -->
+			<item id="PROPOSAL_PRESENT">
+				<item id="PROPOSAL_PRESENT_FLAG" value="false" >
+				</item>
+				<item id="PROPOSAL_PRESENT_FILE" value="" >
+				</item>
+			</item>
+
+			<!-- 見積提示ステージチェック -->
+			<item id="CONFIRM_PRESENT_ESTIMATES">
+				<item id="CONFIRM_PRESENT_ESTIMATES_ORDER_AMOUNT_FLAG" value="false" >
+				</item>
+				<item id="CONFIRM_PRESENT_ESTIMATES_ORDER_AMOUNT" value="" >
+				</item>
+				<item id="CONFIRM_PRESENT_ESTIMATES_ORDER_TIMING_FLAG" value="false" >
+				</item>
+				<item id="CONFIRM_PRESENT_ESTIMATES_ORDER_TIMING" value="" >
+				</item>
+			</item>
+			<item id="OFFICIAL_ESTIMATES_PRESENT">
+				<item id="OFFICIAL_ESTIMATES_PRESENT_FLAG" value="false" >
+				</item>
+				<item id="OFFICIAL_ESTIMATES_PRESENT_FILE" value="" >
+				</item>
+			</item>
+
+			<!-- 契約手続きステージチェック -->
+			<item id="CONFIRM_PRESENT_ESTIMATES">
+				<item id="CONTRACT_PROCEDURES_AGREEMENT_CONTRACT_PROCEDURES_FLAG" value="false" >
+				</item>
+				<item id="CONTRACT_PROCEDURES_AGREEMENT_CONTRACT_TERMS_FLAG" value="false" >
+				</item>
+				<item id="CONTRACT_PROCEDURES_OBTAINING_CERTIFICATE_UNOFFICIAL_ANNOUNCEMENT_FLAG" value="false" >
+				</item>
+				<item id="CONTRACT_PROCEDURES_OBTAINING_CERTIFICATE_UNOFFICIAL_ANNOUNCEMENT_FILE" value="" >
+				</item>
+				<item id="CONTRACT_PROCEDURES_PASSAGE_CONFIRMATION_INTERNAL_MEMO_FLAG" value="false" >
+				</item>
+				<item id="CONTRACT_PROCEDURES_CONTRACT_ENTERED_INTO_FLAG" value="false" >
+				</item>
+				<item id="CONTRACT_PROCEDURES_CONTRACT_ENTERED_INTO_FILE" value="" >
+				</item>
+				<item id="CONTRACT_PROCEDURES_OBTAIN_EVIDENCE_FLAG" value="false" >
+				</item>
+				<item id="CONTRACT_PROCEDURES_OBTAIN_EVIDENCE_FILE" value="" >
+				</item>
+			</item>
+
+			<!-- 訪問履歴 -->
+			<ScheduleList />
+
+			<!-- 工事進行基準/保守 -->
+			<costPlans />
+		</business>
+	</businessTemplate>
+</ebisgao>

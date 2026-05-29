@@ -1,0 +1,120 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html lang="ja">
+<head>
+<title>バーチャルコネクション</title>
+<meta http-equiv="Content-Type" content="text/html; charset=Shift_JIS" />
+</head>
+<body bgcolor="#FFFFFF">
+<center><img src="../images/ivcon.gif"></center><br />
+ユーザー登録します
+
+<form action="../m.cgi" method="POST" name="Form" />
+ <input type="hidden" name="MEMBID" value="ZZZZZZZZZZ" />
+ <input type="hidden" name="AC" value="" />
+ <input type="hidden" name="SC" value="ISD_NEWMEMBTRKOK" />
+ <input type="hidden" name="z" value="no" />
+職業
+<br />
+  <select name="SYOKUID" size="1">
+    <option value="">--お選びください--</option>
+    <option value="110">会社員</option>
+    <option value="120">会社役員</option>
+    <option value="130">自営業</option>
+    <option value="140">公務員</option>
+    <option value="150">ＯＬ</option>
+    <option value="160">サービス業</option>
+    <option value="170">医師</option>
+    <option value="180">看護婦</option>
+    <option value="190">女医師</option>
+    <option value="200">主婦</option>
+    <option value="210">家事手伝い</option>
+    <option value="220">フリーター</option>
+    <option value="230">学生</option>
+    <option value="240">専門学校</option>
+    <option value="250">アパレル関連</option>
+    <option value="260">福祉関連</option>
+    <option value="270">インストラクター</option>
+    <option value="280">広告関連</option>
+    <option value="290">運送関連</option>
+  </select>
+<br />
+性別
+ <input type="radio" name="SEXID" value="110" />男 
+ <input type="radio" name="SEXID" value="120" />女 
+<br />
+生年月日
+ <input type="text" name="BIRTHDAYNEN"  maxlength="4" istyle="4" />
+  <font size="2"> 年</font> <br />
+  <select name="MONTHID">
+    <option value="1">01</option>
+    <option value="2">02</option>
+    <option value="3">03</option>
+    <option value="4">04</option>
+    <option value="5">05</option>
+    <option value="6">06</option>
+    <option value="7">07</option>
+    <option value="8">08</option>
+    <option value="9">09</option>
+    <option value="10">10</option>
+    <option value="11">11</option>
+    <option value="12">12</option>
+  </select>
+  <font size="2"> 月</font> <br />
+  <select name="DAYID">
+    <option value="1">01</option>
+    <option value="2">02</option>
+    <option value="3">03</option>
+    <option value="4">04</option>
+    <option value="5">05</option>
+    <option value="6">06</option>
+    <option value="7">07</option>
+    <option value="8">08</option>
+    <option value="9">09</option>
+    <option value="10">10</option>
+    <option value="11">11</option>
+    <option value="12">12</option>
+    <option value="13">13</option>
+    <option value="14">14</option>
+    <option value="15">15</option>
+    <option value="16">16</option>
+    <option value="17">17</option>
+    <option value="18">18</option>
+    <option value="19">19</option>
+    <option value="20">20</option>
+    <option value="21">21</option>
+    <option value="22">22</option>
+    <option value="23">23</option>
+    <option value="24">24</option>
+    <option value="25">25</option>
+    <option value="26">26</option>
+    <option value="27">27</option>
+    <option value="28">28</option>
+    <option value="29">29</option>
+    <option value="30">30</option>
+    <option value="31">31</option>
+  </select>
+  <font size="2">日</font> 
+
+<br />
+ハンドル名
+<br />
+<input type="text" name="HNAME" value=""  istyle="1" />
+<br />
+メールアドレス
+<br />
+<input type="text" name="EMAIL" value="@docomo.ne.jp"  istyle="3" />
+<br />
+パスワード
+<br />
+<input type="password" name="PASS" size="16" maxlength="8" />
+<br />
+<center>
+<input type="submit" name="Submitm" value="登録" />
+<input type="reset" name="reset" value="やり直し" />
+</center>
+</form>
+ 
+<a href="index.htm">戻る</a><br />
+<br />
+</body>
+</html>

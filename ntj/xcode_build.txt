@@ -1,0 +1,224 @@
+tsurumaru-makoto-no-MacBook:/ makorin_ai$ cd App1
+
+tsurumaru-makoto-no-MacBook:App1 makorin_ai$ ls
+App1		App1.xcodeproj	Icon-72.png	Icon@2x.png	icon.png
+
+tsurumaru-makoto-no-MacBook:App1 makorin_ai$ xcodebuild -list
+Information about project "App1":
+    Targets:
+        App1
+
+    Build Configurations:
+        Debug
+        Release
+
+    If no build configuration is specified and -scheme is not passed then "Release" is used.
+
+    Schemes:
+        App1
+
+
+
+
+
+tsurumaru-makoto-no-MacBook:App1 makorin_ai$ xcodebuild -configuration Release
+=== BUILD NATIVE TARGET App1 OF PROJECT App1 WITH CONFIGURATION Release ===
+Check dependencies
+
+GenerateDSYMFile build/Release-iphoneos/App1.app.dSYM build/Release-iphoneos/App1.app/App1
+    cd /App1
+    setenv PATH "/Developer/Platforms/iPhoneOS.platform/Developer/usr/bin:/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/usr/local/bin:/usr/X11/bin"
+    /Developer/usr/bin/dsymutil /App1/build/Release-iphoneos/App1.app/App1 -o /App1/build/Release-iphoneos/App1.app.dSYM
+
+CodeSign build/Release-iphoneos/App1.app
+    cd /App1
+    setenv CODESIGN_ALLOCATE /Developer/Platforms/iPhoneOS.platform/Developer/usr/bin/codesign_allocate
+    setenv PATH "/Developer/Platforms/iPhoneOS.platform/Developer/usr/bin:/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/usr/local/bin:/usr/X11/bin"
+    /usr/bin/codesign --force --sign "iPhone Distribution: NISHITELE INFORMATION & SCIENCE CO.,LTD." --resource-rules=/App1/build/Release-iphoneos/App1.app/ResourceRules.plist --entitlements /App1/build/App1.build/Release-iphoneos/App1.build/App1.xcent /App1/build/Release-iphoneos/App1.app
+/App1/build/Release-iphoneos/App1.app: replacing existing signature
+
+Validate build/Release-iphoneos/App1.app
+    cd /App1
+    setenv PATH "/Developer/Platforms/iPhoneOS.platform/Developer/usr/bin:/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/usr/local/bin:/usr/X11/bin"
+    setenv PRODUCT_TYPE com.apple.product-type.application
+    /Developer/Platforms/iPhoneOS.platform/Developer/usr/bin/Validation /App1/build/Release-iphoneos/App1.app
+
+
+** BUILD SUCCEEDED **
+
+tsurumaru-makoto-no-MacBook:App1 makorin_ai$ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+tsurumaru-makoto-no-MacBook:App1 makorin_ai$ xcodebuild
+=== BUILD NATIVE TARGET App1 OF PROJECT App1 WITH THE DEFAULT CONFIGURATION (Release) ===
+Check dependencies
+
+CpResource /Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS5.0.sdk/ResourceRules.plist build/Release-iphoneos/App1.app/ResourceRules.plist
+    cd /App1
+    setenv PATH "/Developer/Platforms/iPhoneOS.platform/Developer/usr/bin:/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/usr/local/bin:/usr/X11/bin"
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -strip-debug-symbols -resolve-src-symlinks /Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS5.0.sdk/ResourceRules.plist /App1/build/Release-iphoneos/App1.app
+
+ProcessInfoPlistFile build/Release-iphoneos/App1.app/Info.plist App1/App1-Info.plist
+    cd /App1
+    setenv PATH "/Developer/Platforms/iPhoneOS.platform/Developer/usr/bin:/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/usr/local/bin:/usr/X11/bin"
+    builtin-infoPlistUtility App1/App1-Info.plist -genpkginfo /App1/build/Release-iphoneos/App1.app/PkgInfo -expandbuildsettings -format binary -platform iphoneos -resourcerulesfile /App1/build/Release-iphoneos/App1.app/ResourceRules.plist -o /App1/build/Release-iphoneos/App1.app/Info.plist
+
+ProcessPCH /var/folders/vr/v72zfx890hd0vhz7dv1vl7r80000gn/C/com.apple.Xcode.501/SharedPrecompiledHeaders/App1-Prefix-exzikubxhhikfwdpmqhwerrjaite/App1-Prefix.pch.pth App1/App1-Prefix.pch normal armv6 objective-c com.apple.compilers.llvm.clang.1_0.compiler
+    cd /App1
+    setenv LANG en_US.US-ASCII
+    setenv PATH "/Developer/Platforms/iPhoneOS.platform/Developer/usr/bin:/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/usr/local/bin:/usr/X11/bin"
+    /Developer/Platforms/iPhoneOS.platform/Developer/usr/bin/clang -x objective-c-header -arch armv6 -fmessage-length=0 -fdiagnostics-print-source-range-info -fdiagnostics-show-category=id -fdiagnostics-parseable-fixits -std=gnu99 -Wno-trigraphs -fpascal-strings -Os -Wreturn-type -Wparentheses -Wswitch -Wno-unused-parameter -Wunused-variable -Wunused-value -Wuninitialized -Wno-shorten-64-to-32 -isysroot /Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS5.0.sdk -gdwarf-2 -fvisibility=hidden -Wno-sign-conversion -mthumb "-DIBOutlet=__attribute__((iboutlet))" "-DIBOutletCollection(ClassName)=__attribute__((iboutletcollection(ClassName)))" "-DIBAction=void)__attribute__((ibaction)" -miphoneos-version-min=5.0 -iquote /App1/build/App1.build/Release-iphoneos/App1.build/App1-generated-files.hmap -I/App1/build/App1.build/Release-iphoneos/App1.build/App1-own-target-headers.hmap -I/App1/build/App1.build/Release-iphoneos/App1.build/App1-all-target-headers.hmap -iquote /App1/build/App1.build/Release-iphoneos/App1.build/App1-project-headers.hmap -I/App1/build/Release-iphoneos/include -I/App1/build/App1.build/Release-iphoneos/App1.build/DerivedSources/armv6 -I/App1/build/App1.build/Release-iphoneos/App1.build/DerivedSources -F/App1/build/Release-iphoneos -DNS_BLOCK_ASSERTIONS=1 -c /App1/App1/App1-Prefix.pch -o /var/folders/vr/v72zfx890hd0vhz7dv1vl7r80000gn/C/com.apple.Xcode.501/SharedPrecompiledHeaders/App1-Prefix-exzikubxhhikfwdpmqhwerrjaite/App1-Prefix.pch.pth -MMD -MT dependencies -MF /var/folders/vr/v72zfx890hd0vhz7dv1vl7r80000gn/C/com.apple.Xcode.501/SharedPrecompiledHeaders/App1-Prefix-exzikubxhhikfwdpmqhwerrjaite/App1-Prefix.pch.d
+
+ProcessPCH /var/folders/vr/v72zfx890hd0vhz7dv1vl7r80000gn/C/com.apple.Xcode.501/SharedPrecompiledHeaders/App1-Prefix-aateswvpognwgwatfnnuirizuhwx/App1-Prefix.pch.pth App1/App1-Prefix.pch normal armv7 objective-c com.apple.compilers.llvm.clang.1_0.compiler
+    cd /App1
+    setenv LANG en_US.US-ASCII
+    setenv PATH "/Developer/Platforms/iPhoneOS.platform/Developer/usr/bin:/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/usr/local/bin:/usr/X11/bin"
+    /Developer/Platforms/iPhoneOS.platform/Developer/usr/bin/clang -x objective-c-header -arch armv7 -fmessage-length=0 -fdiagnostics-print-source-range-info -fdiagnostics-show-category=id -fdiagnostics-parseable-fixits -std=gnu99 -Wno-trigraphs -fpascal-strings -Os -Wreturn-type -Wparentheses -Wswitch -Wno-unused-parameter -Wunused-variable -Wunused-value -Wuninitialized -Wno-shorten-64-to-32 -isysroot /Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS5.0.sdk -gdwarf-2 -fvisibility=hidden -Wno-sign-conversion -mthumb "-DIBOutlet=__attribute__((iboutlet))" "-DIBOutletCollection(ClassName)=__attribute__((iboutletcollection(ClassName)))" "-DIBAction=void)__attribute__((ibaction)" -miphoneos-version-min=5.0 -iquote /App1/build/App1.build/Release-iphoneos/App1.build/App1-generated-files.hmap -I/App1/build/App1.build/Release-iphoneos/App1.build/App1-own-target-headers.hmap -I/App1/build/App1.build/Release-iphoneos/App1.build/App1-all-target-headers.hmap -iquote /App1/build/App1.build/Release-iphoneos/App1.build/App1-project-headers.hmap -I/App1/build/Release-iphoneos/include -I/App1/build/App1.build/Release-iphoneos/App1.build/DerivedSources/armv7 -I/App1/build/App1.build/Release-iphoneos/App1.build/DerivedSources -F/App1/build/Release-iphoneos -DNS_BLOCK_ASSERTIONS=1 -c /App1/App1/App1-Prefix.pch -o /var/folders/vr/v72zfx890hd0vhz7dv1vl7r80000gn/C/com.apple.Xcode.501/SharedPrecompiledHeaders/App1-Prefix-aateswvpognwgwatfnnuirizuhwx/App1-Prefix.pch.pth -MMD -MT dependencies -MF /var/folders/vr/v72zfx890hd0vhz7dv1vl7r80000gn/C/com.apple.Xcode.501/SharedPrecompiledHeaders/App1-Prefix-aateswvpognwgwatfnnuirizuhwx/App1-Prefix.pch.d
+
+CompileC build/App1.build/Release-iphoneos/App1.build/Objects-normal/armv6/main.o App1/main.m normal armv6 objective-c com.apple.compilers.llvm.clang.1_0.compiler
+    cd /App1
+    setenv LANG en_US.US-ASCII
+    setenv PATH "/Developer/Platforms/iPhoneOS.platform/Developer/usr/bin:/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/usr/local/bin:/usr/X11/bin"
+    /Developer/Platforms/iPhoneOS.platform/Developer/usr/bin/clang -x objective-c -arch armv6 -fmessage-length=0 -fdiagnostics-print-source-range-info -fdiagnostics-show-category=id -fdiagnostics-parseable-fixits -std=gnu99 -Wno-trigraphs -fpascal-strings -Os -Wreturn-type -Wparentheses -Wswitch -Wno-unused-parameter -Wunused-variable -Wunused-value -Wuninitialized -Wno-shorten-64-to-32 -isysroot /Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS5.0.sdk -gdwarf-2 -fvisibility=hidden -Wno-sign-conversion -mthumb "-DIBOutlet=__attribute__((iboutlet))" "-DIBOutletCollection(ClassName)=__attribute__((iboutletcollection(ClassName)))" "-DIBAction=void)__attribute__((ibaction)" -miphoneos-version-min=5.0 -iquote /App1/build/App1.build/Release-iphoneos/App1.build/App1-generated-files.hmap -I/App1/build/App1.build/Release-iphoneos/App1.build/App1-own-target-headers.hmap -I/App1/build/App1.build/Release-iphoneos/App1.build/App1-all-target-headers.hmap -iquote /App1/build/App1.build/Release-iphoneos/App1.build/App1-project-headers.hmap -I/App1/build/Release-iphoneos/include -I/App1/build/App1.build/Release-iphoneos/App1.build/DerivedSources/armv6 -I/App1/build/App1.build/Release-iphoneos/App1.build/DerivedSources -F/App1/build/Release-iphoneos -DNS_BLOCK_ASSERTIONS=1 -include /var/folders/vr/v72zfx890hd0vhz7dv1vl7r80000gn/C/com.apple.Xcode.501/SharedPrecompiledHeaders/App1-Prefix-exzikubxhhikfwdpmqhwerrjaite/App1-Prefix.pch -MMD -MT dependencies -MF /App1/build/App1.build/Release-iphoneos/App1.build/Objects-normal/armv6/main.d -c /App1/App1/main.m -o /App1/build/App1.build/Release-iphoneos/App1.build/Objects-normal/armv6/main.o
+
+CompileC build/App1.build/Release-iphoneos/App1.build/Objects-normal/armv6/AppDelegate.o App1/AppDelegate.m normal armv6 objective-c com.apple.compilers.llvm.clang.1_0.compiler
+    cd /App1
+    setenv LANG en_US.US-ASCII
+    setenv PATH "/Developer/Platforms/iPhoneOS.platform/Developer/usr/bin:/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/usr/local/bin:/usr/X11/bin"
+    /Developer/Platforms/iPhoneOS.platform/Developer/usr/bin/clang -x objective-c -arch armv6 -fmessage-length=0 -fdiagnostics-print-source-range-info -fdiagnostics-show-category=id -fdiagnostics-parseable-fixits -std=gnu99 -Wno-trigraphs -fpascal-strings -Os -Wreturn-type -Wparentheses -Wswitch -Wno-unused-parameter -Wunused-variable -Wunused-value -Wuninitialized -Wno-shorten-64-to-32 -isysroot /Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS5.0.sdk -gdwarf-2 -fvisibility=hidden -Wno-sign-conversion -mthumb "-DIBOutlet=__attribute__((iboutlet))" "-DIBOutletCollection(ClassName)=__attribute__((iboutletcollection(ClassName)))" "-DIBAction=void)__attribute__((ibaction)" -miphoneos-version-min=5.0 -iquote /App1/build/App1.build/Release-iphoneos/App1.build/App1-generated-files.hmap -I/App1/build/App1.build/Release-iphoneos/App1.build/App1-own-target-headers.hmap -I/App1/build/App1.build/Release-iphoneos/App1.build/App1-all-target-headers.hmap -iquote /App1/build/App1.build/Release-iphoneos/App1.build/App1-project-headers.hmap -I/App1/build/Release-iphoneos/include -I/App1/build/App1.build/Release-iphoneos/App1.build/DerivedSources/armv6 -I/App1/build/App1.build/Release-iphoneos/App1.build/DerivedSources -F/App1/build/Release-iphoneos -DNS_BLOCK_ASSERTIONS=1 -include /var/folders/vr/v72zfx890hd0vhz7dv1vl7r80000gn/C/com.apple.Xcode.501/SharedPrecompiledHeaders/App1-Prefix-exzikubxhhikfwdpmqhwerrjaite/App1-Prefix.pch -MMD -MT dependencies -MF /App1/build/App1.build/Release-iphoneos/App1.build/Objects-normal/armv6/AppDelegate.d -c /App1/App1/AppDelegate.m -o /App1/build/App1.build/Release-iphoneos/App1.build/Objects-normal/armv6/AppDelegate.o
+
+CompileC build/App1.build/Release-iphoneos/App1.build/Objects-normal/armv7/main.o App1/main.m normal armv7 objective-c com.apple.compilers.llvm.clang.1_0.compiler
+    cd /App1
+    setenv LANG en_US.US-ASCII
+    setenv PATH "/Developer/Platforms/iPhoneOS.platform/Developer/usr/bin:/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/usr/local/bin:/usr/X11/bin"
+    /Developer/Platforms/iPhoneOS.platform/Developer/usr/bin/clang -x objective-c -arch armv7 -fmessage-length=0 -fdiagnostics-print-source-range-info -fdiagnostics-show-category=id -fdiagnostics-parseable-fixits -std=gnu99 -Wno-trigraphs -fpascal-strings -Os -Wreturn-type -Wparentheses -Wswitch -Wno-unused-parameter -Wunused-variable -Wunused-value -Wuninitialized -Wno-shorten-64-to-32 -isysroot /Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS5.0.sdk -gdwarf-2 -fvisibility=hidden -Wno-sign-conversion -mthumb "-DIBOutlet=__attribute__((iboutlet))" "-DIBOutletCollection(ClassName)=__attribute__((iboutletcollection(ClassName)))" "-DIBAction=void)__attribute__((ibaction)" -miphoneos-version-min=5.0 -iquote /App1/build/App1.build/Release-iphoneos/App1.build/App1-generated-files.hmap -I/App1/build/App1.build/Release-iphoneos/App1.build/App1-own-target-headers.hmap -I/App1/build/App1.build/Release-iphoneos/App1.build/App1-all-target-headers.hmap -iquote /App1/build/App1.build/Release-iphoneos/App1.build/App1-project-headers.hmap -I/App1/build/Release-iphoneos/include -I/App1/build/App1.build/Release-iphoneos/App1.build/DerivedSources/armv7 -I/App1/build/App1.build/Release-iphoneos/App1.build/DerivedSources -F/App1/build/Release-iphoneos -DNS_BLOCK_ASSERTIONS=1 -include /var/folders/vr/v72zfx890hd0vhz7dv1vl7r80000gn/C/com.apple.Xcode.501/SharedPrecompiledHeaders/App1-Prefix-aateswvpognwgwatfnnuirizuhwx/App1-Prefix.pch -MMD -MT dependencies -MF /App1/build/App1.build/Release-iphoneos/App1.build/Objects-normal/armv7/main.d -c /App1/App1/main.m -o /App1/build/App1.build/Release-iphoneos/App1.build/Objects-normal/armv7/main.o
+
+CompileC build/App1.build/Release-iphoneos/App1.build/Objects-normal/armv7/AppDelegate.o App1/AppDelegate.m normal armv7 objective-c com.apple.compilers.llvm.clang.1_0.compiler
+    cd /App1
+    setenv LANG en_US.US-ASCII
+    setenv PATH "/Developer/Platforms/iPhoneOS.platform/Developer/usr/bin:/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/usr/local/bin:/usr/X11/bin"
+    /Developer/Platforms/iPhoneOS.platform/Developer/usr/bin/clang -x objective-c -arch armv7 -fmessage-length=0 -fdiagnostics-print-source-range-info -fdiagnostics-show-category=id -fdiagnostics-parseable-fixits -std=gnu99 -Wno-trigraphs -fpascal-strings -Os -Wreturn-type -Wparentheses -Wswitch -Wno-unused-parameter -Wunused-variable -Wunused-value -Wuninitialized -Wno-shorten-64-to-32 -isysroot /Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS5.0.sdk -gdwarf-2 -fvisibility=hidden -Wno-sign-conversion -mthumb "-DIBOutlet=__attribute__((iboutlet))" "-DIBOutletCollection(ClassName)=__attribute__((iboutletcollection(ClassName)))" "-DIBAction=void)__attribute__((ibaction)" -miphoneos-version-min=5.0 -iquote /App1/build/App1.build/Release-iphoneos/App1.build/App1-generated-files.hmap -I/App1/build/App1.build/Release-iphoneos/App1.build/App1-own-target-headers.hmap -I/App1/build/App1.build/Release-iphoneos/App1.build/App1-all-target-headers.hmap -iquote /App1/build/App1.build/Release-iphoneos/App1.build/App1-project-headers.hmap -I/App1/build/Release-iphoneos/include -I/App1/build/App1.build/Release-iphoneos/App1.build/DerivedSources/armv7 -I/App1/build/App1.build/Release-iphoneos/App1.build/DerivedSources -F/App1/build/Release-iphoneos -DNS_BLOCK_ASSERTIONS=1 -include /var/folders/vr/v72zfx890hd0vhz7dv1vl7r80000gn/C/com.apple.Xcode.501/SharedPrecompiledHeaders/App1-Prefix-aateswvpognwgwatfnnuirizuhwx/App1-Prefix.pch -MMD -MT dependencies -MF /App1/build/App1.build/Release-iphoneos/App1.build/Objects-normal/armv7/AppDelegate.d -c /App1/App1/AppDelegate.m -o /App1/build/App1.build/Release-iphoneos/App1.build/Objects-normal/armv7/AppDelegate.o
+
+Ld build/App1.build/Release-iphoneos/App1.build/Objects-normal/armv6/App1 normal armv6
+    cd /App1
+    setenv IPHONEOS_DEPLOYMENT_TARGET 5.0
+    setenv PATH "/Developer/Platforms/iPhoneOS.platform/Developer/usr/bin:/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/usr/local/bin:/usr/X11/bin"
+    /Developer/Platforms/iPhoneOS.platform/Developer/usr/bin/clang -arch armv6 -isysroot /Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS5.0.sdk -L/App1/build/Release-iphoneos -F/App1/build/Release-iphoneos -filelist /App1/build/App1.build/Release-iphoneos/App1.build/Objects-normal/armv6/App1.LinkFileList -dead_strip -miphoneos-version-min=5.0 -framework UIKit -framework Foundation -framework CoreGraphics -o /App1/build/App1.build/Release-iphoneos/App1.build/Objects-normal/armv6/App1
+
+Ld build/App1.build/Release-iphoneos/App1.build/Objects-normal/armv7/App1 normal armv7
+    cd /App1
+    setenv IPHONEOS_DEPLOYMENT_TARGET 5.0
+    setenv PATH "/Developer/Platforms/iPhoneOS.platform/Developer/usr/bin:/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/usr/local/bin:/usr/X11/bin"
+    /Developer/Platforms/iPhoneOS.platform/Developer/usr/bin/clang -arch armv7 -isysroot /Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS5.0.sdk -L/App1/build/Release-iphoneos -F/App1/build/Release-iphoneos -filelist /App1/build/App1.build/Release-iphoneos/App1.build/Objects-normal/armv7/App1.LinkFileList -dead_strip -miphoneos-version-min=5.0 -framework UIKit -framework Foundation -framework CoreGraphics -o /App1/build/App1.build/Release-iphoneos/App1.build/Objects-normal/armv7/App1
+
+CreateUniversalBinary build/Release-iphoneos/App1.app/App1 normal "armv6 armv7"
+    cd /App1
+    setenv PATH "/Developer/Platforms/iPhoneOS.platform/Developer/usr/bin:/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/usr/local/bin:/usr/X11/bin"
+    /usr/bin/lipo -create /App1/build/App1.build/Release-iphoneos/App1.build/Objects-normal/armv6/App1 /App1/build/App1.build/Release-iphoneos/App1.build/Objects-normal/armv7/App1 -output /App1/build/Release-iphoneos/App1.app/App1
+
+GenerateDSYMFile build/Release-iphoneos/App1.app.dSYM build/Release-iphoneos/App1.app/App1
+    cd /App1
+    setenv PATH "/Developer/Platforms/iPhoneOS.platform/Developer/usr/bin:/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/usr/local/bin:/usr/X11/bin"
+    /Developer/usr/bin/dsymutil /App1/build/Release-iphoneos/App1.app/App1 -o /App1/build/Release-iphoneos/App1.app.dSYM
+
+CopyStringsFile build/Release-iphoneos/App1.app/en.lproj/InfoPlist.strings App1/en.lproj/InfoPlist.strings
+    cd /App1
+    setenv PATH "/Developer/Platforms/iPhoneOS.platform/Developer/usr/bin:/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/usr/local/bin:/usr/X11/bin"
+    builtin-copyStrings --validate --inputencoding utf-8 --outputencoding binary --outdir /App1/build/Release-iphoneos/App1.app/en.lproj -- App1/en.lproj/InfoPlist.strings
+
+CopyPNGFile build/Release-iphoneos/App1.app/icon.png icon.png
+    cd /App1
+    setenv PATH "/Developer/Platforms/iPhoneOS.platform/Developer/usr/bin:/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/usr/local/bin:/usr/X11/bin"
+    "/Developer/Platforms/iPhoneOS.platform/Developer/Library/Xcode/PrivatePlugIns/iPhoneOS Build System Support.xcplugin/Contents/Resources/copypng" -compress "" /App1/icon.png /App1/build/Release-iphoneos/App1.app/icon.png
+
+CopyPNGFile build/Release-iphoneos/App1.app/Icon-72.png Icon-72.png
+    cd /App1
+    setenv PATH "/Developer/Platforms/iPhoneOS.platform/Developer/usr/bin:/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/usr/local/bin:/usr/X11/bin"
+    "/Developer/Platforms/iPhoneOS.platform/Developer/Library/Xcode/PrivatePlugIns/iPhoneOS Build System Support.xcplugin/Contents/Resources/copypng" -compress "" /App1/Icon-72.png /App1/build/Release-iphoneos/App1.app/Icon-72.png
+
+CopyPNGFile "build/Release-iphoneos/App1.app/Icon@2x.png" "Icon@2x.png"
+    cd /App1
+    setenv PATH "/Developer/Platforms/iPhoneOS.platform/Developer/usr/bin:/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/usr/local/bin:/usr/X11/bin"
+    "/Developer/Platforms/iPhoneOS.platform/Developer/Library/Xcode/PrivatePlugIns/iPhoneOS Build System Support.xcplugin/Contents/Resources/copypng" -compress "" "/App1/Icon@2x.png" "/App1/build/Release-iphoneos/App1.app/Icon@2x.png"
+
+ProcessProductPackaging "/Users/makorin_ai/Library/MobileDevice/Provisioning Profiles/F7D6ED05-D9C4-4590-9327-23F3B2FA07DD.mobileprovision" build/Release-iphoneos/App1.app/embedded.mobileprovision
+    cd /App1
+    setenv PATH "/Developer/Platforms/iPhoneOS.platform/Developer/usr/bin:/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/usr/local/bin:/usr/X11/bin"
+    builtin-productPackagingUtility "/Users/makorin_ai/Library/MobileDevice/Provisioning Profiles/F7D6ED05-D9C4-4590-9327-23F3B2FA07DD.mobileprovision" -o /App1/build/Release-iphoneos/App1.app/embedded.mobileprovision
+
+ProcessProductPackaging "/Users/makorin_ai/Library/MobileDevice/Provisioning Profiles/F7D6ED05-D9C4-4590-9327-23F3B2FA07DD.mobileprovision" build/Release-iphoneos/App1.app/embedded.mobileprovision
+    cd /App1
+    setenv PATH "/Developer/Platforms/iPhoneOS.platform/Developer/usr/bin:/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/usr/local/bin:/usr/X11/bin"
+    builtin-productPackagingUtility "/Users/makorin_ai/Library/MobileDevice/Provisioning Profiles/F7D6ED05-D9C4-4590-9327-23F3B2FA07DD.mobileprovision" -o /App1/build/Release-iphoneos/App1.app/embedded.mobileprovision
+
+Touch build/Release-iphoneos/App1.app
+    cd /App1
+    setenv PATH "/Developer/Platforms/iPhoneOS.platform/Developer/usr/bin:/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/usr/local/bin:/usr/X11/bin"
+    /usr/bin/touch -c /App1/build/Release-iphoneos/App1.app
+
+ProcessProductPackaging /Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS5.0.sdk/Entitlements.plist build/App1.build/Release-iphoneos/App1.build/App1.xcent
+    cd /App1
+    setenv PATH "/Developer/Platforms/iPhoneOS.platform/Developer/usr/bin:/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/usr/local/bin:/usr/X11/bin"
+    builtin-productPackagingUtility /Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS5.0.sdk/Entitlements.plist -entitlements -format xml -o /App1/build/App1.build/Release-iphoneos/App1.build/App1.xcent
+
+CodeSign build/Release-iphoneos/App1.app
+    cd /App1
+    setenv CODESIGN_ALLOCATE /Developer/Platforms/iPhoneOS.platform/Developer/usr/bin/codesign_allocate
+    setenv PATH "/Developer/Platforms/iPhoneOS.platform/Developer/usr/bin:/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/usr/local/bin:/usr/X11/bin"
+    /usr/bin/codesign --force --sign "iPhone Distribution: NISHITELE INFORMATION & SCIENCE CO.,LTD." --resource-rules=/App1/build/Release-iphoneos/App1.app/ResourceRules.plist --entitlements /App1/build/App1.build/Release-iphoneos/App1.build/App1.xcent /App1/build/Release-iphoneos/App1.app
+
+Validate build/Release-iphoneos/App1.app
+    cd /App1
+    setenv PATH "/Developer/Platforms/iPhoneOS.platform/Developer/usr/bin:/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/usr/local/bin:/usr/X11/bin"
+    setenv PRODUCT_TYPE com.apple.product-type.application
+    /Developer/Platforms/iPhoneOS.platform/Developer/usr/bin/Validation /App1/build/Release-iphoneos/App1.app
+
+
+** BUILD SUCCEEDED **
+
+
+
+
+
+
+
+
+
+tsurumaru-makoto-no-MacBook:App1 makorin_ai$ xcodebuild clean
+=== CLEAN NATIVE TARGET App1 OF PROJECT App1 WITH THE DEFAULT CONFIGURATION (Release) ===
+Check dependencies
+
+Clean.Remove clean build/Release-iphoneos/App1.app
+    builtin-rm -rf /App1/build/Release-iphoneos/App1.app
+
+Clean.Remove clean /var/folders/vr/v72zfx890hd0vhz7dv1vl7r80000gn/C/com.apple.Xcode.501/SharedPrecompiledHeaders/App1-Prefix-exzikubxhhikfwdpmqhwerrjaite/App1-Prefix.pch.pth
+    builtin-rm -rf /var/folders/vr/v72zfx890hd0vhz7dv1vl7r80000gn/C/com.apple.Xcode.501/SharedPrecompiledHeaders/App1-Prefix-exzikubxhhikfwdpmqhwerrjaite/App1-Prefix.pch.pth
+
+Clean.Remove clean /var/folders/vr/v72zfx890hd0vhz7dv1vl7r80000gn/C/com.apple.Xcode.501/SharedPrecompiledHeaders/App1-Prefix-aateswvpognwgwatfnnuirizuhwx/App1-Prefix.pch.pth
+    builtin-rm -rf /var/folders/vr/v72zfx890hd0vhz7dv1vl7r80000gn/C/com.apple.Xcode.501/SharedPrecompiledHeaders/App1-Prefix-aateswvpognwgwatfnnuirizuhwx/App1-Prefix.pch.pth
+
+Clean.Remove clean build/Release-iphoneos/App1.app.dSYM
+    builtin-rm -rf /App1/build/Release-iphoneos/App1.app.dSYM
+
+Clean.Remove clean build/App1.build/Release-iphoneos/App1.build
+    builtin-rm -rf /App1/build/App1.build/Release-iphoneos/App1.build
+
+
+** CLEAN SUCCEEDED **
+
+tsurumaru-makoto-no-MacBook:App1 makorin_ai$ 
+
+
+

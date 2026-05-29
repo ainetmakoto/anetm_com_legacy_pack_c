@@ -1,0 +1,7 @@
+20130307 01:05:05 :150.70.172.238 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20130307 01:05:05 :150.70.172.238 :SC=anetm_to06 newif= suid=
+20130307 05:03:19 :202.212.4.172 :SC=mymenu_to04 sCptok=95334100012TdexRV0anLDhoEIX7DCHkOuAregmymenugame Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20130307 05:03:37 :202.212.4.172 :SC=mymenu_to05 sSpnm=20130307050319953341 sCptok= sSpsppr=95334100012TdexRV0anLDhoEIX7DCHkOuAregmymenugame sSlcd=200006134017 sDate=2013-03-07 05:03:38 sType=USER12 sPric=0 sStkn=ToVA+HHYJj3/n1dG0sQNgpTYiMRBRKnXprpIVXYfTEeA28C9hI+UyLVG5QZTsta4y9paUszwdDc= Dumy=end  
+20130307 05:03:49 :49.96.225.127 :SC=mymenu_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=ToVA%2BHHYJj3%2Fn1dG0sQNgpTYiMRBRKnXprpIVXYfTEeA28C9hI%2BUyLVG5QZTsta4y9paUszwdDc%3D Dumy=end  
+20130307 18:15:59 :202.212.4.172 :SC=anetm_to04 sCptok=jIF52100012U5jfJUc4vG2W97aMm3kfpOmYapdreversiplus Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20130307 18:15:59 :202.212.4.172 :SC=mymenu_to04 newif=1 suid=00012U5jfJUc4vG2W97aMm3kfpOmY

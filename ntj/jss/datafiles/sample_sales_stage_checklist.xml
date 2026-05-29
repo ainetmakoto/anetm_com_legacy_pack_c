@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ebisgao version="1.0">
+	<Negotiation_Sales_Satge_ChecklistList>
+		<!-- 商談発掘ステージ -->
+		<CheckItems  stage="excavation">
+			<item>顧客のプロジェクトの存在を確認しています。</item>
+			<item>ソリューションの必要性を確認しています。</item>
+			<item>プロジェクトの背景・目的・目標を把握しています。</item>
+			<item>プロジェクトの体制とオーナーを確認しています。</item>
+			<item>導入のスケジュールと予算を確認しています。</item>
+		</CheckItems>
+		
+		<!-- 商談情報整理ステージ -->
+		<CheckItems  stage="organized">
+			<item>顧客と業務・提案スコープを合意しています。</item>
+			<item>キーマンを把握しています。</item>
+			<item>ビジネスの課題を確認しています。</item>
+			<item>競合他社製品を確認しています。</item>
+			<item>RFPの存在確認、及び、入手しています。</item>
+		</CheckItems>
+		
+		<!-- 提案ステージ -->
+		<CheckItems  stage="proposal">
+			<item>当社ソリューションについて合意しています。</item>
+			<item>意志決定プロセスと基準について確認しています。</item>
+			<item>顧客とクローズに向けたスケジュールを確認しています。</item>
+			<item>競合について、対策・検討しています。</item>
+			<item>構成、価格、商流、導入など提案前提条件を明確化しています。</item>
+			<item>概算見積もり、提案書を提示しています。</item>
+		</CheckItems>
+		
+		<!-- 見積り提示ステージ -->
+		<CheckItems  stage="presentsestimates">
+			<item>意思決定者との間で、最終ソリューション、提案、見積りの提示について合意しています。</item>
+			<item>意志決定プロセスと基準について確認しています。</item>
+			<item>サイジング、価格など見積り前提条件を確認しています。</item>
+			<item>競合他社を排除できています。</item>
+		</CheckItems>
+		
+		<!-- 契約手続きステージ -->
+		<CheckItems  stage="contractprocedures">
+			<item>契約完了に向けた手続きについて合意しています。</item>
+			<item>契約条件、文言など契約書の条件について合意しています。</item>
+			<item>平均稟議通過時間を確認しています。</item>
+			<item>顧客内で役員会、稟議が通過できていることを確認しています。</item>
+			<item>注文書（内示書）を入手しています。</item>
+		</CheckItems>
+		
+		<!-- 契約ステージ -->
+		<CheckItems  stage="contract">
+			<item>発注済みです。</item>
+			<item>契約書の締結が完了しています。</item>
+		</CheckItems>
+	</Negotiation_Sales_Satge_ChecklistList>
+</ebisgao>

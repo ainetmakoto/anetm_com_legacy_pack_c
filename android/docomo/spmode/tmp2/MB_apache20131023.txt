@@ -1,0 +1,10 @@
+20131023 04:00:16 :150.70.173.57 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20131023 04:00:16 :150.70.173.57 :SC=anetm_to06 newif= suid=
+20131023 04:01:09 :150.70.172.238 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20131023 04:01:09 :150.70.172.238 :SC=anetm_to06 newif= suid=
+20131023 05:22:31 :150.70.97.127 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20131023 05:22:31 :150.70.97.127 :SC=anetm_to06 newif= suid=
+20131023 05:23:14 :150.70.75.161 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20131023 05:23:14 :150.70.75.161 :SC=anetm_to06 newif= suid=
+20131023 21:30:12 :202.212.4.172 :SC=anetm_to04 sCptok=iLT43600012SRZvgvTSWT13ghQL91xn6Oowapdgpsrecorderx Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20131023 21:30:12 :202.212.4.172 :SC=mymenu_to04 newif=1 suid=00012SRZvgvTSWT13ghQL91xn6Oow

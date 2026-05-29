@@ -1,0 +1,15 @@
+20131130 18:14:50 :202.212.4.172 :SC=anetm_to04 sCptok=tID31400012RpFdcpGz7rDFSxzYB1l2POqAapdgpsrecorderx Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20131130 18:14:50 :202.212.4.172 :SC=mymenu_to04 newif=1 suid=00012RpFdcpGz7rDFSxzYB1l2POqA
+20131130 18:15:14 :202.212.4.172 :SC=anetm_to05 sSpnm=20131130181450tID314 sCptok= sSpsppr=tID31400012RpFdcpGz7rDFSxzYB1l2POqAapdgpsrecorderx sSlcd=400271865061 sDate=2013-11-30 18:15:14 sType=USER sPric=110 sStkn=U5InYfGaWq0b5BZq5NJ2rhDkHvqAD7COuH1PQ8RxeFPjSzulDt2Z9KaaZ8tgqX/dsQrZfwt5PY8= Dumy=end  
+20131130 18:15:14 :202.212.4.172 :SC=mymenu_to05 newif=1 suid=
+20131130 18:15:18 :49.98.140.169 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=U5InYfGaWq0b5BZq5NJ2rhDkHvqAD7COuH1PQ8RxeFPjSzulDt2Z9KaaZ8tgqX%2FdsQrZfwt5PY8%3D Dumy=end  
+20131130 18:15:18 :49.98.140.169 :SC=mymenu_to06 newif=1 suid=
+20131130 18:17:55 :202.212.4.172 :SC=anetm_to04 sCptok=HIH43300012RpFdcpGz7rDFSxzYB1l2POqAapdgpsrecorderx Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20131130 18:17:55 :202.212.4.172 :SC=mymenu_to04 newif=1 suid=00012RpFdcpGz7rDFSxzYB1l2POqA
+20131130 18:18:06 :202.212.4.172 :SC=anetm_to05 sSpnm=20131130181755HIH433 sCptok= sSpsppr=HIH43300012RpFdcpGz7rDFSxzYB1l2POqAapdgpsrecorderx sSlcd=400271866861 sDate=2013-11-30 18:18:06 sType=USER sPric=110 sStkn=VW6UwPA6vMxyM8YAGcKkcRjncuwkWIuyVhlb7QL58ijRgFHdl5/bLaaaZ8tgqX/dwCeB6VjXA2k= Dumy=end  
+20131130 18:18:06 :202.212.4.172 :SC=mymenu_to05 newif=1 suid=
+20131130 18:18:11 :49.98.140.169 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=VW6UwPA6vMxyM8YAGcKkcRjncuwkWIuyVhlb7QL58ijRgFHdl5%2FbLaaaZ8tgqX%2FdwCeB6VjXA2k%3D Dumy=end  
+20131130 18:18:11 :49.98.140.169 :SC=mymenu_to06 newif=1 suid=
+20131130 18:20:31 :202.212.4.172 :SC=mymenu_to04 sCptok=RIK15700012RpFdcpGz7rDFSxzYB1l2POqAregmymenugps Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20131130 18:22:36 :202.212.4.172 :SC=mymenu_to04 sCptok=VIM25000012RpFdcpGz7rDFSxzYB1l2POqAregmymenugps Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20131130 18:22:56 :49.98.140.169 :SC=mymenu_to08 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  

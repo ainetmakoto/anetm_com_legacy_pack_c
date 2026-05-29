@@ -1,0 +1,20 @@
+20131018 03:13:11 :150.70.97.113 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20131018 03:13:11 :150.70.97.113 :SC=anetm_to06 newif= suid=
+20131018 03:13:35 :150.70.75.161 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20131018 03:13:35 :150.70.75.161 :SC=anetm_to06 newif= suid=
+20131018 13:04:58 :202.212.4.172 :SC=mymenu_to04 sCptok=jD430100012SQ7YfKRd9t0xHdSdWreUjOnuregmymenugps Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20131018 13:05:08 :202.212.4.172 :SC=mymenu_to05 sSpnm=20131018130458jD4301 sCptok= sSpsppr=jD430100012SQ7YfKRd9t0xHdSdWreUjOnuregmymenugps sSlcd=200056907601 sDate=2013-10-18 13:05:07 sType=USER12 sPric=0 sStkn=b59qX/ZZzbNBMwrlwYYtUzZWMUEeI/zT/kG33w2nW0fabnJatYqLnEo1KL2iY+lEJiK61G+sEd0= Dumy=end  
+20131018 13:05:11 :49.98.151.103 :SC=mymenu_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=b59qX%2FZZzbNBMwrlwYYtUzZWMUEeI%2FzT%2FkG33w2nW0fabnJatYqLnEo1KL2iY%2BlEJiK61G%2BsEd0%3D Dumy=end  
+20131018 13:05:28 :49.98.151.103 :SC=mymenu_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=b59qX%2FZZzbNBMwrlwYYtUzZWMUEeI%2FzT%2FkG33w2nW0fabnJatYqLnEo1KL2iY%2BlEJiK61G%2BsEd0%3D Dumy=end  
+20131018 17:44:11 :150.70.173.50 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20131018 17:44:11 :150.70.173.50 :SC=anetm_to06 newif= suid=
+20131018 17:46:21 :150.70.172.238 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20131018 17:46:21 :150.70.172.238 :SC=anetm_to06 newif= suid=
+20131018 19:26:19 :150.70.97.125 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20131018 19:26:19 :150.70.97.125 :SC=anetm_to06 newif= suid=
+20131018 19:27:16 :150.70.75.161 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20131018 19:27:16 :150.70.75.161 :SC=anetm_to06 newif= suid=
+20131018 21:23:19 :150.70.172.238 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20131018 21:23:19 :150.70.172.238 :SC=anetm_to06 newif= suid=
+20131018 23:58:06 :150.70.173.46 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20131018 23:58:06 :150.70.173.46 :SC=anetm_to06 newif= suid=

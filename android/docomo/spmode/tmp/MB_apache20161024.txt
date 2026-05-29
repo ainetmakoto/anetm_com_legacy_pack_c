@@ -1,0 +1,4 @@
+20161024 20:12:48 :211.14.127.60 :SC=anetm_to04 sCptok=OKC35200012T0CE8Bv0nu5hM0x2Rg312Os0apdgpsrecorderx Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20161024 20:12:48 :211.14.127.60 :SC=mymenu_to04 newif=1 suid=00012T0CE8Bv0nu5hM0x2Rg312Os0
+20161024 20:12:52 :49.98.145.40 :SC=anetm_to08 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20161024 20:12:52 :49.98.145.40 :SC=mymenu_to08 newif=1 suid=00012T0CE8Bv0nu5hM0x2Rg312Os0

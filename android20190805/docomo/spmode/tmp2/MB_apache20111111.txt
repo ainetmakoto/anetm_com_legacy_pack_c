@@ -1,0 +1,17 @@
+20111111 16:01:01 :183.74.0.178 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=MKDSY8qjWWiheSHmMKAK04eOFd Dumy=end 
+20111111 16:01:16 :202.212.4.172 :SC=anetm_to04 sCptok=1G1LG0voicemusic Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20111111 16:01:16 :202.212.4.172 :SC=anetm_to04 newif= suid=
+20111111 16:02:16 :202.212.4.172 :SC=anetm_to05 sSpnm=201111111601161G1LG0 sCptok= sSpsppr=1G1LG0voicemusic sSlcd=500010868515 sDate=2011-11-11 16:01:16 sType=USER sPric=100 sStkn=+GBhFev/ti9O3UUHhBbN1nt3nOqIQc9RQUSh1STsP96Kq38w8/+wHAbL4Lud7C2v Dumy=end  
+20111111 16:02:16 :202.212.4.172 :SC=anetm_to05 newif= suid=
+20111111 16:02:27 :183.74.0.178 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=%2BGBhFev%2Fti9O3UUHhBbN1nt3nOqIQc9RQUSh1STsP96Kq38w8%2F%2BwHAbL4Lud7C2v Dumy=end  
+20111111 16:02:27 :183.74.0.178 :SC=anetm_to06 newif= suid=
+20111111 17:02:05 :1.72.2.225 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=CrqaEkRalBgHT¦jQ§b0AnEnVCb Dumy=end 
+20111111 17:05:01 :202.212.4.172 :SC=anetm_to04 sCptok=5H2dH0voicemusic Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20111111 17:05:01 :202.212.4.172 :SC=anetm_to04 newif= suid=
+20111111 17:06:57 :1.72.2.225 :SC=anetm_to08 sSpnm=201111111705015H2dH0 sSpsppr=5H2dH0voicemusic sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20111111 17:06:57 :1.72.2.225 :SC=anetm_to08 newif= suid=
+20111111 18:50:59 :110.163.223.187 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=0CHb5uY7c4XGZX59tjxzYVpQDf Dumy=end 
+20111111 18:51:08 :110.163.223.187 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=0CHb5uY7c4XGZX59tjxzYVpQDf Dumy=end 
+20111111 18:51:12 :202.212.4.172 :SC=anetm_to04 sCptok=yIpdIpvoicemusic Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20111111 18:51:12 :202.212.4.172 :SC=anetm_to04 newif= suid=
+20111111 18:51:41 :110.163.223.187 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=0CHb5uY7c4XGZX59tjxzYVpQDf Dumy=end 

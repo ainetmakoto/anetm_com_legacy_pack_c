@@ -1,0 +1,8 @@
+20130910 14:06:22 :Err:0:150.70.173.42 :  SSTKN = ''   and concat(SP5YMD,SP5TIM) >= '2013091013:59:22'  Dumy=end  
+20130910 14:07:19 :Err:0:150.70.172.238 :  SSTKN = ''   and concat(SP5YMD,SP5TIM) >= '2013091014:00:19'  Dumy=end  
+20130910 14:16:22 :Err:0:150.70.97.124 :  SSTKN = ''   and concat(SP5YMD,SP5TIM) >= '2013091014:09:22'  Dumy=end  
+20130910 14:16:46 :Err:0:150.70.75.161 :  SSTKN = ''   and concat(SP5YMD,SP5TIM) >= '2013091014:09:46'  Dumy=end  
+20130910 18:11:54 :Err:0:150.70.97.127 :  SSTKN = ''   and concat(SP5YMD,SP5TIM) >= '2013091018:04:55'  Dumy=end  
+20130910 18:12:58 :Err:0:150.70.75.161 :  SSTKN = ''   and concat(SP5YMD,SP5TIM) >= '2013091018:05:58'  Dumy=end  
+20130910 19:57:25 :Err:0:150.70.173.45 :  SSTKN = ''   and concat(SP5YMD,SP5TIM) >= '2013091019:50:25'  Dumy=end  
+20130910 20:00:22 :Err:0:150.70.172.238 :  SSTKN = ''   and concat(SP5YMD,SP5TIM) >= '2013091019:53:22'  Dumy=end  

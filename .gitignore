@@ -1,0 +1,35 @@
+# archive
+*.zip
+*.tar
+*.gz
+*.tgz
+*.bz2
+*.7z
+*.rar
+
+# app/package
+*.ipa
+*.apk
+*.aab
+
+# movie / media
+*.mp4
+*.MP4
+*.mov
+*.MOV
+*.avi
+*.AVI
+*.m4v
+*.M4V
+
+# log / temp / backup
+*.log
+*.tmp
+*.bak
+*.old
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db

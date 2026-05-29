@@ -1,0 +1,12 @@
+20220928 05:17:16 :211.14.127.60 :SC=anetm_to04 sCptok=65E25400012TpeaEsMfJMBW5w2bR38GsOpAapdvoicemusic Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20220928 05:17:16 :211.14.127.60 :SC=mymenu_to04 newif=1 suid=00012TpeaEsMfJMBW5w2bR38GsOpA
+20220928 05:25:43 :211.14.127.60 :SC=anetm_to04 sCptok=q5I31600012TpeaEsMfJMBW5w2bR38GsOpAapdvoicemusic Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20220928 05:25:43 :211.14.127.60 :SC=mymenu_to04 newif=1 suid=00012TpeaEsMfJMBW5w2bR38GsOpA
+20220928 05:25:46 :49.106.186.253 :SC=anetm_to08 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20220928 05:25:46 :49.106.186.253 :SC=mymenu_to08 newif=1 suid=00012TpeaEsMfJMBW5w2bR38GsOpA
+20220928 05:30:01 :211.14.127.60 :SC=anetm_to04 sCptok=45T48500012TpeaEsMfJMBW5w2bR38GsOpAapdvoicemusic Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20220928 05:30:01 :211.14.127.60 :SC=mymenu_to04 newif=1 suid=00012TpeaEsMfJMBW5w2bR38GsOpA
+20220928 05:30:32 :211.14.127.60 :SC=anetm_to05 sSpnm=2022092805300145T485 sCptok= sSpsppr=45T48500012TpeaEsMfJMBW5w2bR38GsOpAapdvoicemusic sSlcd=411879451031 sDate=2022-09-28 05:30:31 sType=USER sPric=100 sStkn=XEleUglaetRnZulW4LQv83jTT6eQG6NMoeBBXZ1wA/BdV4W7YlX71cl7aYPcMuGOniEnfmxOF5A= Dumy=end  
+20220928 05:30:32 :211.14.127.60 :SC=mymenu_to05 newif=1 suid=
+20220928 05:30:48 :49.96.26.92 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=XEleUglaetRnZulW4LQv83jTT6eQG6NMoeBBXZ1wA%2FBdV4W7YlX71cl7aYPcMuGOniEnfmxOF5A%3D Dumy=end  
+20220928 05:30:48 :49.96.26.92 :SC=mymenu_to06 newif=1 suid=

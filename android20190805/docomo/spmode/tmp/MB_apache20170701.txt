@@ -1,0 +1,4 @@
+20170701 16:05:42 :211.14.127.60 :SC=anetm_to04 sCptok=WG513100012TO5isrxHEz6M1zJfE5UbzOtyapdgpsrecorderx Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20170701 16:05:42 :211.14.127.60 :SC=mymenu_to04 newif=1 suid=00012TO5isrxHEz6M1zJfE5UbzOty
+20170701 16:05:43 :1.66.98.98 :SC=anetm_to08 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20170701 16:05:43 :1.66.98.98 :SC=mymenu_to08 newif=1 suid=00012TO5isrxHEz6M1zJfE5UbzOty

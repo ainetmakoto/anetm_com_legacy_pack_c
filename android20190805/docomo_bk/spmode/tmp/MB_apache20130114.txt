@@ -1,0 +1,18 @@
+20130114 01:24:34 :150.70.97.43 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20130114 01:24:34 :150.70.97.43 :SC=anetm_to06 newif= suid=
+20130114 12:59:24 :150.70.75.161 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20130114 12:59:24 :150.70.75.161 :SC=anetm_to06 newif= suid=
+20130114 13:22:17 :1.79.33.240 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=¦HfeB16CBd4fgQNkQFZbD9mUBd Dumy=end 
+20130114 13:22:23 :202.212.4.172 :SC=anetm_to04 sCptok=HDMMDLreversiplus Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20130114 13:22:23 :202.212.4.172 :SC=anetm_to04 newif= suid=
+20130114 13:22:26 :1.79.33.240 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=¦HfeB16CBd4fgQNkQFZbD9mUBd Dumy=end 
+20130114 13:24:01 :1.78.34.172 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=TUBikTj¦§CwCE5QfVCYcGdCivW Dumy=end 
+20130114 13:59:14 :49.96.13.195 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=9PwD9OSzR5y6Ko¦B4Xt6§K0brZ Dumy=end 
+20130114 13:59:22 :202.212.4.172 :SC=anetm_to04 sCptok=EDy9Dymekurikko Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20130114 13:59:22 :202.212.4.172 :SC=anetm_to04 newif= suid=
+20130114 13:59:50 :202.212.4.172 :SC=anetm_to05 sSpnm=20130114135922EDy9Dy sCptok= sSpsppr=EDy9Dymekurikko sSlcd=500110898280 sDate=2013-01-14 13:59:22 sType=USER sPric=100 sStkn=PEXOI9m2ywRvl4GHG9Vnm4hOzgTaP+Xq0hRW1OEjUPrvR1Y5GSXeX4/FipQbrfL0ZoSbA+wxtA0= Dumy=end  
+20130114 13:59:50 :202.212.4.172 :SC=anetm_to05 newif= suid=
+20130114 13:59:53 :49.96.13.195 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=PEXOI9m2ywRvl4GHG9Vnm4hOzgTaP%2BXq0hRW1OEjUPrvR1Y5GSXeX4%2FFipQbrfL0ZoSbA%2BwxtA0%3D Dumy=end  
+20130114 13:59:53 :49.96.13.195 :SC=anetm_to06 newif= suid=
+20130114 14:24:25 :150.70.172.235 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20130114 14:24:25 :150.70.172.235 :SC=anetm_to06 newif= suid=

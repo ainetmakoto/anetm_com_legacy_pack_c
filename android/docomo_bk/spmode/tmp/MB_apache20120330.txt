@@ -1,0 +1,14 @@
+20120330 08:51:43 :202.212.4.172 :SC=mymenu_to04 sCptok=G8q55600012TG8yl7cjda6g4sy9Yh2tSOn8regmymenugps Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20120330 08:52:24 :49.98.16.135 :SC=mymenu_to08 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20120330 08:56:28 :49.98.16.135 :SC=mymenu_to08 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20120330 09:36:16 :183.74.1.199 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=gjuzoeO8jWociW486Zt4aQtSDb Dumy=end 
+20120330 09:36:31 :183.74.1.199 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=gjuzoeO8jWociW486Zt4aQtSDb Dumy=end 
+20120330 13:35:35 :202.212.4.172 :SC=mymenu_to04 sCptok=GDa24500012SYB7xg2hPg0WOFT8Mdav0Oqiregmymenugps Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20120330 13:36:00 :1.72.7.46 :SC=mymenu_to08 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20120330 13:37:28 :1.72.7.46 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=Tkb6tI4H9f§xpHErKHFLpGtSEb Dumy=end 
+20120330 13:37:40 :202.212.4.172 :SC=anetm_to04 sCptok=SDccDbgpsrecorderx Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20120330 13:37:40 :202.212.4.172 :SC=anetm_to04 newif= suid=
+20120330 18:12:16 :202.212.4.172 :SC=mymenu_to04 sCptok=8IC17700012TuCeDxxDf7B6I6UguzbybOo8delmymenugps Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20120330 18:12:32 :202.212.4.172 :SC=mymenu_to05 sSpnm= sCptok= sSpsppr=8IC17700012TuCeDxxDf7B6I6UguzbybOo8delmymenugps sSlcd=500033592944 sDate=2012-03-30 18:12:16 sType=USER3 sPric=0 sStkn=5MMdeySVDtYNFfzuawf2kMo7bIv94c7uR7kBTURDf1CK5AdAR+zEt2FYxvYTvJYmAQv38AWWP7s= Dumy=end  
+20120330 18:12:38 :1.78.17.151 :SC=mymenu_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=5MMdeySVDtYNFfzuawf2kMo7bIv94c7uR7kBTURDf1CK5AdAR%2BzEt2FYxvYTvJYmAQv38AWWP7s%3D Dumy=end  
+20120330 23:01:53 :202.212.4.172 :SC=mymenu_to04 sCptok=kN123400012UIQ3WNO5i55tkUyHqm95lOomregmymenugps Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  

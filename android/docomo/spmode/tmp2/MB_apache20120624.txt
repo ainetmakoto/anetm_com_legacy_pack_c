@@ -1,0 +1,11 @@
+20120624 02:30:57 :150.70.75.161 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20120624 02:30:57 :150.70.75.161 :SC=anetm_to06 newif= suid=
+20120624 06:29:16 :202.212.4.172 :SC=mymenu_to04 sCptok=46T55000012TqUpJATE1A2hn3F76jbMEOskregmymenugps Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20120624 06:29:40 :202.212.4.172 :SC=mymenu_to05 sSpnm=2012062406291646T550 sCptok= sSpsppr=46T55000012TqUpJATE1A2hn3F76jbMEOskregmymenugps sSlcd=500051559845 sDate=2012-06-24 06:29:16 sType=USER12 sPric=0 sStkn=41KrPKNFqGTwZAiN5v8XyaPP2T31AeMAEnjDHo77i2BEAQKqviyfmnzllJw0NJ1KF+O2X8pdK24= Dumy=end  
+20120624 06:29:50 :1.75.227.215 :SC=mymenu_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=41KrPKNFqGTwZAiN5v8XyaPP2T31AeMAEnjDHo77i2BEAQKqviyfmnzllJw0NJ1KF%2BO2X8pdK24%3D Dumy=end  
+20120624 10:28:27 :1.78.10.128 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=qx98nHItBBM2Ko¦B5Y0BjYEk8d Dumy=end 
+20120624 18:13:17 :202.212.4.172 :SC=mymenu_to04 sCptok=4ID41600012SkR6YsH5rs1VKCtSzgUchOpEregmymenugps Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20120624 18:13:33 :202.212.4.172 :SC=mymenu_to05 sSpnm=201206241813174ID416 sCptok= sSpsppr=4ID41600012SkR6YsH5rs1VKCtSzgUchOpEregmymenugps sSlcd=500051669232 sDate=2012-06-24 18:13:17 sType=USER12 sPric=0 sStkn=kiYeFCynsN2P1z6RfhGzVDH/pEhrwY5jFu7QRD8a+i63Tg7f0VOsGoq/9adC5MX37H+XLIcXm9E= Dumy=end  
+20120624 18:13:37 :1.78.43.39 :SC=mymenu_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=kiYeFCynsN2P1z6RfhGzVDH%2FpEhrwY5jFu7QRD8a%2Bi63Tg7f0VOsGoq%2F9adC5MX37H%2BXLIcXm9E%3D Dumy=end  
+20120624 23:40:49 :150.70.172.239 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20120624 23:40:49 :150.70.172.239 :SC=anetm_to06 newif= suid=

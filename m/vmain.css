@@ -1,0 +1,12 @@
+body { color: black; font-size: 13px ;}
+td { color: black; font-size: 13px;}
+a { color: #6600FF;  text-decoration: none ;}
+a:hover { color: #999900; font-weight: bolder; text-decoration: underline ;}
+body {
+    scrollbar-arrow-color: #FFFFFF;
+    scrollbar-highlight-color: #FFFFFF;
+    scrollbar-shadow-color: #FFFFFF;
+    scrollbar-base-color: #6600FF;
+    scrollbar-face-color: #6600FF;
+     }
+.unnamed1 {  font-family: "‚l‚r ‚oƒSƒVƒbƒN", "Osaka"; font-size: 14pt; font-style: normal; color: #9999FF; background-color: #FFFFFF}

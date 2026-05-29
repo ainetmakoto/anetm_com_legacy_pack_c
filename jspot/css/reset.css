@@ -1,0 +1,76 @@
+@charset "utf-8";
+
+/************************************************
+
+	reset
+
+*************************************************/
+
+body,
+h1,h2,h3,h4,h5,h6,
+p,
+ul,ol,
+dl,dt,dd,
+form,fieldset{
+	margin:0;
+	padding:0;
+}
+
+ul{
+	list-style:none;
+}
+
+img{
+	border:0;
+	vertical-align:top;
+}
+
+td img{
+	vertical-align:baseline;
+}
+
+fieldset{
+		border:0;
+}
+
+.clr {
+	line-height:0;
+	font-size:0;
+	height:0;
+	width:0;
+	clear:both;
+}
+
+.phleft {
+	margin:0 30px 20px 0;
+	float:left;
+}
+
+.phright {
+	margin:0 0 20px 30px;
+	float:right;
+}
+/**************************************
+
+clearfix
+
+**************************************/
+
+.clearfix:after {
+  content: "."; 
+  display: block; 
+  height: 0; 
+  clear: both; 
+  visibility: hidden;
+  overflow:hidden;
+}
+
+.clearfix { display: inline-table; }
+
+/* Hides from IE-mac \*/
+* html .clearfix { height: 1%; }
+.clearfix {
+	display: block;
+	overflow: hidden;
+}
+/* End hide from IE-mac */

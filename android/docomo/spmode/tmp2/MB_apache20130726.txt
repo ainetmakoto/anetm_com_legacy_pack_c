@@ -1,0 +1,17 @@
+20130726 07:59:14 :150.70.173.54 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20130726 07:59:14 :150.70.173.54 :SC=anetm_to06 newif= suid=
+20130726 08:01:10 :150.70.172.238 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20130726 08:01:10 :150.70.172.238 :SC=anetm_to06 newif= suid=
+20130726 08:05:18 :150.70.97.127 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20130726 08:05:18 :150.70.97.127 :SC=anetm_to06 newif= suid=
+20130726 19:27:09 :150.70.97.127 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20130726 19:27:09 :150.70.97.127 :SC=anetm_to06 newif= suid=
+20130726 19:27:22 :150.70.75.161 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20130726 19:27:22 :150.70.75.161 :SC=anetm_to06 newif= suid=
+20130726 22:08:27 :202.212.4.172 :SC=mymenu_to04 sCptok=8M830000012SjnrcmvCUY6KXAeJxD9GzOooregmymenugps Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20130726 22:08:56 :202.212.4.172 :SC=mymenu_to05 sSpnm=201307262208278M8300 sCptok= sSpsppr=8M830000012SjnrcmvCUY6KXAeJxD9GzOooregmymenugps sSlcd=200041848381 sDate=2013-07-26 22:08:56 sType=USER12 sPric=0 sStkn=hW+4S/hkTBGoWSox14NjSHYq9UESNI/zuF4TePDlYhkNXfc9v5Y4GvCG13rtS2A4GfIbAEXQ2RQ= Dumy=end  
+20130726 22:08:59 :1.79.26.96 :SC=mymenu_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=hW%2B4S%2FhkTBGoWSox14NjSHYq9UESNI%2FzuF4TePDlYhkNXfc9v5Y4GvCG13rtS2A4GfIbAEXQ2RQ%3D Dumy=end  
+20130726 22:11:39 :1.79.26.96 :SC=mymenu_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=hW%2B4S%2FhkTBGoWSox14NjSHYq9UESNI%2FzuF4TePDlYhkNXfc9v5Y4GvCG13rtS2A4GfIbAEXQ2RQ%3D Dumy=end  
+20130726 22:11:44 :202.212.4.172 :SC=mymenu_to04 sCptok=8M830000012SjnrcmvCUY6KXAeJxD9GzOooregmymenugps Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20130726 23:26:01 :202.212.4.172 :SC=anetm_to04 sCptok=uNP45200012TTcJYozZx30W6CV1wD4G9Oqiapdgpsrecorderx Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20130726 23:26:01 :202.212.4.172 :SC=mymenu_to04 newif=1 suid=00012TTcJYozZx30W6CV1wD4G9Oqi

@@ -1,0 +1,6 @@
+20150304 06:33:21 :202.212.4.172 :SC=mymenu_to04 sCptok=F6X16800012U1yRxT27Sv1CymjaSo1jqOsgregmymenuem Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20150304 06:33:48 :126.125.56.155 :SC=mymenu_to08 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20150304 06:34:26 :202.212.4.172 :SC=anetm_to04 sCptok=G6Y42700012U1yRxT27Sv1CymjaSo1jqOsgapdvoicemusic Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20150304 06:34:26 :202.212.4.172 :SC=mymenu_to04 newif=1 suid=00012U1yRxT27Sv1CymjaSo1jqOsg
+20150304 06:38:32 :202.212.4.172 :SC=anetm_to04 sCptok=j6c19500012TNM0661PqSI64QuqstbeIOsSapdgpsrecorderx Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20150304 06:38:32 :202.212.4.172 :SC=mymenu_to04 newif=1 suid=00012TNM0661PqSI64QuqstbeIOsS

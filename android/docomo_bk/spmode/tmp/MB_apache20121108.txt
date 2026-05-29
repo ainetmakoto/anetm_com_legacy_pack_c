@@ -1,0 +1,25 @@
+20121108 01:19:03 :1.79.22.141 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=ViezGmSS4j¦x1ziP§bp3nDkHFa Dumy=end 
+20121108 01:19:20 :202.212.4.172 :SC=anetm_to04 sCptok=31Jg1Hreversiplus Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20121108 01:19:20 :202.212.4.172 :SC=anetm_to04 newif= suid=
+20121108 01:25:44 :202.212.4.172 :SC=anetm_to05 sSpnm=2012110801192031Jg1H sCptok= sSpsppr=31Jg1Hreversiplus sSlcd=500087872737 sDate=2012-11-08 01:19:20 sType=USER sPric=110 sStkn=hwXFB9UUZfzOy5z/kFfQ7wmwKVg0Yf2beZHET1XjeiOsQoCD30aMIItKBAO9NwSbH3RY0O+L7cE= Dumy=end  
+20121108 01:25:44 :202.212.4.172 :SC=anetm_to05 newif= suid=
+20121108 01:25:52 :1.79.22.141 :SC=anetm_to08 sSpnm=2012110801192031Jg1H sSpsppr=31Jg1Hreversiplus sSlcd= sDate= sType= sPric= sStkn=hwXFB9UUZfzOy5z%2FkFfQ7wmwKVg0Yf2beZHET1XjeiOsQoCD30aMIItKBAO9NwSbH3RY0O%2BL7cE%3D Dumy=end  
+20121108 01:25:52 :1.79.22.141 :SC=anetm_to08 newif= suid=
+20121108 01:26:29 :1.79.22.141 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=u3xhoWWv¦BLZiW48vd2B¦KrPAf Dumy=end 
+20121108 01:26:32 :202.212.4.172 :SC=anetm_to04 sCptok=T1Qr1Preversiplus Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20121108 01:26:32 :202.212.4.172 :SC=anetm_to04 newif= suid=
+20121108 01:26:44 :202.212.4.172 :SC=anetm_to04 sCptok=T1Qr1Preversiplus Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20121108 01:26:44 :202.212.4.172 :SC=anetm_to04 newif= suid=
+20121108 01:27:13 :202.212.4.172 :SC=anetm_to05 sSpnm=20121108012644T1Qr1P sCptok= sSpsppr=T1Qr1Preversiplus sSlcd=500087872970 sDate=2012-11-08 01:26:44 sType=USER sPric=110 sStkn=DNBD7GNhnj/2z4CCfG1eNRtVcI3p9hcHeZHET1XjeiNno/NeNL/EkotKBAO9NwSbkN2qg2uYA9s= Dumy=end  
+20121108 01:27:13 :202.212.4.172 :SC=anetm_to05 newif= suid=
+20121108 01:27:27 :1.79.22.141 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=DNBD7GNhnj%2F2z4CCfG1eNRtVcI3p9hcHeZHET1XjeiNno%2FNeNL%2FEkotKBAO9NwSbkN2qg2uYA9s%3D Dumy=end  
+20121108 01:27:27 :1.79.22.141 :SC=anetm_to06 newif= suid=
+20121108 01:45:23 :49.98.14.154 :SC=anetm_to08 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20121108 01:45:23 :49.98.14.154 :SC=anetm_to08 newif= suid=
+20121108 03:14:13 :150.70.75.161 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20121108 03:14:13 :150.70.75.161 :SC=anetm_to06 newif= suid=
+20121108 14:39:46 :202.212.4.172 :SC=mymenu_to04 sCptok=PEe44600012SVLqpek65e82fvBhgkFFoOqoregmymenuem Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20121108 14:40:23 :202.212.4.172 :SC=mymenu_to05 sSpnm=20121108143946PEe446 sCptok= sSpsppr=PEe44600012SVLqpek65e82fvBhgkFFoOqoregmymenuem sSlcd=500087968244 sDate=2012-11-08 14:40:23 sType=USER12 sPric=0 sStkn=2heN7TA/+qhikXuZdUjsDjfyYTFkK/q5O9kzfSYy7MJ9X6Qg212i/Ovu3LdAWDVKgSVkaqswu6M= Dumy=end  
+20121108 14:40:30 :49.96.47.237 :SC=mymenu_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=2heN7TA%2F%2BqhikXuZdUjsDjfyYTFkK%2Fq5O9kzfSYy7MJ9X6Qg212i%2FOvu3LdAWDVKgSVkaqswu6M%3D Dumy=end  
+20121108 21:30:30 :150.70.172.232 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20121108 21:30:30 :150.70.172.232 :SC=anetm_to06 newif= suid=

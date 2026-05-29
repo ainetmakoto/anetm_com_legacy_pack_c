@@ -1,0 +1,14 @@
+20130118 00:39:36 :202.212.4.172 :SC=mymenu_to04 sCptok=U0e47300012UANR2q2I1I07DEmGijRarOseregmymenuem Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20130118 00:39:47 :202.212.4.172 :SC=mymenu_to05 sSpnm=20130118003936U0e473 sCptok= sSpsppr=U0e47300012UANR2q2I1I07DEmGijRarOseregmymenuem sSlcd=500111983686 sDate=2013-01-18 00:39:47 sType=USER12 sPric=0 sStkn=1pQ7JxirCCjaI7sxbUbYFAJjrTqN3+xGTeC3Ew9ZT9oXes7hs6o6pCmHkl0qc6fokhOpoL6m2A0= Dumy=end  
+20130118 00:39:53 :1.75.12.152 :SC=mymenu_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=1pQ7JxirCCjaI7sxbUbYFAJjrTqN3%2BxGTeC3Ew9ZT9oXes7hs6o6pCmHkl0qc6fokhOpoL6m2A0%3D Dumy=end  
+20130118 00:40:27 :1.75.12.152 :SC=mymenu_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=1pQ7JxirCCjaI7sxbUbYFAJjrTqN3%2BxGTeC3Ew9ZT9oXes7hs6o6pCmHkl0qc6fokhOpoL6m2A0%3D Dumy=end  
+20130118 00:40:35 :202.212.4.172 :SC=mymenu_to04 sCptok=U0e47300012UANR2q2I1I07DEmGijRarOseregmymenuem Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20130118 07:17:39 :49.96.240.62 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=8afye8Fc9JFntLA69UKU36¦X8e Dumy=end 
+20130118 18:21:23 :150.70.172.240 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20130118 18:21:23 :150.70.172.240 :SC=anetm_to06 newif= suid=
+20130118 22:55:42 :150.70.75.161 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20130118 22:55:42 :150.70.75.161 :SC=anetm_to06 newif= suid=
+20130118 23:58:33 :202.212.4.172 :SC=mymenu_to04 sCptok=ONx36100012S90h9hn8pHHpvhJNUSqGJOrmregmymenuem Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20130118 23:58:58 :202.212.4.172 :SC=mymenu_to05 sSpnm=20130118235833ONx361 sCptok= sSpsppr=ONx36100012S90h9hn8pHHpvhJNUSqGJOrmregmymenuem sSlcd=500112209909 sDate=2013-01-18 23:58:58 sType=USER12 sPric=0 sStkn=F1eBAJRSh8bpGh/9x6AD/ZeDtEZa0o696k3EsNbXm5+oBnZ+f3AshHNAxfT3htN9nmcBTJMenJ0= Dumy=end  
+20130118 23:59:02 :49.97.41.76 :SC=mymenu_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=F1eBAJRSh8bpGh%2F9x6AD%2FZeDtEZa0o696k3EsNbXm5%2BoBnZ%2Bf3AshHNAxfT3htN9nmcBTJMenJ0%3D Dumy=end  
+20130118 23:59:04 :49.97.41.76 :SC=mymenu_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=F1eBAJRSh8bpGh%2F9x6AD%2FZeDtEZa0o696k3EsNbXm5%2BoBnZ%2Bf3AshHNAxfT3htN9nmcBTJMenJ0%3D Dumy=end  

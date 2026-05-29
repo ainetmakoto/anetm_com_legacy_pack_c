@@ -1,0 +1,2 @@
+20111129 23:06:27 :HIT!:183.74.2.95 :  SSTKN = 'ezEMTaJ/UmnbSzcIxzkNlj+1Ckdbm+69qfdbACe5OFNHD4/+ZUrADzeUd4i9OtLUkkxylphe5WM='   and concat(SP5YMD,SP5TIM) >= '2011112922:59:27'  Dumy=end  
+20111129 23:07:44 :HIT!:183.74.2.95 :  SSTKN = 'ezEMTaJ/UmnbSzcIxzkNlj+1Ckdbm+69qfdbACe5OFNHD4/+ZUrADzeUd4i9OtLUkkxylphe5WM='   and concat(SP5YMD,SP5TIM) >= '2011112923:00:44'  Dumy=end  

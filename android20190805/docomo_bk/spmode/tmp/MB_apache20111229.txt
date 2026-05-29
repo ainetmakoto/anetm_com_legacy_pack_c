@@ -1,0 +1,10 @@
+20111229 12:54:00 :1.78.33.204 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=NFT017gLPfdyyGDqIONUrAoPDf Dumy=end 
+20111229 12:54:21 :1.78.33.204 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=NFT017gLPfdyyGDqIONUrAoPDf Dumy=end 
+20111229 15:01:56 :183.74.0.41 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=X3ziaIWonlbRS§kR¦cp1mDoUAa Dumy=end 
+20111229 15:02:07 :202.212.4.172 :SC=anetm_to04 sCptok=vF1gF1gpsrecorderx Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20111229 15:02:07 :202.212.4.172 :SC=anetm_to04 newif= suid=
+20111229 15:02:24 :202.212.4.172 :SC=anetm_to05 sSpnm=20111229150207vF1gF1 sCptok= sSpsppr=vF1gF1gpsrecorderx sSlcd=500017206296 sDate=2011-12-29 15:02:07 sType=USER sPric=110 sStkn=1REbeBabjAdffLOJvYHpXeCttfLmQEuQiWJa7y+1VNQADqcak0uJcurb3J8ri2DIPpnzNRGtOTY= Dumy=end  
+20111229 15:02:24 :202.212.4.172 :SC=anetm_to05 newif= suid=
+20111229 15:02:31 :183.74.0.41 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=1REbeBabjAdffLOJvYHpXeCttfLmQEuQiWJa7y%2B1VNQADqcak0uJcurb3J8ri2DIPpnzNRGtOTY%3D Dumy=end  
+20111229 15:02:31 :183.74.0.41 :SC=anetm_to06 newif= suid=
+20111229 15:03:40 :183.74.0.41 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=X3ziaIWonlbRS§kR¦cp1mDoUAa Dumy=end 

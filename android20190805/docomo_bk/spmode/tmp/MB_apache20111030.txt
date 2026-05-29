@@ -1,0 +1,20 @@
+20111030 20:10:49 :49.98.11.235 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=FaA1Kv0utcmVS吻Rf4PZF8oTCf Dumy=end 
+20111030 20:10:57 :202.212.4.172 :SC=anetm_to04 sCptok=oKAQKAgpsrecorderx Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20111030 20:11:26 :202.212.4.172 :SC=anetm_to05 sSpnm=20111030201057oKAQKA sCptok= sSpsppr=oKAQKAgpsrecorderx sSlcd=500009727388 sDate=2011-10-30 20:10:57 sType=USER sPric=110 sStkn=6YeV4MvDlGgb8223/3GRKTHXc0m1ym0yaee7lwXl7vTyY+Y33jXTPDJkLk5Emy/i Dumy=end  
+20111030 20:11:39 :49.98.11.235 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=6YeV4MvDlGgb8223%2F3GRKTHXc0m1ym0yaee7lwXl7vTyY%2BY33jXTPDJkLk5Emy%2Fi Dumy=end  
+20111030 20:16:35 :49.98.11.235 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=4pej刖xU6lHMZX59tj9JvNpUFb Dumy=end 
+20111030 20:16:44 :202.212.4.172 :SC=anetm_to04 sCptok=aKG6KGgpsrecorderx Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20111030 20:16:59 :202.212.4.172 :SC=anetm_to05 sSpnm=20111030201644aKG6KG sCptok= sSpsppr=aKG6KGgpsrecorderx sSlcd=500009727759 sDate=2011-10-30 20:16:44 sType=USER sPric=110 sStkn=TSQUjQYz+sDedjfxFH7yRjHXc0m1ym0yYLJDjLvypQXyY+Y33jXTPNIgeuTxvy/l Dumy=end  
+20111030 20:17:08 :49.98.11.235 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=TSQUjQYz%2BsDedjfxFH7yRjHXc0m1ym0yYLJDjLvypQXyY%2BY33jXTPNIgeuTxvy%2Fl Dumy=end  
+20111030 20:19:27 :49.98.11.235 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=4pej刖xU6lHMZX59tj9JvNpUFb Dumy=end 
+20111030 20:19:46 :49.98.11.235 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=FaA1Kv0utcmVS吻Rf4PZF8oTCf Dumy=end 
+20111030 20:34:52 :49.98.9.230 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=I1lITkONrUgNS吻Rf4PZF8oVEd Dumy=end 
+20111030 20:35:06 :202.212.4.172 :SC=anetm_to04 sCptok=rKYHKXgpsrecorderx Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20111030 20:35:31 :49.98.9.230 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=I1lITkONrUgNS吻Rf4PZF8oVEd Dumy=end 
+20111030 21:29:07 :49.98.7.151 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=EW8SkSb5Rh地oIFsKIFLpDkKCb Dumy=end 
+20111030 21:29:23 :202.212.4.172 :SC=anetm_to04 sCptok=7LTsLRvoicemusic Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20111030 21:31:40 :49.98.7.151 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=EW8SkSb5Rh地oIFsKIFLpDkKCb Dumy=end 
+20111030 21:32:09 :49.98.7.151 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=EW8SkSb5Rh地oIFsKIFLpDkKCb Dumy=end 
+20111030 21:32:23 :202.212.4.172 :SC=anetm_to04 sCptok=7LTsLRvoicemusic Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20111030 21:32:58 :49.98.7.151 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=EW8SkSb5Rh地oIFsKIFLpDkKCb Dumy=end 
+20111030 23:09:55 :49.98.10.191 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=夸z0MdAvrRDUZX59tj9JvN3dpX Dumy=end 

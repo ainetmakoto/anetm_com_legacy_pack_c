@@ -1,0 +1,19 @@
+20130913 11:25:12 :150.70.97.124 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20130913 11:25:12 :150.70.97.124 :SC=anetm_to06 newif= suid=
+20130913 11:25:21 :150.70.75.161 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20130913 11:25:21 :150.70.75.161 :SC=anetm_to06 newif= suid=
+20130913 12:46:00 :150.70.97.87 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20130913 12:46:00 :150.70.97.87 :SC=anetm_to06 newif= suid=
+20130913 12:48:21 :150.70.97.43 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20130913 12:48:21 :150.70.97.43 :SC=anetm_to06 newif= suid=
+20130913 13:25:54 :202.212.4.172 :SC=mymenu_to04 sCptok=mDP56300012U5rDa2oNq91CDGeKjo8KGOu6regmymenugps Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20130913 13:27:24 :202.212.4.172 :SC=mymenu_to05 sSpnm=20130913132554mDP563 sCptok= sSpsppr=mDP56300012U5rDa2oNq91CDGeKjo8KGOu6regmymenugps sSlcd=200051626312 sDate=2013-09-13 13:27:23 sType=USER12 sPric=0 sStkn=Nn3HYUOnAmpWBNngygDNOtPJLWPRQ3ArNrRd5XqXSIuVSxQYp9Npteyj2JUuB2VHH6ulHrnU9aU= Dumy=end  
+20130913 13:27:34 :1.78.19.169 :SC=mymenu_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=Nn3HYUOnAmpWBNngygDNOtPJLWPRQ3ArNrRd5XqXSIuVSxQYp9Npteyj2JUuB2VHH6ulHrnU9aU%3D Dumy=end  
+20130913 13:36:06 :150.70.173.47 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20130913 13:36:06 :150.70.173.47 :SC=anetm_to06 newif= suid=
+20130913 13:37:25 :150.70.172.238 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20130913 13:37:25 :150.70.172.238 :SC=anetm_to06 newif= suid=
+20130913 17:58:26 :202.212.4.172 :SC=mymenu_to04 sCptok=DHx57600012SizfcvxfWR0Aw0zPpz3oCOpYregmymenugps Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20130913 17:58:58 :202.212.4.172 :SC=mymenu_to05 sSpnm=20130913175826DHx576 sCptok= sSpsppr=DHx57600012SizfcvxfWR0Aw0zPpz3oCOpYregmymenugps sSlcd=200052645564 sDate=2013-09-13 17:58:58 sType=USER12 sPric=0 sStkn=sst1szD9QNN673ePFpVThRxU/K6Z2yePYXV3Lqe6Ly7E1D7Fl95paq1i2lkFWHKdX3lXpdBsn0I= Dumy=end  
+20130913 17:59:24 :49.97.2.113 :SC=mymenu_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=sst1szD9QNN673ePFpVThRxU%2FK6Z2yePYXV3Lqe6Ly7E1D7Fl95paq1i2lkFWHKdX3lXpdBsn0I%3D Dumy=end  
+20130913 18:00:58 :49.97.2.113 :SC=mymenu_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=sst1szD9QNN673ePFpVThRxU%2FK6Z2yePYXV3Lqe6Ly7E1D7Fl95paq1i2lkFWHKdX3lXpdBsn0I%3D Dumy=end  

@@ -1,0 +1,10 @@
+20120821 11:31:01 :114.179.106.39 :SC=filegetlist 
+----------------------------------------- 
+SC = filegetlist 
+servicenum = 1 
+devicenum =  
+usernum =  
+token =  
+lang = ja_JP 
+kind = 2 
+----------------------------------------- 

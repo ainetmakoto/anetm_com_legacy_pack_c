@@ -1,0 +1,6 @@
+20140129 22:59:39 :202.212.4.172 :SC=mymenu_to04 sCptok=FMy50900012TNM0661PqSI64QuqstbeIOsSregmymenugps Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20140129 23:01:00 :202.212.4.172 :SC=mymenu_to05 sSpnm=20140129225939FMy509 sCptok= sSpsppr=FMy50900012TNM0661PqSI64QuqstbeIOsSregmymenugps sSlcd=200075554829 sDate=2014-01-29 23:01:00 sType=USER12 sPric=0 sStkn=reHBOFbSfcSnJJPy4y3bA88DKMEgJS/b4S9nZzMioWNQYE+Oj8iz3Wu2JwTKXOiyqzh7tY30txE= Dumy=end  
+20140129 23:01:10 :1.78.33.115 :SC=mymenu_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=reHBOFbSfcSnJJPy4y3bA88DKMEgJS%2Fb4S9nZzMioWNQYE%2BOj8iz3Wu2JwTKXOiyqzh7tY30txE%3D Dumy=end  
+20140129 23:02:00 :202.212.4.172 :SC=mymenu_to04 sCptok=sN124900012TNM0661PqSI64QuqstbeIOsSregmymenugps Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20140129 23:02:26 :1.78.33.115 :SC=mymenu_to08 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20140129 23:03:50 :1.78.33.115 :SC=mymenu_to08 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  

@@ -1,0 +1,2 @@
+20130422 07:29:36 :HIT!:175.104.184.201 :  SSTKN = 'kMhhkcRMrsLND8dtihAVyibtjumDkrc8wME65pz/sSBSxKy8B4CeoPXtd+PPMzpsWcYnr4Fx+rk='   and concat(SP5YMD,SP5TIM) >= '2013042207:22:36'  Dumy=end  
+20130422 07:33:26 :HIT!:175.104.184.201 :  SSTKN = 'kMhhkcRMrsLND8dtihAVyibtjumDkrc8wME65pz/sSBSxKy8B4CeoPXtd+PPMzpsWcYnr4Fx+rk='   and concat(SP5YMD,SP5TIM) >= '2013042207:26:26'  Dumy=end  

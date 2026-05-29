@@ -1,0 +1,20 @@
+20121005 01:33:09 :150.70.75.161 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20121005 01:33:09 :150.70.75.161 :SC=anetm_to06 newif= suid=
+20121005 06:31:11 :150.70.172.239 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20121005 06:31:11 :150.70.172.239 :SC=anetm_to06 newif= suid=
+20121005 13:02:27 :150.70.172.239 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20121005 13:02:27 :150.70.172.239 :SC=anetm_to06 newif= suid=
+20121005 16:02:14 :150.70.75.161 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20121005 16:02:14 :150.70.75.161 :SC=anetm_to06 newif= suid=
+20121005 20:49:44 :49.96.16.195 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=jkfZVK86¦429GkzAtj9IrBlLBa Dumy=end 
+20121005 20:49:55 :202.212.4.172 :SC=anetm_to04 sCptok=jKoLKoreversiplus Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20121005 20:49:55 :202.212.4.172 :SC=anetm_to04 newif= suid=
+20121005 20:50:13 :202.212.4.172 :SC=anetm_to05 sSpnm=20121005204955jKoLKo sCptok= sSpsppr=jKoLKoreversiplus sSlcd=500079493353 sDate=2012-10-05 20:49:55 sType=USER sPric=110 sStkn=e2UBAp0nDPG7RKSxPbFJWVu5Ax4Lh63V5yVCewoaUEZ68eRPpj6M3EjBjZYx2BImNfgzJr0IHfk= Dumy=end  
+20121005 20:50:13 :202.212.4.172 :SC=anetm_to05 newif= suid=
+20121005 20:50:24 :49.96.16.195 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=e2UBAp0nDPG7RKSxPbFJWVu5Ax4Lh63V5yVCewoaUEZ68eRPpj6M3EjBjZYx2BImNfgzJr0IHfk%3D Dumy=end  
+20121005 20:50:24 :49.96.16.195 :SC=anetm_to06 newif= suid=
+20121005 20:53:55 :202.212.4.172 :SC=anetm_to04 sCptok=jKoLKoreversiplus Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20121005 20:53:55 :202.212.4.172 :SC=anetm_to04 newif= suid=
+20121005 20:53:57 :49.96.16.195 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=jkfZVK86¦429GkzAtj9IrBlLBa Dumy=end 
+20121005 23:11:08 :150.70.172.232 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20121005 23:11:08 :150.70.172.232 :SC=anetm_to06 newif= suid=

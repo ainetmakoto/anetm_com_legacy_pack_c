@@ -1,0 +1,11 @@
+20111218 02:50:26 :1.66.96.47 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=w8jarFS4TP71E5Q¦CQLTpFjOFc Dumy=end 
+20111218 02:51:03 :1.66.96.47 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=mdzqpO8sqX4UZX594Y4EcS9kqZ Dumy=end 
+20111218 02:51:10 :202.212.4.172 :SC=anetm_to04 sCptok=32q22ovoicemusic Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20111218 02:51:10 :202.212.4.172 :SC=anetm_to04 newif= suid=
+20111218 02:51:36 :202.212.4.172 :SC=anetm_to04 sCptok=32q22ovoicemusic Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20111218 02:51:36 :202.212.4.172 :SC=anetm_to04 newif= suid=
+20111218 02:51:43 :202.212.4.172 :SC=anetm_to05 sSpnm=2011121802513632q22o sCptok= sSpsppr=32q22ovoicemusic sSlcd=500015526542 sDate=2011-12-18 02:51:36 sType=USER sPric=100 sStkn=bSog4tdMl6rDh8i8/Hhd2kpiO6fGfdQDk6oBOKufzOuUbEGLi0byy8JwieWQcDemEXSKTH6vm5Q= Dumy=end  
+20111218 02:51:43 :202.212.4.172 :SC=anetm_to05 newif= suid=
+20111218 02:51:48 :1.66.96.47 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=bSog4tdMl6rDh8i8%2FHhd2kpiO6fGfdQDk6oBOKufzOuUbEGLi0byy8JwieWQcDemEXSKTH6vm5Q%3D Dumy=end  
+20111218 02:51:48 :1.66.96.47 :SC=anetm_to06 newif= suid=
+20111218 22:36:54 :1.66.105.221 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=st7YW9wzUIY5Ii8tJNAKyKqPAa Dumy=end 

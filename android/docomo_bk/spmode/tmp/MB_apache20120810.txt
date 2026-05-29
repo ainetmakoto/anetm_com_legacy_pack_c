@@ -1,0 +1,17 @@
+20120810 09:06:55 :150.70.172.239 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20120810 09:06:55 :150.70.172.239 :SC=anetm_to06 newif= suid=
+20120810 17:11:19 :1.78.21.31 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=h74FJL§0V7cvtLA6xg6GuL5c9f Dumy=end 
+20120810 17:11:32 :202.212.4.172 :SC=anetm_to04 sCptok=JHBmHAreversiplus Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20120810 17:11:32 :202.212.4.172 :SC=anetm_to04 newif= suid=
+20120810 17:11:33 :202.212.4.172 :SC=anetm_to04 sCptok=JHBmHAreversiplus Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20120810 17:11:33 :202.212.4.172 :SC=anetm_to04 newif= suid=
+20120810 17:12:16 :202.212.4.172 :SC=anetm_to04 sCptok=JHBmHAreversiplus Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20120810 17:12:16 :202.212.4.172 :SC=anetm_to04 newif= suid=
+20120810 17:12:27 :202.212.4.172 :SC=anetm_to04 sCptok=JHBmHAreversiplus Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20120810 17:12:27 :202.212.4.172 :SC=anetm_to04 newif= suid=
+20120810 17:12:27 :1.78.21.31 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=h74FJL§0V7cvtLA6xg6GuL5c9f Dumy=end 
+20120810 17:17:11 :150.70.75.161 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20120810 17:17:11 :150.70.75.161 :SC=anetm_to06 newif= suid=
+20120810 20:04:02 :202.212.4.172 :SC=mymenu_to04 sCptok=vK326500012Td54IWp23pHZ9KfAYRjrXOogdelmymenuem Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20120810 20:04:11 :202.212.4.172 :SC=mymenu_to05 sSpnm= sCptok= sSpsppr=vK326500012Td54IWp23pHZ9KfAYRjrXOogdelmymenuem sSlcd=500047671053 sDate=2012-08-10 20:04:02 sType=USER3 sPric=0 sStkn=rbp1c6hEZyplamVV+TF0qkfay3yWvcfpXNU+lWWIG1OSqBfzVHWKHjfjWEwWBslh1yBmW6nZzd4= Dumy=end  
+20120810 20:04:16 :110.163.220.245 :SC=mymenu_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=rbp1c6hEZyplamVV%2BTF0qkfay3yWvcfpXNU%2BlWWIG1OSqBfzVHWKHjfjWEwWBslh1yBmW6nZzd4%3D Dumy=end  

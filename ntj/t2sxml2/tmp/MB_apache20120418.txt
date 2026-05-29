@@ -1,0 +1,220 @@
+20120418 21:37:02 :114.179.106.39 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = t2sid001 
+usernum = 0001 
+token = user20120217140400_5 
+----------------------------------------- 
+20120418 21:37:03 :114.179.106.39 :SC=appgetlist 
+----------------------------------------- 
+SC = appgetlist 
+servicenum = 1 
+devicenum = t2sid001 
+usernum = 0001 
+token = user20120217140400_5 
+lang = ja_JP 
+kind = 1 
+----------------------------------------- 
+20120418 21:39:27 :114.179.106.39 :SC=appgetlist 
+----------------------------------------- 
+SC = appgetlist 
+servicenum = 1 
+devicenum = t2sid001 
+usernum = 0001 
+token = user20120217140400_5 
+lang = ja_JP 
+kind = 1 
+----------------------------------------- 
+20120418 21:39:47 :114.179.106.39 :SC=login 
+----------------------------------------- 
+SC = login 
+userid =  
+pass =  
+servicenum = 1 
+devicenum = t2sid001 
+----------------------------------------- 
+20120418 21:40:07 :114.179.106.39 :SC=login 
+----------------------------------------- 
+SC = login 
+userid = isi 
+pass = isipass 
+servicenum = 1 
+devicenum = t2sid001 
+----------------------------------------- 
+20120418 21:40:07 :114.179.106.39 :SC=devicespec 
+----------------------------------------- 
+SC = devicespec 
+servicenum = 1 
+devicenum = t2sid001 
+usernum = 0001 
+token = user20120217140400_5 
+----------------------------------------- 
+20120418 21:40:07 :114.179.106.39 :SC=login 
+----------------------------------------- 
+SC = login 
+userid = isi 
+pass = isipass 
+servicenum = 1 
+devicenum = t2sid001 
+----------------------------------------- 
+20120418 21:40:08 :114.179.106.39 :SC=msggetlist 
+----------------------------------------- 
+SC = msggetlist 
+servicenum = 1 
+devicenum = t2sid001 
+usernum = 0001 
+token = user20120217140400_5 
+lang = ja_JP 
+----------------------------------------- 
+20120418 21:40:08 :114.179.106.39 :SC=appgetlist 
+----------------------------------------- 
+SC = appgetlist 
+servicenum = 1 
+devicenum = t2sid001 
+usernum = 0001 
+token = user20120217140400_5 
+lang = ja_JP 
+kind = 1 
+----------------------------------------- 
+20120418 21:40:10 :114.179.106.39 :SC=appgetlist 
+----------------------------------------- 
+SC = appgetlist 
+servicenum = 1 
+devicenum = t2sid001 
+usernum = 0001 
+token = user20120217140400_5 
+lang = ja_JP 
+kind = 1 
+----------------------------------------- 
+20120418 21:40:12 :114.179.106.39 :SC=appgetlist 
+----------------------------------------- 
+SC = appgetlist 
+servicenum = 1 
+devicenum = t2sid001 
+usernum = 0001 
+token = user20120217140400_5 
+lang = ja_JP 
+kind = 1 
+----------------------------------------- 
+20120418 21:40:14 :114.179.106.39 :SC=appgetdownload 
+----------------------------------------- 
+SC = appgetdownload 
+servicenum = 1 
+devicenum = t2sid001 
+usernum = 0001 
+token = user20120217140400_5 
+contentnum = 07 
+----------------------------------------- 
+20120418 21:40:17 :114.179.106.39 :SC=appgetlist 
+----------------------------------------- 
+SC = appgetlist 
+servicenum = 1 
+devicenum = t2sid001 
+usernum = 0001 
+token = user20120217140400_5 
+lang = ja_JP 
+kind = 1 
+----------------------------------------- 
+20120418 21:40:43 :114.179.106.39 :SC=appgetlist 
+----------------------------------------- 
+SC = appgetlist 
+servicenum = 1 
+devicenum = t2sid001 
+usernum = 0001 
+token = user20120217140400_5 
+lang = ja_JP 
+kind = 1 
+----------------------------------------- 
+20120418 21:40:47 :114.179.106.39 :SC=login 
+----------------------------------------- 
+SC = login 
+userid = isi 
+pass = isipass 
+servicenum = 1 
+devicenum = t2sid001 
+----------------------------------------- 
+20120418 21:40:47 :114.179.106.39 :SC=msggetlist 
+----------------------------------------- 
+SC = msggetlist 
+servicenum = 1 
+devicenum = t2sid001 
+usernum = 0001 
+token = user20120217140400_5 
+lang = ja_JP 
+----------------------------------------- 
+20120418 21:40:48 :114.179.106.39 :SC=appgetlist 
+----------------------------------------- 
+SC = appgetlist 
+servicenum = 1 
+devicenum = t2sid001 
+usernum = 0001 
+token = user20120217140400_5 
+lang = ja_JP 
+kind = 1 
+----------------------------------------- 
+20120418 21:40:51 :114.179.106.39 :SC=appgetlist 
+----------------------------------------- 
+SC = appgetlist 
+servicenum = 1 
+devicenum = t2sid001 
+usernum = 0001 
+token = user20120217140400_5 
+lang = ja_JP 
+kind = 1 
+----------------------------------------- 
+20120418 21:40:52 :114.179.106.39 :SC=appgetlist 
+----------------------------------------- 
+SC = appgetlist 
+servicenum = 1 
+devicenum = t2sid001 
+usernum = 0001 
+token = user20120217140400_5 
+lang = ja_JP 
+kind = 1 
+----------------------------------------- 
+20120418 21:40:54 :114.179.106.39 :SC=login 
+----------------------------------------- 
+SC = login 
+userid = isi 
+pass = isipass 
+servicenum = 1 
+devicenum = t2sid001 
+----------------------------------------- 
+20120418 21:40:55 :114.179.106.39 :SC=appgetdownload 
+----------------------------------------- 
+SC = appgetdownload 
+servicenum = 1 
+devicenum = t2sid001 
+usernum = 0001 
+token = user20120217140400_5 
+contentnum = 07 
+----------------------------------------- 
+20120418 21:40:59 :114.179.106.39 :SC=appgetlist 
+----------------------------------------- 
+SC = appgetlist 
+servicenum = 1 
+devicenum = t2sid001 
+usernum = 0001 
+token = user20120217140400_5 
+lang = ja_JP 
+kind = 1 
+----------------------------------------- 
+20120418 21:41:08 :114.179.106.39 :SC=appgetlist 
+----------------------------------------- 
+SC = appgetlist 
+servicenum = 1 
+devicenum = t2sid001 
+usernum = 0001 
+token = user20120217140400_5 
+lang = ja_JP 
+kind = 1 
+----------------------------------------- 
+20120418 21:43:29 :114.179.106.39 :SC=login 
+----------------------------------------- 
+SC = login 
+userid =  
+pass =  
+servicenum = 1 
+devicenum = t2sid001 
+----------------------------------------- 

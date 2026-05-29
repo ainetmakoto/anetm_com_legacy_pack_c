@@ -1,0 +1,4 @@
+20121128 01:16:53 :Err:0:150.70.172.240 :  SSTKN = ''   and concat(SP5YMD,SP5TIM) >= '2012112801:09:53'  Dumy=end  
+20121128 20:29:00 :Err:0:150.70.75.161 :  SSTKN = ''   and concat(SP5YMD,SP5TIM) >= '2012112820:22:00'  Dumy=end  
+20121128 20:54:44 :Err:0:150.70.194.170 :  SSTKN = ''   and concat(SP5YMD,SP5TIM) >= '2012112820:47:44'  Dumy=end  
+20121128 21:48:18 :Err:0:150.70.75.161 :  SSTKN = ''   and concat(SP5YMD,SP5TIM) >= '2012112821:41:18'  Dumy=end  

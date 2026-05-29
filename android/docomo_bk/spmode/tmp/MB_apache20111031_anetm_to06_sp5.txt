@@ -1,0 +1,3 @@
+20111031 16:28:31 :HIT!:183.74.4.204 :  SSTKN = 'oWLcF+bcp0m21GGsvHGA6f6/TAKp9k1192dSypSf/lpBSNecOMsMcx9ynW125/Jk'   and concat(SP5YMD,SP5TIM) >= '2011103116:21:31'  Dumy=end  
+20111031 20:28:18 :Err:0:1.66.98.76 :  SSTKN = ''   and concat(SP5YMD,SP5TIM) >= '2011103120:21:18'  Dumy=end  
+20111031 20:28:28 :Err:0:1.66.98.76 :  SSTKN = ''   and concat(SP5YMD,SP5TIM) >= '2011103120:21:28'  Dumy=end  

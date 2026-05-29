@@ -1,0 +1,6 @@
+20160122 09:32:45 :202.212.4.172 :SC=anetm_to04 sCptok=X9W36600012TAcvgeYFax1ufgdHZFTCSOm8apdmissionshot Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20160122 09:32:45 :202.212.4.172 :SC=mymenu_to04 newif=1 suid=00012TAcvgeYFax1ufgdHZFTCSOm8
+20160122 09:33:14 :202.212.4.172 :SC=anetm_to05 sSpnm=20160122093245X9W366 sCptok= sSpsppr=X9W36600012TAcvgeYFax1ufgdHZFTCSOm8apdmissionshot sSlcd=401078826943 sDate=2016-01-22 09:33:14 sType=USER sPric=100 sStkn=BOBVg1+chaoowp763yv1WdGiDPeGSzbuf199+DqpzbuR1Dux8B14VIwQy8p0TJsb9LLxLONQeNo= Dumy=end  
+20160122 09:33:14 :202.212.4.172 :SC=mymenu_to05 newif=1 suid=
+20160122 09:33:18 :1.78.36.8 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=BOBVg1%2Bchaoowp763yv1WdGiDPeGSzbuf199%2BDqpzbuR1Dux8B14VIwQy8p0TJsb9LLxLONQeNo%3D Dumy=end  
+20160122 09:33:18 :1.78.36.8 :SC=mymenu_to06 newif=1 suid=

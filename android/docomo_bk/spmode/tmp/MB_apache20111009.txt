@@ -1,0 +1,16 @@
+20111009 03:14:55 :1.66.96.38 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=0BAUcvBH8Zc5Hj9uESHQvL1gpX Dumy=end 
+20111009 06:18:42 :49.98.11.89 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=J0kHWP9Q8kYNS§kRf4PYNbDk8e Dumy=end 
+20111009 08:11:40 :183.74.1.73 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=92QeeMljxXgbiW485Xu8dRtQEc Dumy=end 
+20111009 08:11:53 :202.212.4.172 :SC=anetm_to04 sCptok=f8Br8Agpsrecorderx Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20111009 08:12:16 :183.74.1.73 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=92QeeMljxXgbiW485Xu8dRtQEc Dumy=end 
+20111009 11:56:47 :183.74.8.161 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=xcOyBM1QcsYPS§kR¦cr5iXGrmZ Dumy=end 
+20111009 11:57:06 :183.74.8.161 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=xcOyBM1QcsYPS§kR¦cr5iXGrmZ Dumy=end 
+20111009 11:57:13 :202.212.4.172 :SC=anetm_to04 sCptok=mBvrBuvoicemusic Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20111009 11:57:59 :202.212.4.172 :SC=anetm_to05 sSpnm=20111009115713mBvrBu sCptok= sSpsppr=mBvrBuvoicemusic sSlcd=500008278399 sDate=2011-10-09 11:57:13 sType=USER sPric=100 sStkn=4aJuPHg3OjCKBd+xizEYLMnGFpWvCP2WShP4q85z6+FZRBz17d4Qnib0ehZcQM/m Dumy=end  
+20111009 11:58:06 :183.74.8.161 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=4aJuPHg3OjCKBd%2BxizEYLMnGFpWvCP2WShP4q85z6%2BFZRBz17d4Qnib0ehZcQM%2Fm Dumy=end  
+20111009 17:46:41 :1.66.97.245 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=MR098NasfDWIZX5yAWtwVkNtoX Dumy=end 
+20111009 21:23:36 :49.98.15.82 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=g¦99fPAnEBG2Hj9uESHQ61gOEc Dumy=end 
+20111009 21:25:00 :49.98.15.82 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=g¦99fPAnEBG2Hj9uESHQ61gOEc Dumy=end 
+20111009 21:25:35 :202.212.4.172 :SC=anetm_to04 sCptok=bLNFLLgpsrecorderx Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20111009 21:26:47 :202.212.4.172 :SC=anetm_to05 sSpnm=20111009212535bLNFLL sCptok= sSpsppr=bLNFLLgpsrecorderx sSlcd=500008319286 sDate=2011-10-09 21:25:35 sType=USER sPric=110 sStkn=eH7KqNok/+2jaWiY1nxCs68lFo1pZ6srioGGXa3304/h9hIvBi0dYGVMWfUxEWXY Dumy=end  
+20111009 21:26:59 :49.98.15.82 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=eH7KqNok%2F%2B2jaWiY1nxCs68lFo1pZ6srioGGXa3304%2Fh9hIvBi0dYGVMWfUxEWXY Dumy=end  

@@ -1,0 +1,17 @@
+20111121 00:43:31 :202.212.4.172 :SC=mymenu_to04 sCptok=H0i46900012Ssve0aUU8b6eUv3lZsJuzOn8regmymenuem Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20111121 00:43:52 :1.72.2.168 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=5rwwE9guLQT8CwnMkscdC9nRFe Dumy=end 
+20111121 00:43:53 :202.212.4.172 :SC=mymenu_to05 sSpnm=20111121004331H0i469 sCptok= sSpsppr=H0i46900012Ssve0aUU8b6eUv3lZsJuzOn8regmymenuem sSlcd=500011604057 sDate=2011-11-21 00:43:31 sType=USER12 sPric=0 sStkn=Y2pfrlasym/4msMsy5ien+B1e+KkroLg7Ku6ksgVVR9opw0tcK2w2yGWVBwtJ3Si Dumy=end  
+20111121 00:43:57 :1.72.2.220 :SC=mymenu_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=Y2pfrlasym%2F4msMsy5ien%2BB1e%2BKkroLg7Ku6ksgVVR9opw0tcK2w2yGWVBwtJ3Si Dumy=end  
+20111121 00:44:03 :202.212.4.172 :SC=anetm_to04 sCptok=r0io0hgpsrecorderx Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20111121 00:44:03 :202.212.4.172 :SC=anetm_to04 newif= suid=
+20111121 00:44:05 :1.72.2.168 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=5rwwE9guLQT8CwnMkscdC9nRFe Dumy=end 
+20111121 00:44:39 :1.72.2.220 :SC=mymenu_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=Y2pfrlasym%2F4msMsy5ien%2BB1e%2BKkroLg7Ku6ksgVVR9opw0tcK2w2yGWVBwtJ3Si Dumy=end  
+20111121 16:39:03 :49.98.16.192 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=DQced47JN2ivsMBwGMCNsBjIDf Dumy=end 
+20111121 16:42:23 :49.98.16.192 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=DQced47JN2ivsMBwGMCNsBjIDf Dumy=end 
+20111121 16:42:28 :202.212.4.172 :SC=anetm_to04 sCptok=3GemGcgpsrecorderx Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20111121 16:42:28 :202.212.4.172 :SC=anetm_to04 newif= suid=
+20111121 16:42:55 :202.212.4.172 :SC=anetm_to05 sSpnm=201111211642283GemGc sCptok= sSpsppr=3GemGcgpsrecorderx sSlcd=500011640647 sDate=2011-11-21 16:42:28 sType=USER sPric=110 sStkn=mjP3akODHPSRU/RbdLEL3a7l4ejXQib84p0Lis1kARG2/P9sQbYDLKwGmPmUVxl0 Dumy=end  
+20111121 16:42:55 :202.212.4.172 :SC=anetm_to05 newif= suid=
+20111121 16:43:01 :49.98.16.192 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=mjP3akODHPSRU%2FRbdLEL3a7l4ejXQib84p0Lis1kARG2%2FP9sQbYDLKwGmPmUVxl0 Dumy=end  
+20111121 16:43:01 :49.98.16.192 :SC=anetm_to06 newif= suid=
+20111121 17:43:30 :202.212.4.172 :SC=mymenu_to04 sCptok=H0i46900012Ssve0aUU8b6eUv3lZsJuzOn8regmymenuem Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  

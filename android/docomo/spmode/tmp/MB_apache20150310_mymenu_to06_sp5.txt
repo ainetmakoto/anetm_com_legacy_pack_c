@@ -1,0 +1,2 @@
+20150310 23:26:29 :HIT!:1.75.245.18 :  SSTKN = 'phIEhIDENdXrHWZpAljD2UJ2bN6ywEIIitPvrRkxIQpz8nrPzvibqxXl6iSvVib7EZgnGKOq5uc='   and concat(SP5YMD,SP5TIM) >= '2015031023:19:29'  Dumy=end  
+20150310 23:26:46 :HIT!:1.75.245.18 :  SSTKN = 'phIEhIDENdXrHWZpAljD2UJ2bN6ywEIIitPvrRkxIQpz8nrPzvibqxXl6iSvVib7EZgnGKOq5uc='   and concat(SP5YMD,SP5TIM) >= '2015031023:19:46'  Dumy=end  

@@ -1,0 +1,6 @@
+20120510 01:18:28 :HIT!:1.78.34.150 :  SSTKN = 'DdhV2uGgaxikBHegvMvhvyTgWR/YOAOzuMmB7Z0znnLHvjPAF6tDlo7STTKpOilknqE5WyaV/Xo='   and concat(SP5YMD,SP5TIM) >= '2012051001:11:28'  Dumy=end  
+20120510 01:22:30 :HIT!:1.78.34.150 :  SSTKN = 'DdhV2uGgaxikBHegvMvhvyTgWR/YOAOzuMmB7Z0znnLHvjPAF6tDlo7STTKpOilknqE5WyaV/Xo='   and concat(SP5YMD,SP5TIM) >= '2012051001:15:30'  Dumy=end  
+20120510 02:16:22 :HIT!:1.78.34.150 :  SSTKN = '/fEeZGsMCFqqEJrGthlgxqnvIvHhvx+7FutCHU9J0CGjjsnHvc+0Ui3tSJEXG8Jd2myduMxuTrs='   and concat(SP5YMD,SP5TIM) >= '2012051002:09:22'  Dumy=end  
+20120510 02:18:56 :HIT!:1.78.34.150 :  SSTKN = '/fEeZGsMCFqqEJrGthlgxqnvIvHhvx+7FutCHU9J0CGjjsnHvc+0Ui3tSJEXG8Jd2myduMxuTrs='   and concat(SP5YMD,SP5TIM) >= '2012051002:11:56'  Dumy=end  
+20120510 02:22:08 :HIT!:1.78.34.150 :  SSTKN = '+imuVGJkSq1O9smqlC517W+kbxwrjFn1kWQMFbINsyxbD9klI4rk/y3tSJEXG8Jd8FPTM2Wee+M='   and concat(SP5YMD,SP5TIM) >= '2012051002:15:08'  Dumy=end  
+20120510 02:22:22 :HIT!:1.78.34.150 :  SSTKN = '+imuVGJkSq1O9smqlC517W+kbxwrjFn1kWQMFbINsyxbD9klI4rk/y3tSJEXG8Jd8FPTM2Wee+M='   and concat(SP5YMD,SP5TIM) >= '2012051002:15:22'  Dumy=end  

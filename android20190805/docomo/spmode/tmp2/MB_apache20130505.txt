@@ -1,0 +1,12 @@
+20130505 05:03:26 :202.212.4.172 :SC=anetm_to04 sCptok=y5010600012RnH9if5Fmn0mQh3qVrevoOpyapdgpsrecorderx Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20130505 05:03:26 :202.212.4.172 :SC=mymenu_to04 newif=1 suid=00012RnH9if5Fmn0mQh3qVrevoOpy
+20130505 06:31:55 :202.212.4.172 :SC=mymenu_to04 sCptok=h6V45000012SFNfXSnBFSDCuOfssrBEkOp8regmymenugps Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20130505 06:32:06 :202.212.4.172 :SC=mymenu_to05 sSpnm=20130505063155h6V450 sCptok= sSpsppr=h6V45000012SFNfXSnBFSDCuOfssrBEkOp8regmymenugps sSlcd=200021210405 sDate=2013-05-05 06:32:05 sType=USER12 sPric=0 sStkn=QEbo8r3C5C+3v6smaPLGt4W5N8jlHH9TAE9cpm1O5ozy7gcL8LiPQ7kmgcJWfTKSdpPsZpVMn04= Dumy=end  
+20130505 06:32:08 :49.98.142.50 :SC=mymenu_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=QEbo8r3C5C%2B3v6smaPLGt4W5N8jlHH9TAE9cpm1O5ozy7gcL8LiPQ7kmgcJWfTKSdpPsZpVMn04%3D Dumy=end  
+20130505 06:32:57 :202.212.4.172 :SC=anetm_to04 sCptok=i6W34600012SFNfXSnBFSDCuOfssrBEkOp8apdgpsrecorderx Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20130505 06:32:57 :202.212.4.172 :SC=mymenu_to04 newif=1 suid=00012SFNfXSnBFSDCuOfssrBEkOp8
+20130505 06:33:50 :49.98.142.50 :SC=mymenu_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=QEbo8r3C5C%2B3v6smaPLGt4W5N8jlHH9TAE9cpm1O5ozy7gcL8LiPQ7kmgcJWfTKSdpPsZpVMn04%3D Dumy=end  
+20130505 06:34:15 :202.212.4.172 :SC=mymenu_to04 sCptok=C6Y43200012SFNfXSnBFSDCuOfssrBEkOp8delmymenugps Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20130505 06:34:27 :202.212.4.172 :SC=mymenu_to04 sCptok=N6Y20300012SFNfXSnBFSDCuOfssrBEkOp8delmymenugps Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20130505 06:34:36 :202.212.4.172 :SC=mymenu_to05 sSpnm= sCptok= sSpsppr=N6Y20300012SFNfXSnBFSDCuOfssrBEkOp8delmymenugps sSlcd=200021210405 sDate=2013-05-05 06:34:36 sType=USER3 sPric=0 sStkn=9M+SDmr3D+API8GURBJdpvAnsCg7j4jeAE9cpm1O5owMQYkemueaMLkmgcJWfTKS83TfgvRVMYw= Dumy=end  
+20130505 06:34:39 :49.98.142.50 :SC=mymenu_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=9M%2BSDmr3D%2BAPI8GURBJdpvAnsCg7j4jeAE9cpm1O5owMQYkemueaMLkmgcJWfTKS83TfgvRVMYw%3D Dumy=end  

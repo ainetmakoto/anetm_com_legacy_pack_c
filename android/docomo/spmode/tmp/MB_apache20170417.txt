@@ -1,0 +1,9 @@
+20170417 07:19:09 :211.14.127.60 :SC=mymenu_to04 sCptok=47J35800012THkPW8eexJ6Zu1RNvrGdkOqEregmymenugps Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20170417 07:19:13 :1.75.228.209 :SC=mymenu_to08 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20170417 07:19:27 :211.14.127.60 :SC=mymenu_to04 sCptok=M7J18200012THkPW8eexJ6Zu1RNvrGdkOqEregmymenugps Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20170417 07:19:52 :211.14.127.60 :SC=mymenu_to04 sCptok=c7J41000012THkPW8eexJ6Zu1RNvrGdkOqEregmymenugps Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20170417 07:19:55 :1.75.228.209 :SC=mymenu_to08 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20170417 07:20:31 :211.14.127.60 :SC=anetm_to04 sCptok=J7K51600012THkPW8eexJ6Zu1RNvrGdkOqEapdgpsrecorderx Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20170417 07:20:31 :211.14.127.60 :SC=mymenu_to04 newif=1 suid=00012THkPW8eexJ6Zu1RNvrGdkOqE
+20170417 07:20:34 :1.75.228.209 :SC=anetm_to08 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20170417 07:20:34 :1.75.228.209 :SC=mymenu_to08 newif=1 suid=00012THkPW8eexJ6Zu1RNvrGdkOqE

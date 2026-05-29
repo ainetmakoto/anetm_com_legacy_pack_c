@@ -1,0 +1,64 @@
+@charset "UTF-8";
+/* CSS Document */
+
+
+.ereamenu {
+  width:80%;
+  font-size: 16px;
+  margin:50px 0 0 70px;
+  font-family: "‚l‚r ƒSƒVƒbƒN",sans-serif;
+}
+.ereamenu > ul > li >  a{
+  display: block;
+  color: #fff;
+  background-color:#000;
+  border-bottom: 1px solid #fff;
+  cursor: pointer;
+  padding: 10px 12px; 
+  border-radius:5px; 
+}
+.ereamenu li a:after, .ereamenu li a.active:after{
+  font-size: 12px;
+  position: absolute;
+  right: 18%;
+  color: #FFFFFF;
+}
+.ereamenu li a:after{
+  content: ">>";
+}
+.ereamenu li a.active:after{
+  content: "--";
+}
+.ereamenu > ul > li > ul {
+  display: none;
+}
+.submenu >  li{
+  display: block;
+  font-size: 14px;
+  padding: 2px 3px;
+  position: relative;
+  border-bottom:dashed 1px #000;
+  margin-bottom:2px;
+}
+
+.submenu >  li a{
+  display: block;
+  color: #fff;
+  background-color:#555555;
+  border-bottom: 1px solid #fff;
+  cursor: pointer;
+  padding: 10px 12px; 
+  border-radius:5px; 
+}
+.submenu >  li a:after, .submenu >  li a.active:after{
+  font-size: 8px;
+  position: absolute;
+  right: 18%;
+  color: #FFFFFF;
+}
+.submenu >  li a:after{
+  content: ">";
+}
+.submenu >  li a.active:after{
+  content: "-";
+}

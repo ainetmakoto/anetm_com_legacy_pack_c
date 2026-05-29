@@ -1,0 +1,261 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/REC-html40/loose.dtd">
+<html>
+<head>
+	<meta http-equiv="Content-Type" content="text/html;charset=UTF-8" />
+	<title>ページ遷移させるためのHTML</title>
+	
+	<link rel="stylesheet" href="./uploadify_custom.css" type="text/css" />
+	<script type="text/javascript" src="js/jquery.js"></script>
+	<script type="text/javascript" src="js/jquery.upload-1.0.2.js"></script>
+	<!-- SWFUpload -->
+	<script type="text/javascript" src="js/swfupload.js"></script>
+	<script type="text/javascript" src="js/swfupload.cookies.js"></script>
+	
+	<script type="text/javascript">
+	
+		var ajax;
+		var swf;
+	
+		function upload() {
+		
+				// form取得
+				var form = document.fileupload;
+				if(form == undefined) {
+					alert("not form");
+				}
+
+				
+				// 
+				if(form.contententity.files) {
+					uploadAjax();
+				}
+				else {
+					uploadIframe();
+				}
+		}
+		
+		
+		/**
+		 * jQuery + file.uploadプラグインを使ったアップロード
+		 */
+		var progressTimer;
+		var timeoutTimer;
+		function uploadIframe() {
+			
+			
+			// ファイル取得
+			var file = $("#contententity1");
+			
+			
+			// アップロード開始
+			ajax = file.upload(
+		        '../ajax.php',
+		        {
+			        "procNm": "cont_add2File",
+			        "subProc": "cont_add2File_analysis"
+		        },
+		        function(res) {
+		        	
+		        	clearInterval(progressTimer);
+		        
+		        	// コールバック
+		            if (res && res.sc == 'ok') {
+		            	var html = 'アップロード完了<br>'
+		            			 + 'ファイル名:'+res.filename;
+		            			 
+		                $('#progressBar1').html(html);
+		            } else {
+		                $('#progressBar1').html('アップロード失敗');
+		            }
+		            ajax = null;
+		        },
+		        'json'
+			);
+			
+			
+			// 監視
+			progressTimer = setInterval(
+				function() {
+                
+                	var html = "アップロード中です。(不明)%";
+                			 
+	                $('#progressBar1').html(html);
+				},
+				500
+			);
+			
+			timeoutTimer = setTimeout(
+				function() {
+					
+					clearInterval(progressTimer);
+				},
+				30000
+			);
+		}
+	
+		/**
+		 * jQuery + html5を使ったアップロード
+		 */
+		function uploadAjax() {
+		
+			var ajaxSettings = {
+				xhr: function() {
+		            var xhr = new window.XMLHttpRequest();
+		            // アップロードの進捗状況を取得
+		            xhr.upload.addEventListener("progress", function(event) {
+		                if (event.lengthComputable) {
+		                
+		                	var html = "アップロード中です。"
+		                			 + parseInt(parseInt((event.loaded / event.total) * 100)) + '%'
+		                
+		                    $('#progressBar1').html(html);
+		                }
+		            }, false);
+		            // 中止の際に何かしたい場合
+		            xhr.addEventListener("abort", function(event) {
+		            }, false);
+		            
+		            return xhr;
+		        },
+		        type: 'post',
+		        url: '../ajax.php',
+		        processData: false,
+		        contentType: false, // 送信するデータをFormDataにする場合、こうしないといけない。
+		        cache: false,
+		        dataType: 'json',
+		        success: function(res) {
+		        
+		            if (res && res.sc == 'ok') {
+		            	var html = 'アップロード完了<br>'
+		            			 + 'ファイル名:'+res.filename;
+		            			 
+		                $('#progressBar1').html(html);
+		            } else {
+		                $('#progressBar1').html('アップロード失敗');
+		            }
+		            uploadAjax = null;
+		        },
+		        error: function(xhr, textStatus, errorThrown) {
+		            alert('エラー\n' + textStatus);
+		            ajax = null;
+		        }
+
+			};
+			
+			// ファイル取得
+			var file = $("#contententity1")[0].files[0];
+			
+			// フォームデータ作成
+			var formData = new FormData();
+			formData.append("contententity", file);
+			formData.append("procNm", "cont_add2File");
+			formData.append("subProc", "cont_add2File_analysis");
+			
+			
+			// アップロード開始
+	        ajaxSettings.data = formData;
+			ajax = $.ajax(ajaxSettings);
+		}
+		
+		/**
+		 * SWFUploadを使ったアップロード
+		 */
+		//function uploadSwf() {
+		window.onload = function() {
+			var swfSetting = {
+				upload_url : "http://www.anetm.com/ntj/uploadsample/ajax.php",
+				flash_url  : "./js/swfupload.swf",
+				file_post_name : "contententity",
+				file_upload_limit : 1,
+				file_queue_limit : 1,
+				
+				
+				// ボタンを作成する
+				button_placeholder_id : "spanButtonPlaceholder", // ←これは絶対必要
+				button_image_url : "js/XPButtonUploadText_61x22.png",	// ←ボタンイメージは設定したほうがいい
+				button_width: 61,
+				button_height: 22,
+				button_text : '',
+				button_window_mode: SWFUpload.WINDOW_MODE.TRANSPARENT,
+				button_cursor: SWFUpload.CURSOR.HAND,
+				
+				file_dialog_complete_handler : function(numFilesSelected, numFilesQueued) {
+					
+					var file = swf.getFile();
+					
+					document.getElementById("fileName_text").innerText = file.name;
+				},
+				// 各プロセス
+				upload_progress_handler : function(file, bytesLoaded, bytesTotal) {
+                
+                	var html = "アップロード中です。 "
+                	         + parseInt(parseInt((bytesLoaded / bytesTotal) * 100)) + '%';
+                			 
+	                $('#progressBar2').html(html);
+				},
+				upload_success_handler : function(file, serverData) {
+		        
+		        	var res = $.parseJSON(serverData);
+		        
+		            if (res && res.sc == 'ok') {
+		            	var html = 'アップロード完了<br>'
+		            			 + 'ファイル名:'+res.filename;
+		            			 
+		                $('#progressBar2').html(html);
+		            } else {
+		                $('#progressBar2').html('アップロード失敗');
+		            }
+		            //swf = null;
+				},
+				upload_error_handler : function(file, errorCode, message) {
+					
+					alert(message);
+				},
+				debug : true
+			};
+			
+			// SWFクラス作成
+			swf = new SWFUpload(swfSetting);
+		}
+			
+		function uploadSwf() {
+			// ファイル取得
+			//var file = $("#contententity2");
+			
+			// アップロードパラメータ作成
+			swf.addPostParam("procNm", "cont_add2File");
+			swf.addPostParam("subProc", "cont_add2File_analysis");
+			
+			//swf.addFileParam("file_0", "contententity", file);
+			
+			// アップロード
+			swf.startUpload();
+		}
+	</script>
+</head>
+<body>
+	<h3>通常POST</h3>
+	<form action="../ajax.php" name="fileupload" method="post"  enctype="multipart/form-data">
+		<input type="hidden" name="procNm" value="cont_add2File" />
+		<input type="hidden" name="subProc" value="cont_add2File_analysis" />
+		<input type="file" id="contententity" name="contententity" />
+		<input type="submit" value="送信" />
+	</form>
+	<hr>
+	<h3>Ajax(jQuery + HTML5 対応ブラウザのみ)</h3>
+	<div id="progressBar1"></div>
+	<div id="fileUploadForm1">
+		<input type="file" id="contententity1" name="contententity" />
+		<input type="button" value="upload" onClick="upload();" />
+	</div>
+	<hr>
+	<h3>SWFUploadを使ったUpload</h3>
+	<div class="fieldset flash" id="progressBar2"></div>
+	<div id="fileUploadForm2">
+		<span id="fileName_text"></span>
+		<span id="spanButtonPlaceholder"></span>
+		<!--<input type="file" id="contententity2" name="contententity" />-->
+		<input type="button" value="upload" onClick="uploadSwf();" />
+	</div>
+</body>
+</html>

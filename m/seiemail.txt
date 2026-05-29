@@ -1,0 +1,580 @@
+Jun 27 18:22:02 sv qmail: 1088328122.565698 starting delivery 5034328: msg 146668 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:22:02 sv qmail: 1088328122.776936 starting delivery 5034330: msg 146758 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:22:02 sv qmail: 1088328122.847686 starting delivery 5034332: msg 146668 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:22:02 sv qmail: 1088328122.949549 starting delivery 5034334: msg 146784 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:22:03 sv qmail: 1088328123.011509 starting delivery 5034336: msg 146758 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:23:03 sv qmail: 1088328183.342688 starting delivery 5034346: msg 146668 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:23:03 sv qmail: 1088328183.408508 starting delivery 5034348: msg 146758 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:23:03 sv qmail: 1088328183.479665 starting delivery 5034350: msg 146668 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:23:03 sv qmail: 1088328183.532801 starting delivery 5034352: msg 146758 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:23:03 sv qmail: 1088328183.591455 starting delivery 5034354: msg 146668 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:24:01 sv qmail: 1088328241.983720 starting delivery 5034368: msg 146668 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:24:02 sv qmail: 1088328242.039427 starting delivery 5034370: msg 146758 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:24:02 sv qmail: 1088328242.103102 starting delivery 5034372: msg 146668 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:24:02 sv qmail: 1088328242.162567 starting delivery 5034374: msg 146758 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:24:02 sv qmail: 1088328242.220962 starting delivery 5034376: msg 146668 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:24:15 sv qmail: 1088328255.641210 starting delivery 5034378: msg 146668 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:24:15 sv qmail: 1088328255.681207 starting delivery 5034380: msg 146758 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:24:15 sv qmail: 1088328255.735764 starting delivery 5034382: msg 146668 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:24:15 sv qmail: 1088328255.794069 starting delivery 5034384: msg 146784 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:24:16 sv qmail: 1088328256.004189 starting delivery 5034386: msg 146668 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:25:01 sv qmail: 1088328301.702230 starting delivery 5034400: msg 146668 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:25:01 sv qmail: 1088328301.759281 starting delivery 5034402: msg 146758 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:25:01 sv qmail: 1088328301.824545 starting delivery 5034404: msg 146668 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:25:01 sv qmail: 1088328301.879623 starting delivery 5034406: msg 146758 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:25:01 sv qmail: 1088328301.949933 starting delivery 5034408: msg 146668 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:26:01 sv qmail: 1088328361.912926 starting delivery 5034416: msg 146668 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:26:01 sv qmail: 1088328361.971829 starting delivery 5034418: msg 146758 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:26:02 sv qmail: 1088328362.034664 starting delivery 5034420: msg 146668 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:26:02 sv qmail: 1088328362.091306 starting delivery 5034422: msg 146758 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:26:02 sv qmail: 1088328362.149975 starting delivery 5034424: msg 146668 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:27:01 sv qmail: 1088328421.802131 starting delivery 5034432: msg 146668 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:27:01 sv qmail: 1088328421.861547 starting delivery 5034434: msg 146758 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:27:02 sv qmail: 1088328422.293959 starting delivery 5034436: msg 146668 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:27:02 sv qmail: 1088328422.354165 starting delivery 5034438: msg 146758 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:27:02 sv qmail: 1088328422.471493 starting delivery 5034440: msg 146784 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:28:02 sv qmail: 1088328482.355569 starting delivery 5034448: msg 146668 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:28:02 sv qmail: 1088328482.387973 starting delivery 5034450: msg 146758 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:28:02 sv qmail: 1088328482.488013 starting delivery 5034452: msg 146784 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:28:02 sv qmail: 1088328482.552962 starting delivery 5034454: msg 146668 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:28:02 sv qmail: 1088328482.692872 starting delivery 5034456: msg 146788 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:29:01 sv qmail: 1088328541.952517 starting delivery 5034463: msg 146668 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:29:02 sv qmail: 1088328542.010730 starting delivery 5034465: msg 146758 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:29:02 sv qmail: 1088328542.069829 starting delivery 5034467: msg 146668 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:29:02 sv qmail: 1088328542.130366 starting delivery 5034469: msg 146758 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:29:02 sv qmail: 1088328542.199786 starting delivery 5034471: msg 146668 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:30:03 sv qmail: 1088328603.562323 starting delivery 5034479: msg 146668 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:30:03 sv qmail: 1088328603.620913 starting delivery 5034481: msg 146677 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:30:03 sv qmail: 1088328603.684283 starting delivery 5034483: msg 146668 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:30:03 sv qmail: 1088328603.740459 starting delivery 5034485: msg 146677 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:30:03 sv qmail: 1088328603.801445 starting delivery 5034487: msg 146668 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:31:01 sv qmail: 1088328661.061986 starting delivery 5034496: msg 146668 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:31:01 sv qmail: 1088328661.120449 starting delivery 5034498: msg 146677 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:31:01 sv qmail: 1088328661.179833 starting delivery 5034500: msg 146668 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:31:01 sv qmail: 1088328661.245402 starting delivery 5034502: msg 146677 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:31:01 sv qmail: 1088328661.300204 starting delivery 5034504: msg 146668 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:32:01 sv qmail: 1088328721.975017 starting delivery 5034512: msg 146668 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:32:02 sv qmail: 1088328722.013262 starting delivery 5034514: msg 146677 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:32:02 sv qmail: 1088328722.087023 starting delivery 5034516: msg 146758 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:32:02 sv qmail: 1088328722.167538 starting delivery 5034518: msg 146784 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:32:02 sv qmail: 1088328722.351842 starting delivery 5034520: msg 146668 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:33:01 sv qmail: 1088328781.972884 starting delivery 5034528: msg 146668 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:33:02 sv qmail: 1088328782.029645 starting delivery 5034530: msg 146677 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:33:02 sv qmail: 1088328782.042848 delivery 5034528: failure: 203.138.180.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:33:02 sv qmail: 1088328782.115132 starting delivery 5034533: msg 146668 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:33:02 sv qmail: 1088328782.127281 delivery 5034530: failure: 203.138.180.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:33:02 sv qmail: 1088328782.228706 starting delivery 5034536: msg 146677 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:33:02 sv qmail: 1088328782.240391 delivery 5034533: failure: 203.138.181.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:33:02 sv qmail: 1088328782.334925 starting delivery 5034539: msg 146784 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:33:02 sv qmail: 1088328782.368572 delivery 5034536: failure: 203.138.180.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:33:02 sv qmail: 1088328782.380296 delivery 5034539: failure: 203.138.181.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:34:02 sv qmail: 1088328842.062434 starting delivery 5034548: msg 146668 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:34:02 sv qmail: 1088328842.119531 starting delivery 5034550: msg 146677 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:34:02 sv qmail: 1088328842.129695 delivery 5034548: failure: 203.138.181.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:34:02 sv qmail: 1088328842.202840 delivery 5034550: failure: 203.138.180.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:34:02 sv qmail: 1088328842.277347 starting delivery 5034553: msg 146784 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:34:02 sv qmail: 1088328842.313781 starting delivery 5034556: msg 146788 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:34:02 sv qmail: 1088328842.358441 starting delivery 5034558: msg 146677 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:34:02 sv qmail: 1088328842.358566 delivery 5034553: failure: 203.138.181.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:34:02 sv qmail: 1088328842.480794 delivery 5034556: failure: 203.138.180.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:34:02 sv qmail: 1088328842.493866 delivery 5034558: failure: 203.138.181.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:35:00 sv qmail: 1088328900.692645 starting delivery 5034579: msg 146677 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:35:00 sv qmail: 1088328900.797102 starting delivery 5034581: msg 146758 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:35:00 sv qmail: 1088328900.797150 delivery 5034579: failure: 203.138.181.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:35:00 sv qmail: 1088328900.863753 starting delivery 5034584: msg 146788 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:35:00 sv qmail: 1088328900.874322 delivery 5034581: failure: 203.138.181.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:35:00 sv qmail: 1088328900.923032 starting delivery 5034587: msg 146677 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:35:00 sv qmail: 1088328900.940042 delivery 5034584: failure: 203.138.180.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:35:01 sv qmail: 1088328901.034010 starting delivery 5034589: msg 146758 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:35:01 sv qmail: 1088328901.048262 delivery 5034587: failure: 203.138.180.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:35:01 sv qmail: 1088328901.104993 delivery 5034589: failure: 203.138.180.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:36:01 sv qmail: 1088328961.333100 starting delivery 5034603: msg 146677 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:36:01 sv qmail: 1088328961.389445 starting delivery 5034605: msg 146758 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:36:01 sv qmail: 1088328961.402980 delivery 5034603: failure: 203.138.180.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:36:01 sv qmail: 1088328961.463283 starting delivery 5034608: msg 146677 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:36:01 sv qmail: 1088328961.478603 delivery 5034605: failure: 203.138.180.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:36:01 sv qmail: 1088328961.529422 delivery 5034608: failure: 203.138.181.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:36:01 sv qmail: 1088328961.579788 starting delivery 5034611: msg 146758 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:36:01 sv qmail: 1088328961.665080 starting delivery 5034614: msg 146677 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:36:01 sv qmail: 1088328961.710604 delivery 5034611: failure: 203.138.181.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:36:01 sv qmail: 1088328961.752434 delivery 5034614: failure: 203.138.181.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:37:01 sv qmail: 1088329021.982813 starting delivery 5034626: msg 146677 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:37:02 sv qmail: 1088329022.039402 starting delivery 5034628: msg 146758 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:37:02 sv qmail: 1088329022.050921 delivery 5034626: failure: 203.138.180.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:37:02 sv qmail: 1088329022.116415 starting delivery 5034631: msg 146677 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:37:02 sv qmail: 1088329022.124201 delivery 5034628: failure: 203.138.180.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:37:02 sv qmail: 1088329022.181583 starting delivery 5034634: msg 146788 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:37:02 sv qmail: 1088329022.182453 delivery 5034631: failure: 203.138.180.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:37:02 sv qmail: 1088329022.252785 delivery 5034634: failure: 203.138.181.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:37:02 sv qmail: 1088329022.378716 starting delivery 5034637: msg 146677 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:37:02 sv qmail: 1088329022.530496 delivery 5034637: failure: 203.138.180.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:38:01 sv qmail: 1088329081.472020 starting delivery 5034651: msg 146677 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:38:01 sv qmail: 1088329081.529406 starting delivery 5034653: msg 146758 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:38:01 sv qmail: 1088329081.540852 delivery 5034651: failure: 203.138.180.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:38:01 sv qmail: 1088329081.591258 starting delivery 5034656: msg 146677 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:38:01 sv qmail: 1088329081.600855 delivery 5034653: failure: 203.138.181.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:38:01 sv qmail: 1088329081.663669 starting delivery 5034659: msg 146758 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:38:01 sv qmail: 1088329081.663717 delivery 5034656: failure: 203.138.181.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:38:01 sv qmail: 1088329081.725557 delivery 5034659: failure: 203.138.180.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:38:01 sv qmail: 1088329081.832299 starting delivery 5034662: msg 146677 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:38:01 sv qmail: 1088329081.887380 delivery 5034662: failure: 203.138.180.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:39:01 sv qmail: 1088329141.371906 starting delivery 5034679: msg 146677 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:39:01 sv qmail: 1088329141.429556 starting delivery 5034681: msg 146758 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:39:01 sv qmail: 1088329141.440516 delivery 5034679: failure: 203.138.180.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:39:01 sv qmail: 1088329141.508064 starting delivery 5034684: msg 146677 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:39:01 sv qmail: 1088329141.508110 delivery 5034681: failure: 203.138.180.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:39:01 sv qmail: 1088329141.571580 starting delivery 5034687: msg 146758 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:39:01 sv qmail: 1088329141.584163 delivery 5034684: failure: 203.138.181.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:39:01 sv qmail: 1088329141.637985 starting delivery 5034690: msg 146677 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:39:01 sv qmail: 1088329141.638033 delivery 5034687: failure: 203.138.180.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:39:01 sv qmail: 1088329141.771304 delivery 5034690: failure: 203.138.180.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:40:05 sv qmail: 1088329205.306975 starting delivery 5034713: msg 146677 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:40:05 sv qmail: 1088329205.352091 starting delivery 5034715: msg 146758 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:40:05 sv qmail: 1088329205.412623 starting delivery 5034717: msg 146784 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:40:05 sv qmail: 1088329205.417052 delivery 5034713: failure: 203.138.180.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:40:05 sv qmail: 1088329205.464393 delivery 5034715: failure: 203.138.180.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:40:05 sv qmail: 1088329205.478295 starting delivery 5034719: msg 146788 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:40:05 sv qmail: 1088329205.478342 delivery 5034717: failure: 203.138.181.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:40:05 sv qmail: 1088329205.724181 delivery 5034719: failure: 203.138.180.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:40:05 sv qmail: 1088329205.801135 starting delivery 5034722: msg 146784 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:40:05 sv qmail: 1088329205.892386 delivery 5034722: failure: 203.138.181.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:41:00 sv qmail: 1088329260.713168 starting delivery 5034746: msg 146677 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:41:00 sv qmail: 1088329260.770258 starting delivery 5034748: msg 146758 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:41:00 sv qmail: 1088329260.778769 delivery 5034746: failure: 203.138.181.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:41:00 sv qmail: 1088329260.857988 starting delivery 5034751: msg 146677 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:41:00 sv qmail: 1088329260.858074 delivery 5034748: failure: 203.138.181.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:41:00 sv qmail: 1088329260.940039 starting delivery 5034754: msg 146758 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:41:00 sv qmail: 1088329260.959813 starting delivery 5034756: msg 146788 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:41:00 sv qmail: 1088329260.963107 delivery 5034751: failure: 203.138.181.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:41:01 sv qmail: 1088329261.006772 delivery 5034754: failure: 203.138.181.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:41:01 sv qmail: 1088329261.093499 delivery 5034756: failure: 203.138.181.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:42:01 sv qmail: 1088329321.313311 starting delivery 5034775: msg 146668 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:42:01 sv qmail: 1088329321.371510 starting delivery 5034777: msg 146677 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:42:01 sv qmail: 1088329321.381002 delivery 5034775: failure: 203.138.180.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:42:01 sv qmail: 1088329321.439100 delivery 5034777: failure: 203.138.180.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:42:01 sv qmail: 1088329321.456532 starting delivery 5034780: msg 146668 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:42:01 sv qmail: 1088329321.526294 starting delivery 5034783: msg 146677 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:42:01 sv qmail: 1088329321.526343 delivery 5034780: failure: 203.138.181.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:42:01 sv qmail: 1088329321.604227 starting delivery 5034786: msg 146668 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:42:01 sv qmail: 1088329321.604312 delivery 5034783: failure: 203.138.181.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:42:01 sv qmail: 1088329321.735472 delivery 5034786: failure: 203.138.181.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:43:02 sv qmail: 1088329382.336101 starting delivery 5034807: msg 146668 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:43:02 sv qmail: 1088329382.350391 starting delivery 5034809: msg 146677 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:43:02 sv qmail: 1088329382.402890 delivery 5034807: failure: 203.138.181.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:43:02 sv qmail: 1088329382.416473 starting delivery 5034811: msg 146758 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:43:02 sv qmail: 1088329382.437257 delivery 5034809: failure: 203.138.181.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:43:02 sv qmail: 1088329382.471250 starting delivery 5034813: msg 146784 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:43:02 sv qmail: 1088329382.478375 delivery 5034811: failure: 203.138.181.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:43:02 sv qmail: 1088329382.561258 starting delivery 5034815: msg 146788 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:43:02 sv qmail: 1088329382.561445 delivery 5034813: failure: 203.138.181.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:43:02 sv qmail: 1088329382.729439 delivery 5034815: failure: 203.138.181.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:44:01 sv qmail: 1088329441.911898 starting delivery 5034831: msg 146668 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:44:01 sv qmail: 1088329441.969302 starting delivery 5034833: msg 146677 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:44:01 sv qmail: 1088329441.984334 delivery 5034831: failure: 203.138.180.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:44:02 sv qmail: 1088329442.034049 starting delivery 5034836: msg 146668 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:44:02 sv qmail: 1088329442.052359 delivery 5034833: failure: 203.138.180.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:44:02 sv qmail: 1088329442.104925 starting delivery 5034839: msg 146677 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:44:02 sv qmail: 1088329442.105010 delivery 5034836: failure: 203.138.180.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:44:02 sv qmail: 1088329442.192921 delivery 5034839: failure: 203.138.180.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:44:02 sv qmail: 1088329442.255766 starting delivery 5034842: msg 146784 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:44:02 sv qmail: 1088329442.496180 delivery 5034842: failure: 203.138.181.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:45:04 sv qmail: 1088329504.713686 starting delivery 5034859: msg 146668 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:45:04 sv qmail: 1088329504.812534 delivery 5034859: failure: 203.138.181.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:45:06 sv qmail: 1088329506.469738 starting delivery 5034862: msg 146668 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:45:06 sv qmail: 1088329506.513525 delivery 5034862: failure: 203.138.181.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:45:06 sv qmail: 1088329506.928357 starting delivery 5034864: msg 146677 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:45:07 sv qmail: 1088329507.074306 starting delivery 5034867: msg 146668 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:45:07 sv qmail: 1088329507.080586 starting delivery 5034869: msg 146784 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:45:07 sv qmail: 1088329507.230682 delivery 5034864: failure: 203.138.181.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:45:07 sv qmail: 1088329507.265120 delivery 5034867: failure: 203.138.181.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:45:07 sv qmail: 1088329507.280627 delivery 5034869: failure: 203.138.180.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:46:02 sv qmail: 1088329562.296023 starting delivery 5034887: msg 146668 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:46:02 sv qmail: 1088329562.378697 starting delivery 5034889: msg 146677 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:46:02 sv qmail: 1088329562.402157 starting delivery 5034891: msg 146758 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:46:02 sv qmail: 1088329562.465274 starting delivery 5034893: msg 146784 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:46:02 sv qmail: 1088329562.465363 delivery 5034887: failure: 203.138.180.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:46:02 sv qmail: 1088329562.465411 delivery 5034889: failure: 203.138.181.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:46:02 sv qmail: 1088329562.522168 delivery 5034891: failure: 203.138.180.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:46:02 sv qmail: 1088329562.545850 delivery 5034893: failure: 203.138.180.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:46:02 sv qmail: 1088329562.744572 starting delivery 5034898: msg 146758 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:46:02 sv qmail: 1088329562.866082 delivery 5034898: failure: 203.138.180.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:47:01 sv qmail: 1088329621.652944 starting delivery 5034918: msg 146788 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:47:01 sv qmail: 1088329621.712070 starting delivery 5034920: msg 146792 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:47:01 sv qmail: 1088329621.717375 delivery 5034918: failure: 203.138.180.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:47:01 sv qmail: 1088329621.788485 starting delivery 5034923: msg 146810 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:47:01 sv qmail: 1088329621.800470 delivery 5034920: failure: 203.138.181.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:47:01 sv qmail: 1088329621.869361 starting delivery 5034926: msg 146788 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:47:01 sv qmail: 1088329621.869839 delivery 5034923: failure: 203.138.180.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:47:01 sv qmail: 1088329621.929206 starting delivery 5034929: msg 146792 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:47:01 sv qmail: 1088329621.929759 delivery 5034926: failure: 203.138.180.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:47:02 sv qmail: 1088329622.080479 delivery 5034929: failure: 203.138.180.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:48:01 sv qmail: 1088329681.242300 starting delivery 5034965: msg 146677 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:48:01 sv qmail: 1088329681.299419 starting delivery 5034967: msg 146758 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:48:01 sv qmail: 1088329681.309338 delivery 5034965: failure: 203.138.180.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:48:01 sv qmail: 1088329681.361029 starting delivery 5034970: msg 146677 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:48:01 sv qmail: 1088329681.370566 delivery 5034967: failure: 203.138.181.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:48:01 sv qmail: 1088329681.434038 starting delivery 5034973: msg 146758 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:48:01 sv qmail: 1088329681.434124 delivery 5034970: failure: 203.138.180.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:48:01 sv qmail: 1088329681.503893 delivery 5034973: failure: 203.138.180.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:48:01 sv qmail: 1088329681.576933 starting delivery 5034976: msg 146677 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:48:01 sv qmail: 1088329681.702729 delivery 5034976: failure: 203.138.181.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:49:01 sv qmail: 1088329741.646396 starting delivery 5034992: msg 146677 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:49:01 sv qmail: 1088329741.733748 starting delivery 5034994: msg 146758 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:49:01 sv qmail: 1088329741.750125 starting delivery 5034996: msg 146784 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:49:01 sv qmail: 1088329741.765480 delivery 5034992: failure: 203.138.180.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:49:01 sv qmail: 1088329741.852713 starting delivery 5034999: msg 146792 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:49:01 sv qmail: 1088329741.853287 delivery 5034994: failure: 203.138.180.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:49:01 sv qmail: 1088329741.871235 delivery 5034996: failure: 203.138.180.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:49:02 sv qmail: 1088329742.013113 delivery 5034999: failure: 203.138.180.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:49:02 sv qmail: 1088329742.153354 starting delivery 5035002: msg 146677 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:49:02 sv qmail: 1088329742.202633 delivery 5035002: failure: 203.138.180.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:50:03 sv qmail: 1088329803.461001 starting delivery 5035026: msg 146677 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:50:03 sv qmail: 1088329803.537753 starting delivery 5035028: msg 146758 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:50:03 sv qmail: 1088329803.561718 starting delivery 5035030: msg 146784 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:50:03 sv qmail: 1088329803.623145 starting delivery 5035032: msg 146788 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:50:03 sv qmail: 1088329803.637889 delivery 5035026: failure: 203.138.180.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:50:03 sv qmail: 1088329803.638060 delivery 5035028: failure: 203.138.180.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:50:03 sv qmail: 1088329803.684659 delivery 5035030: failure: 203.138.181.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:50:03 sv qmail: 1088329803.718136 starting delivery 5035034: msg 146792 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:50:03 sv qmail: 1088329803.718304 delivery 5035032: failure: 203.138.180.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:50:03 sv qmail: 1088329803.859888 delivery 5035034: failure: 203.138.181.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:51:01 sv qmail: 1088329861.242379 starting delivery 5035053: msg 146758 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:51:01 sv qmail: 1088329861.301538 starting delivery 5035055: msg 146784 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:51:01 sv qmail: 1088329861.309109 delivery 5035053: failure: 203.138.181.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:51:01 sv qmail: 1088329861.379126 starting delivery 5035058: msg 146792 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:51:01 sv qmail: 1088329861.430801 starting delivery 5035060: msg 146788 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:51:01 sv qmail: 1088329861.430847 delivery 5035055: failure: 203.138.180.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:51:01 sv qmail: 1088329861.478805 delivery 5035058: failure: 203.138.181.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:51:01 sv qmail: 1088329861.508597 delivery 5035060: failure: 203.138.181.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:51:01 sv qmail: 1088329861.535454 starting delivery 5035064: msg 146811 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:51:01 sv qmail: 1088329861.659572 delivery 5035064: failure: 203.138.181.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:52:01 sv qmail: 1088329921.092365 starting delivery 5035079: msg 146677 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:52:01 sv qmail: 1088329921.150196 starting delivery 5035081: msg 146758 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:52:01 sv qmail: 1088329921.164053 delivery 5035079: failure: 203.138.180.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:52:01 sv qmail: 1088329921.230887 starting delivery 5035084: msg 146788 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:52:01 sv qmail: 1088329921.237398 delivery 5035081: failure: 203.138.181.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:52:01 sv qmail: 1088329921.311668 starting delivery 5035087: msg 146784 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:52:01 sv qmail: 1088329921.329381 delivery 5035084: failure: 203.138.180.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:52:01 sv qmail: 1088329921.435130 starting delivery 5035089: msg 146758 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:52:01 sv qmail: 1088329921.467639 delivery 5035087: failure: 203.138.181.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:52:01 sv qmail: 1088329921.622345 delivery 5035089: failure: 203.138.181.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:53:00 sv qmail: 1088329980.912345 starting delivery 5035111: msg 146677 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:53:00 sv qmail: 1088329980.969072 starting delivery 5035113: msg 146758 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:53:00 sv qmail: 1088329980.978743 delivery 5035111: failure: 203.138.181.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:53:01 sv qmail: 1088329981.033683 starting delivery 5035116: msg 146677 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:53:01 sv qmail: 1088329981.042187 delivery 5035113: failure: 203.138.181.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:53:01 sv qmail: 1088329981.432894 delivery 5035116: failure: 203.138.180.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:53:01 sv qmail: 1088329981.502489 starting delivery 5035119: msg 146758 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:53:01 sv qmail: 1088329981.621804 starting delivery 5035122: msg 146677 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:53:01 sv qmail: 1088329981.632277 delivery 5035119: failure: 203.138.181.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:53:01 sv qmail: 1088329981.681127 delivery 5035122: failure: 203.138.180.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:54:01 sv qmail: 1088330041.075573 starting delivery 5035139: msg 146677 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:54:01 sv qmail: 1088330041.139971 starting delivery 5035141: msg 146758 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:54:01 sv qmail: 1088330041.151608 delivery 5035139: failure: 203.138.181.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:54:01 sv qmail: 1088330041.219598 starting delivery 5035144: msg 146677 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:54:01 sv qmail: 1088330041.219684 delivery 5035141: failure: 203.138.181.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:54:01 sv qmail: 1088330041.294439 starting delivery 5035147: msg 146758 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:54:01 sv qmail: 1088330041.295594 delivery 5035144: failure: 203.138.181.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:54:01 sv qmail: 1088330041.351319 starting delivery 5035150: msg 146677 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:54:01 sv qmail: 1088330041.383787 delivery 5035147: failure: 203.138.180.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:54:01 sv qmail: 1088330041.512740 delivery 5035150: failure: 203.138.181.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:55:01 sv qmail: 1088330101.541955 starting delivery 5035163: msg 146677 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:55:01 sv qmail: 1088330101.598796 starting delivery 5035165: msg 146758 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:55:01 sv qmail: 1088330101.612057 delivery 5035163: failure: 203.138.180.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:55:01 sv qmail: 1088330101.692378 starting delivery 5035168: msg 146677 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:55:01 sv qmail: 1088330101.692463 delivery 5035165: failure: 203.138.181.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:55:01 sv qmail: 1088330101.781249 starting delivery 5035171: msg 146788 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:55:01 sv qmail: 1088330101.822333 starting delivery 5035173: msg 146758 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:55:01 sv qmail: 1088330101.822419 delivery 5035168: failure: 203.138.180.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:55:01 sv qmail: 1088330101.926650 delivery 5035171: failure: 203.138.181.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:55:01 sv qmail: 1088330101.961338 delivery 5035173: failure: 203.138.181.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:56:02 sv qmail: 1088330162.285991 starting delivery 5035193: msg 146677 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:56:02 sv qmail: 1088330162.343646 starting delivery 5035195: msg 146758 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:56:02 sv qmail: 1088330162.370127 starting delivery 5035197: msg 146784 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:56:02 sv qmail: 1088330162.370174 delivery 5035193: failure: 203.138.181.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:56:02 sv qmail: 1088330162.481834 starting delivery 5035199: msg 146788 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:56:02 sv qmail: 1088330162.500488 starting delivery 5035201: msg 146792 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:56:02 sv qmail: 1088330162.649554 delivery 5035199: failure: 203.138.180.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:56:02 sv qmail: 1088330162.649602 delivery 5035195: failure: 203.138.181.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:56:02 sv qmail: 1088330162.649650 delivery 5035197: failure: 203.138.180.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:56:02 sv qmail: 1088330162.946092 delivery 5035201: failure: 203.138.180.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:57:02 sv qmail: 1088330222.652303 starting delivery 5035217: msg 146677 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:57:02 sv qmail: 1088330222.717238 starting delivery 5035219: msg 146758 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:57:02 sv qmail: 1088330222.745363 starting delivery 5035221: msg 146784 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:57:02 sv qmail: 1088330222.797319 delivery 5035217: failure: 203.138.181.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:57:02 sv qmail: 1088330222.847330 starting delivery 5035223: msg 146788 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:57:02 sv qmail: 1088330222.847380 delivery 5035219: failure: 203.138.180.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:57:02 sv qmail: 1088330222.878215 delivery 5035221: failure: 203.138.181.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:57:03 sv qmail: 1088330223.075223 delivery 5035223: failure: 203.138.181.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:57:03 sv qmail: 1088330223.186990 starting delivery 5035228: msg 146784 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:57:03 sv qmail: 1088330223.201395 delivery 5035228: failure: 203.138.180.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:58:02 sv qmail: 1088330282.016624 starting delivery 5035242: msg 146677 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:58:02 sv qmail: 1088330282.106072 starting delivery 5035244: msg 146758 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:58:02 sv qmail: 1088330282.170555 delivery 5035242: failure: 203.138.181.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:58:02 sv qmail: 1088330282.195379 starting delivery 5035246: msg 146784 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:58:02 sv qmail: 1088330282.241220 starting delivery 5035248: msg 146788 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:58:02 sv qmail: 1088330282.241779 delivery 5035244: failure: 203.138.180.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:58:02 sv qmail: 1088330282.376382 starting delivery 5035250: msg 146792 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:58:02 sv qmail: 1088330282.377135 delivery 5035246: failure: 203.138.180.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:58:02 sv qmail: 1088330282.421511 delivery 5035248: failure: 203.138.181.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:58:02 sv qmail: 1088330282.431106 delivery 5035250: failure: 203.138.180.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:59:01 sv qmail: 1088330341.452484 starting delivery 5035265: msg 146677 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:59:01 sv qmail: 1088330341.510134 starting delivery 5035267: msg 146758 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:59:01 sv qmail: 1088330341.521146 delivery 5035265: failure: 203.138.180.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:59:01 sv qmail: 1088330341.581900 starting delivery 5035270: msg 146677 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:59:01 sv qmail: 1088330341.581947 delivery 5035267: failure: 203.138.181.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:59:01 sv qmail: 1088330341.660390 starting delivery 5035273: msg 146758 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:59:01 sv qmail: 1088330341.660438 delivery 5035270: failure: 203.138.180.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:59:01 sv qmail: 1088330341.742630 starting delivery 5035276: msg 146677 to remote seigou.t_329@docomo.ne.jp
+Jun 27 18:59:01 sv qmail: 1088330341.742716 delivery 5035273: failure: 203.138.181.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 18:59:01 sv qmail: 1088330341.903204 delivery 5035276: failure: 203.138.180.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:00:04 sv qmail: 1088330404.052725 starting delivery 5035286: msg 146677 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:00:04 sv qmail: 1088330404.104218 delivery 5035286: failure: 203.138.180.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:00:04 sv qmail: 1088330404.134430 starting delivery 5035288: msg 146758 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:00:04 sv qmail: 1088330404.205189 starting delivery 5035291: msg 146677 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:00:04 sv qmail: 1088330404.205236 delivery 5035288: failure: 203.138.180.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:00:04 sv qmail: 1088330404.266437 starting delivery 5035294: msg 146788 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:00:04 sv qmail: 1088330404.267300 delivery 5035291: failure: 203.138.181.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:00:04 sv qmail: 1088330404.667271 starting delivery 5035297: msg 146677 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:00:04 sv qmail: 1088330404.667318 delivery 5035294: failure: 203.138.180.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:00:04 sv qmail: 1088330404.736231 delivery 5035297: failure: 203.138.180.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:01:00 sv qmail: 1088330460.962492 starting delivery 5035310: msg 146784 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:01:01 sv qmail: 1088330461.020853 starting delivery 5035312: msg 146788 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:01:01 sv qmail: 1088330461.020899 delivery 5035310: failure: 203.138.180.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:01:01 sv qmail: 1088330461.081275 starting delivery 5035315: msg 146784 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:01:01 sv qmail: 1088330461.086614 delivery 5035312: failure: 203.138.180.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:01:01 sv qmail: 1088330461.175183 starting delivery 5035318: msg 146788 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:01:01 sv qmail: 1088330461.175271 delivery 5035315: failure: 203.138.181.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:01:01 sv qmail: 1088330461.230541 starting delivery 5035321: msg 146784 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:01:01 sv qmail: 1088330461.241456 delivery 5035318: failure: 203.138.180.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:01:01 sv qmail: 1088330461.369599 delivery 5035321: failure: 203.138.181.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:02:00 sv qmail: 1088330520.752302 starting delivery 5035332: msg 146758 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:02:00 sv qmail: 1088330520.809990 starting delivery 5035334: msg 146784 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:02:00 sv qmail: 1088330520.819696 delivery 5035332: failure: 203.138.180.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:02:00 sv qmail: 1088330520.875784 starting delivery 5035337: msg 146758 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:02:00 sv qmail: 1088330520.883008 delivery 5035334: failure: 203.138.180.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:02:00 sv qmail: 1088330520.953291 starting delivery 5035340: msg 146784 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:02:00 sv qmail: 1088330520.953375 delivery 5035337: failure: 203.138.181.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:02:01 sv qmail: 1088330521.027444 delivery 5035340: failure: 203.138.181.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:02:01 sv qmail: 1088330521.165735 starting delivery 5035343: msg 146758 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:02:01 sv qmail: 1088330521.302128 delivery 5035343: failure: 203.138.181.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:03:01 sv qmail: 1088330581.972510 starting delivery 5035357: msg 146758 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:03:02 sv qmail: 1088330582.031051 starting delivery 5035360: msg 146784 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:03:02 sv qmail: 1088330582.045304 delivery 5035357: failure: 203.138.181.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:03:02 sv qmail: 1088330582.104137 starting delivery 5035363: msg 146758 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:03:02 sv qmail: 1088330582.104202 delivery 5035360: failure: 203.138.181.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:03:02 sv qmail: 1088330582.165648 starting delivery 5035366: msg 146784 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:03:02 sv qmail: 1088330582.175742 delivery 5035363: failure: 203.138.180.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:03:02 sv qmail: 1088330582.240583 delivery 5035366: failure: 203.138.180.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:03:02 sv qmail: 1088330582.316630 starting delivery 5035369: msg 146758 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:03:02 sv qmail: 1088330582.364172 delivery 5035369: failure: 203.138.181.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:04:01 sv qmail: 1088330641.442301 starting delivery 5035380: msg 146784 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:04:01 sv qmail: 1088330641.500270 starting delivery 5035382: msg 146788 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:04:01 sv qmail: 1088330641.511757 delivery 5035380: failure: 203.138.181.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:04:01 sv qmail: 1088330641.572614 delivery 5035382: failure: 203.138.181.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:04:02 sv qmail: 1088330642.076294 starting delivery 5035385: msg 146808 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:04:02 sv qmail: 1088330642.147129 starting delivery 5035388: msg 146792 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:04:02 sv qmail: 1088330642.182185 delivery 5035385: failure: 203.138.181.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:04:02 sv qmail: 1088330642.221825 delivery 5035388: failure: 203.138.180.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:04:02 sv qmail: 1088330642.237228 starting delivery 5035390: msg 146810 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:04:02 sv qmail: 1088330642.479045 delivery 5035390: failure: 203.138.180.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:05:01 sv qmail: 1088330701.412616 starting delivery 5035402: msg 146758 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:05:01 sv qmail: 1088330701.472246 starting delivery 5035404: msg 146784 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:05:01 sv qmail: 1088330701.479944 delivery 5035402: failure: 203.138.181.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:05:01 sv qmail: 1088330701.543513 starting delivery 5035407: msg 146758 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:05:01 sv qmail: 1088330701.551450 delivery 5035404: failure: 203.138.181.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:05:01 sv qmail: 1088330701.606333 starting delivery 5035410: msg 146784 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:05:01 sv qmail: 1088330701.613363 delivery 5035407: failure: 203.138.180.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:05:01 sv qmail: 1088330701.667455 delivery 5035410: failure: 203.138.181.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:05:01 sv qmail: 1088330701.776202 starting delivery 5035413: msg 146758 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:05:01 sv qmail: 1088330701.841690 delivery 5035413: failure: 203.138.180.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:06:01 sv qmail: 1088330761.605126 starting delivery 5035430: msg 146758 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:06:01 sv qmail: 1088330761.670389 starting delivery 5035432: msg 146784 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:06:01 sv qmail: 1088330761.681377 delivery 5035430: failure: 203.138.180.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:06:01 sv qmail: 1088330761.737137 delivery 5035432: failure: 203.138.180.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:06:01 sv qmail: 1088330761.767582 starting delivery 5035435: msg 146758 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:06:01 sv qmail: 1088330761.814664 starting delivery 5035438: msg 146784 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:06:01 sv qmail: 1088330761.833558 delivery 5035435: failure: 203.138.180.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:06:01 sv qmail: 1088330761.883764 starting delivery 5035441: msg 146758 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:06:01 sv qmail: 1088330761.895151 delivery 5035438: failure: 203.138.181.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:06:01 sv qmail: 1088330761.997884 delivery 5035441: failure: 203.138.181.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:07:01 sv qmail: 1088330821.402504 starting delivery 5035457: msg 146758 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:07:01 sv qmail: 1088330821.459869 starting delivery 5035459: msg 146784 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:07:01 sv qmail: 1088330821.469873 delivery 5035457: failure: 203.138.180.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:07:01 sv qmail: 1088330821.529989 starting delivery 5035462: msg 146758 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:07:01 sv qmail: 1088330821.537547 delivery 5035459: failure: 203.138.180.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:07:01 sv qmail: 1088330821.605132 starting delivery 5035465: msg 146784 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:07:01 sv qmail: 1088330821.605435 delivery 5035462: failure: 203.138.180.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:07:01 sv qmail: 1088330821.668715 starting delivery 5035468: msg 146758 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:07:01 sv qmail: 1088330821.678969 delivery 5035465: failure: 203.138.180.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:07:01 sv qmail: 1088330821.828769 delivery 5035468: failure: 203.138.181.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:08:01 sv qmail: 1088330881.661795 starting delivery 5035480: msg 146677 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:08:01 sv qmail: 1088330881.721380 starting delivery 5035482: msg 146758 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:08:01 sv qmail: 1088330881.721428 delivery 5035480: failure: 203.138.181.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:08:01 sv qmail: 1088330881.785899 starting delivery 5035485: msg 146677 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:08:01 sv qmail: 1088330881.797084 delivery 5035482: failure: 203.138.180.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:08:01 sv qmail: 1088330881.857116 delivery 5035485: failure: 203.138.180.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:08:01 sv qmail: 1088330881.905422 starting delivery 5035488: msg 146758 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:08:01 sv qmail: 1088330881.934171 starting delivery 5035491: msg 146677 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:08:02 sv qmail: 1088330882.038149 delivery 5035488: failure: 203.138.180.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:08:02 sv qmail: 1088330882.068132 delivery 5035491: failure: 203.138.181.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:09:02 sv qmail: 1088330942.052410 starting delivery 5035504: msg 146677 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:09:02 sv qmail: 1088330942.145379 starting delivery 5035506: msg 146758 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:09:02 sv qmail: 1088330942.163880 starting delivery 5035508: msg 146784 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:09:02 sv qmail: 1088330942.225366 starting delivery 5035510: msg 146788 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:09:02 sv qmail: 1088330942.245245 delivery 5035504: failure: 203.138.180.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:09:02 sv qmail: 1088330942.298505 starting delivery 5035513: msg 146808 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:09:02 sv qmail: 1088330942.298553 delivery 5035506: failure: 203.138.181.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:09:02 sv qmail: 1088330942.313177 delivery 5035510: failure: 203.138.180.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:09:02 sv qmail: 1088330942.395884 delivery 5035508: failure: 203.138.181.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:09:02 sv qmail: 1088330942.420544 delivery 5035513: failure: 203.138.181.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:10:03 sv qmail: 1088331003.102566 starting delivery 5035525: msg 146677 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:10:03 sv qmail: 1088331003.159867 starting delivery 5035527: msg 146758 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:10:03 sv qmail: 1088331003.169956 delivery 5035525: failure: 203.138.180.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:10:03 sv qmail: 1088331003.261614 starting delivery 5035530: msg 146677 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:10:03 sv qmail: 1088331003.315657 delivery 5035527: failure: 203.138.180.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:10:03 sv qmail: 1088331003.360683 starting delivery 5035533: msg 146784 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:10:03 sv qmail: 1088331003.360730 delivery 5035530: failure: 203.138.180.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:10:03 sv qmail: 1088331003.457503 delivery 5035533: failure: 203.138.180.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:10:03 sv qmail: 1088331003.465281 starting delivery 5035535: msg 146758 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:10:03 sv qmail: 1088331003.518755 delivery 5035535: failure: 203.138.181.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:11:01 sv qmail: 1088331061.470254 starting delivery 5035550: msg 146677 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:11:01 sv qmail: 1088331061.530826 starting delivery 5035552: msg 146758 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:11:01 sv qmail: 1088331061.530872 delivery 5035550: failure: 203.138.180.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:11:01 sv qmail: 1088331061.584771 delivery 5035552: failure: 203.138.181.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:11:01 sv qmail: 1088331061.616386 starting delivery 5035555: msg 146677 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:11:01 sv qmail: 1088331061.655992 starting delivery 5035558: msg 146758 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:11:01 sv qmail: 1088331061.674061 delivery 5035555: failure: 203.138.181.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:11:01 sv qmail: 1088331061.715523 delivery 5035558: failure: 203.138.180.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:11:01 sv qmail: 1088331061.870629 starting delivery 5035561: msg 146677 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:11:02 sv qmail: 1088331062.002258 delivery 5035561: failure: 203.138.180.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:12:01 sv qmail: 1088331121.022388 starting delivery 5035576: msg 146677 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:12:01 sv qmail: 1088331121.079163 starting delivery 5035578: msg 146758 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:12:01 sv qmail: 1088331121.091282 delivery 5035576: failure: 203.138.180.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:12:01 sv qmail: 1088331121.147557 starting delivery 5035581: msg 146677 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:12:01 sv qmail: 1088331121.156963 delivery 5035578: failure: 203.138.180.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:12:01 sv qmail: 1088331121.209906 delivery 5035581: failure: 203.138.181.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:12:01 sv qmail: 1088331121.260133 starting delivery 5035584: msg 146788 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:12:01 sv qmail: 1088331121.292354 starting delivery 5035587: msg 146677 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:12:01 sv qmail: 1088331121.405454 delivery 5035584: failure: 203.138.180.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:12:01 sv qmail: 1088331121.447726 delivery 5035587: failure: 203.138.180.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:13:00 sv qmail: 1088331180.853498 starting delivery 5035602: msg 146758 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:13:00 sv qmail: 1088331180.911779 starting delivery 5035604: msg 146784 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:13:00 sv qmail: 1088331180.911826 delivery 5035602: failure: 203.138.181.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:13:00 sv qmail: 1088331180.972349 starting delivery 5035607: msg 146758 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:13:00 sv qmail: 1088331180.982927 delivery 5035604: failure: 203.138.181.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:13:01 sv qmail: 1088331181.062680 starting delivery 5035610: msg 146784 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:13:01 sv qmail: 1088331181.062767 delivery 5035607: failure: 203.138.181.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:13:01 sv qmail: 1088331181.124966 starting delivery 5035613: msg 146758 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:13:01 sv qmail: 1088331181.125051 delivery 5035610: failure: 203.138.181.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:13:01 sv qmail: 1088331181.277866 delivery 5035613: failure: 203.138.180.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:14:02 sv qmail: 1088331242.232360 starting delivery 5035626: msg 146758 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:14:02 sv qmail: 1088331242.290863 delivery 5035626: failure: 203.138.181.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:14:02 sv qmail: 1088331242.397116 starting delivery 5035628: msg 146784 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:14:02 sv qmail: 1088331242.466282 starting delivery 5035631: msg 146758 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:14:02 sv qmail: 1088331242.466406 delivery 5035628: failure: 203.138.181.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:14:02 sv qmail: 1088331242.744585 delivery 5035631: failure: 203.138.180.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:14:02 sv qmail: 1088331242.764603 starting delivery 5035634: msg 146792 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:14:02 sv qmail: 1088331242.904980 starting delivery 5035636: msg 146784 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:14:03 sv qmail: 1088331243.038852 delivery 5035634: failure: 203.138.180.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:14:03 sv qmail: 1088331243.114914 delivery 5035636: failure: 203.138.181.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:15:05 sv qmail: 1088331305.884989 starting delivery 5035654: msg 146677 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:15:06 sv qmail: 1088331306.042414 delivery 5035654: failure: 203.138.181.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:15:07 sv qmail: 1088331307.570742 starting delivery 5035656: msg 146758 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:15:07 sv qmail: 1088331307.657224 starting delivery 5035658: msg 146784 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:15:07 sv qmail: 1088331307.764109 starting delivery 5035660: msg 146792 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:15:07 sv qmail: 1088331307.776471 starting delivery 5035662: msg 146677 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:15:07 sv qmail: 1088331307.989321 delivery 5035656: failure: 203.138.181.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:15:08 sv qmail: 1088331308.000856 delivery 5035658: failure: 203.138.181.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:15:08 sv qmail: 1088331308.018902 delivery 5035660: failure: 203.138.180.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:15:08 sv qmail: 1088331308.171557 delivery 5035662: failure: 203.138.180.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:16:02 sv qmail: 1088331362.252399 starting delivery 5035677: msg 146677 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:16:02 sv qmail: 1088331362.309884 starting delivery 5035679: msg 146758 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:16:02 sv qmail: 1088331362.309932 delivery 5035677: failure: 203.138.180.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:16:02 sv qmail: 1088331362.362982 delivery 5035679: failure: 203.138.181.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:16:02 sv qmail: 1088331362.413616 starting delivery 5035683: msg 146677 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:16:02 sv qmail: 1088331362.491567 starting delivery 5035685: msg 146758 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:16:02 sv qmail: 1088331362.527758 starting delivery 5035687: msg 146784 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:16:02 sv qmail: 1088331362.563643 delivery 5035683: failure: 203.138.180.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:16:02 sv qmail: 1088331362.645241 delivery 5035685: failure: 203.138.180.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:16:02 sv qmail: 1088331362.667134 delivery 5035687: failure: 203.138.181.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:17:00 sv qmail: 1088331420.632739 starting delivery 5035700: msg 146758 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:17:00 sv qmail: 1088331420.689776 starting delivery 5035702: msg 146784 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:17:00 sv qmail: 1088331420.699521 delivery 5035700: failure: 203.138.181.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:17:00 sv qmail: 1088331420.783998 starting delivery 5035705: msg 146758 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:17:00 sv qmail: 1088331420.784084 delivery 5035702: failure: 203.138.180.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:17:00 sv qmail: 1088331420.846365 starting delivery 5035708: msg 146792 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:17:00 sv qmail: 1088331420.862370 delivery 5035705: failure: 203.138.180.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:17:01 sv qmail: 1088331421.027047 starting delivery 5035711: msg 146758 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:17:01 sv qmail: 1088331421.040349 delivery 5035708: failure: 203.138.180.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:17:01 sv qmail: 1088331421.083805 delivery 5035711: failure: 203.138.180.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:18:02 sv qmail: 1088331482.737154 starting delivery 5035739: msg 146677 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:18:02 sv qmail: 1088331482.827084 starting delivery 5035741: msg 146758 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:18:02 sv qmail: 1088331482.847658 starting delivery 5035743: msg 146792 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:18:02 sv qmail: 1088331482.866137 delivery 5035739: failure: 203.138.181.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:18:02 sv qmail: 1088331482.898233 delivery 5035741: failure: 203.138.181.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:18:02 sv qmail: 1088331482.932943 delivery 5035743: failure: 203.138.181.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:18:03 sv qmail: 1088331483.036351 starting delivery 5035748: msg 146811 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:18:03 sv qmail: 1088331483.136769 starting delivery 5035750: msg 146758 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:18:03 sv qmail: 1088331483.156277 delivery 5035748: failure: 203.138.180.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:18:03 sv qmail: 1088331483.192070 delivery 5035750: failure: 203.138.180.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:19:01 sv qmail: 1088331541.692584 starting delivery 5035766: msg 146677 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:19:01 sv qmail: 1088331541.753554 starting delivery 5035768: msg 146792 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:19:01 sv qmail: 1088331541.753601 delivery 5035766: failure: 203.138.181.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:19:01 sv qmail: 1088331541.803465 delivery 5035768: failure: 203.138.181.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:19:01 sv qmail: 1088331541.849805 starting delivery 5035772: msg 146811 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:19:01 sv qmail: 1088331541.969449 starting delivery 5035774: msg 146677 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:19:01 sv qmail: 1088331541.970165 delivery 5035772: failure: 203.138.181.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:19:02 sv qmail: 1088331542.092534 starting delivery 5035777: msg 146792 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:19:02 sv qmail: 1088331542.236774 delivery 5035774: failure: 203.138.181.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:19:02 sv qmail: 1088331542.283938 delivery 5035777: failure: 203.138.180.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:20:03 sv qmail: 1088331603.592793 starting delivery 5035793: msg 146677 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:20:03 sv qmail: 1088331603.650069 starting delivery 5035795: msg 146758 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:20:03 sv qmail: 1088331603.661143 delivery 5035793: failure: 203.138.181.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:20:03 sv qmail: 1088331603.744041 starting delivery 5035798: msg 146677 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:20:03 sv qmail: 1088331603.744107 delivery 5035795: failure: 203.138.180.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:20:03 sv qmail: 1088331603.807954 starting delivery 5035801: msg 146808 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:20:03 sv qmail: 1088331603.815950 delivery 5035798: failure: 203.138.181.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:20:03 sv qmail: 1088331603.866748 starting delivery 5035804: msg 146677 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:20:03 sv qmail: 1088331603.989313 delivery 5035801: failure: 203.138.180.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:20:04 sv qmail: 1088331604.024974 delivery 5035804: failure: 203.138.181.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:21:01 sv qmail: 1088331661.798035 starting delivery 5035817: msg 146758 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:21:01 sv qmail: 1088331661.868055 starting delivery 5035819: msg 146792 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:21:01 sv qmail: 1088331661.891052 starting delivery 5035821: msg 146808 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:21:01 sv qmail: 1088331661.898201 delivery 5035817: failure: 203.138.181.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:21:01 sv qmail: 1088331661.949560 delivery 5035819: failure: 203.138.180.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:21:01 sv qmail: 1088331661.964553 delivery 5035821: failure: 203.138.180.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:21:02 sv qmail: 1088331662.091423 starting delivery 5035826: msg 146811 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:21:02 sv qmail: 1088331662.099723 starting delivery 5035828: msg 146758 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:21:02 sv qmail: 1088331662.241344 delivery 5035826: failure: 203.138.181.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:21:02 sv qmail: 1088331662.405030 delivery 5035828: failure: 203.138.181.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:22:01 sv qmail: 1088331721.722411 starting delivery 5035836: msg 146677 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:22:01 sv qmail: 1088331721.779427 starting delivery 5035838: msg 146758 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:22:01 sv qmail: 1088331721.790995 delivery 5035836: failure: 203.138.180.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:22:01 sv qmail: 1088331721.867511 starting delivery 5035841: msg 146677 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:22:01 sv qmail: 1088331721.867595 delivery 5035838: failure: 203.138.181.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:22:02 sv qmail: 1088331722.481316 delivery 5035841: failure: 203.138.180.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:22:02 sv qmail: 1088331722.528106 starting delivery 5035844: msg 146808 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:22:02 sv qmail: 1088331722.629939 starting delivery 5035846: msg 146810 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:22:02 sv qmail: 1088331722.646740 delivery 5035844: failure: 203.138.181.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:22:02 sv qmail: 1088331722.814132 delivery 5035846: failure: 203.138.181.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:23:02 sv qmail: 1088331782.203559 starting delivery 5035859: msg 146677 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:23:02 sv qmail: 1088331782.259634 starting delivery 5035861: msg 146792 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:23:02 sv qmail: 1088331782.277416 delivery 5035859: failure: 203.138.180.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:23:02 sv qmail: 1088331782.334131 starting delivery 5035864: msg 146810 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:23:02 sv qmail: 1088331782.345180 delivery 5035861: failure: 203.138.180.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:23:02 sv qmail: 1088331782.640666 delivery 5035864: failure: 203.138.180.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:23:02 sv qmail: 1088331782.923037 starting delivery 5035867: msg 146816 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:23:02 sv qmail: 1088331782.969240 starting delivery 5035869: msg 146792 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:23:03 sv qmail: 1088331783.131828 delivery 5035867: failure: 203.138.181.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:23:03 sv qmail: 1088331783.304956 delivery 5035869: failure: 203.138.181.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:24:01 sv qmail: 1088331841.242393 starting delivery 5035886: msg 146677 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:24:01 sv qmail: 1088331841.299769 starting delivery 5035888: msg 146792 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:24:01 sv qmail: 1088331841.312214 delivery 5035886: failure: 203.138.181.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:24:01 sv qmail: 1088331841.368738 starting delivery 5035891: msg 146677 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:24:01 sv qmail: 1088331841.386788 delivery 5035888: failure: 203.138.180.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:24:01 sv qmail: 1088331841.445815 starting delivery 5035894: msg 146810 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:24:01 sv qmail: 1088331841.445881 delivery 5035891: failure: 203.138.180.112_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:24:01 sv qmail: 1088331841.498900 starting delivery 5035897: msg 146677 to remote seigou.t_329@docomo.ne.jp
+Jun 27 19:24:01 sv qmail: 1088331841.516242 delivery 5035894: failure: 203.138.180.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/
+Jun 27 19:24:01 sv qmail: 1088331841.659822 delivery 5035897: failure: 203.138.181.240_failed_after_I_sent_the_message./Remote_host_said:_550_Unknown_user_seigou.t_329@docomo.ne.jp/

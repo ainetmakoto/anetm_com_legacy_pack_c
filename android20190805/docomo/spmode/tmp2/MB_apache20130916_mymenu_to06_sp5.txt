@@ -1,0 +1,2 @@
+20130916 08:32:50 :HIT!:111.100.103.166 :  SSTKN = 'MZ4xXwqe9XruhJ6oMbr/pfbDFFpZRxaR44LJU3YuZqbCljCwo8UqR1ehzbyIPQzLfiwuTOHPBhk='   and concat(SP5YMD,SP5TIM) >= '2013091608:25:50'  Dumy=end  
+20130916 08:53:00 :HIT!:111.100.103.166 :  SSTKN = '6wnIqX5wQfN+3sIsuyCVIbimNVjrflnUWkde31CsgDevZq3gjJm19FehzbyIPQzLEhQyex6NVWg='   and concat(SP5YMD,SP5TIM) >= '2013091608:46:00'  Dumy=end  

@@ -1,0 +1,122 @@
+#define kChunkSizeBytes (1024*1024) // 1 MB
+
+
+
+- (BOOL)cryptFile: (NSString*)oldFPath
+           toFile: (NSString*)newFPath
+     withPassword: (NSString*)password
+     andOperation: (CCOperation)operation
+{
+    // READ PASSWORD
+    
+    // The key should be 32 bytes for AES256, will be null-padded otherwise
+//    char keyPtr[kCCKeySizeAES256 + 1]; // room for terminator (unused)
+//    bzero(keyPtr, sizeof(keyPtr));     // fill with zeroes (for padding)
+    
+    // Fetch key data
+//    if (![password getCString: keyPtr maxLength: sizeof(keyPtr) encoding: NSUTF8StringEncoding])
+//    { return FALSE; } // Length of 'key' is bigger than keyPtr
+    
+    
+    ///
+    char keyPtr[kCCKeySizeAES128+1];
+	bzero(keyPtr, sizeof(keyPtr));
+	[password getCString:keyPtr maxLength:sizeof(keyPtr) encoding:NSUTF8StringEncoding];
+    ///
+    
+    // CREATE CRYPTOR
+    
+    CCCryptorRef cryptor;
+    CCCryptorStatus cryptStatus = CCCryptorCreate(operation, kCCAlgorithmAES128, kCCOptionPKCS7Padding | kCCOptionECBMode,
+                                                  keyPtr, kCCKeySizeAES128,
+                                                  NULL, // IV - needed?
+                                                  &cryptor);
+    
+    if (cryptStatus != kCCSuccess) {
+        return FALSE; // Handle error here
+    }
+    
+    // OPEN OLD FILE AND READ SIZE
+    
+    FILE* oldFile = fopen([oldFPath UTF8String], "rb");
+    if(oldFile == NULL) {
+        return FALSE; // Could not open old file
+    }
+    
+    fseek(oldFile, 0, SEEK_END);
+    size_t oldFileSize = ftell(oldFile);
+    fseek(oldFile, 0, SEEK_SET);
+    
+    // OPEN NEW FILE
+    
+    FILE* newFile = fopen([newFPath UTF8String], "ab");
+    if(newFile == NULL) {
+        return FALSE; // Could not open new file
+    }
+    
+    // ..CRYPT
+    
+    NSInteger byteOffset;
+    
+    size_t dataOutMoved;
+    size_t dataInLength = kChunkSizeBytes;
+    size_t dataOutLength = CCCryptorGetOutputLength(cryptor, dataInLength, FALSE);
+    
+    const void* dataIn = malloc(dataInLength);
+    void* dataOut = malloc(dataOutLength);
+    
+    // ..crypt data one chunk at a time
+    for (byteOffset = 0; byteOffset <= oldFileSize; byteOffset += kChunkSizeBytes) {
+        if ([[NSThread currentThread] isCancelled]) { break; }
+        
+        if ((byteOffset + kChunkSizeBytes) > oldFileSize) { dataInLength = oldFileSize - byteOffset; }
+        else { dataInLength = kChunkSizeBytes; }
+        
+        fseeko(oldFile, byteOffset, SEEK_SET);
+        fread(dataIn, 1, dataInLength, oldFile);
+        
+        CCCryptorUpdate(cryptor, dataIn, dataInLength, dataOut, dataOutLength, &dataOutMoved);
+        
+        fwrite(dataOut, 1, dataOutMoved, newFile);
+    }
+    
+    // If thread hasn't been cancelled, finalize
+    if (![[NSThread currentThread] isCancelled]) {
+        CCCryptorFinal(cryptor, dataOut, dataOutLength, &dataOutMoved);
+        fwrite(dataOut, 1, dataOutMoved, newFile);
+    }
+    
+    // CLOSE AND RELEASE
+    free(dataIn);
+    free(dataOut);
+    fclose(oldFile);
+    fclose(newFile);
+    CCCryptorRelease(cryptor);
+    
+    return TRUE;
+}
+
+
+
+-(void)DecodeFile{
+    
+//    NSString *key = @"e8ffc7e56311679f12b6fc91aa77a5eb";
+//    NSString *key = @"1004";
+    //NSString *key = @"1004100410041004";
+    
+    NSString *key = @"1004000000000000";
+    
+    //ディレクトリの取得
+	NSString* homeDir = NSHomeDirectory();
+	NSString* docDir = [homeDir stringByAppendingPathComponent:@"Documents"];
+	NSString* frompath = [docDir stringByAppendingPathComponent:@"test1004_srvenc2.pdf"];
+	NSString* topath = [docDir stringByAppendingPathComponent:@"test1004_srv_iosdec2.pdf"];
+    
+    /////////////////
+    [self cryptFile:frompath toFile:topath
+       withPassword:key
+       andOperation:kCCDecrypt ];
+    /////////////////
+
+}
+

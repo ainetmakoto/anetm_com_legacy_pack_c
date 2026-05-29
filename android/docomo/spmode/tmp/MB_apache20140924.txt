@@ -1,0 +1,6 @@
+20140924 20:03:35 :202.212.4.172 :SC=anetm_to04 sCptok=SK222800012UEsdH6uMZ2CVK7r3ABqK4Om0apdgpsrecorderx Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20140924 20:03:35 :202.212.4.172 :SC=mymenu_to04 newif=1 suid=00012UEsdH6uMZ2CVK7r3ABqK4Om0
+20140924 20:03:49 :202.212.4.172 :SC=anetm_to05 sSpnm=20140924200335SK2228 sCptok= sSpsppr=SK222800012UEsdH6uMZ2CVK7r3ABqK4Om0apdgpsrecorderx sSlcd=400580905821 sDate=2014-09-24 20:03:50 sType=USER sPric=110 sStkn=mysHFOOMa4FSNIs420nrCgImOpXK5sKEeU2V6UKrfGF9HwG+jpyLpfJBc+55c5FltDqtHx54/lE= Dumy=end  
+20140924 20:03:49 :202.212.4.172 :SC=mymenu_to05 newif=1 suid=
+20140924 20:03:54 :49.98.53.103 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=mysHFOOMa4FSNIs420nrCgImOpXK5sKEeU2V6UKrfGF9HwG%2BjpyLpfJBc%2B55c5FltDqtHx54%2FlE%3D Dumy=end  
+20140924 20:03:54 :49.98.53.103 :SC=mymenu_to06 newif=1 suid=

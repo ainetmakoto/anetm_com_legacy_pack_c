@@ -1,0 +1,11 @@
+20120503 07:09:41 :202.212.4.172 :SC=mymenu_to04 sCptok=G7946700012RiOGJ7pokiHBvMzCPB26UOsoregmymenugps Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20120503 08:36:01 :202.212.4.172 :SC=mymenu_to04 sCptok=o8a28600012SAPUn4iPGA7TvCQtsAcE3Osaregmymenugps Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20120503 08:36:50 :202.212.4.172 :SC=mymenu_to05 sSpnm=20120503083601o8a286 sCptok= sSpsppr=o8a28600012SAPUn4iPGA7TvCQtsAcE3Osaregmymenugps sSlcd=500041490376 sDate=2012-05-03 08:36:01 sType=USER12 sPric=0 sStkn=ZHlnlpRWcMMC7Z6A9Nw9ciLiuXQzlWCEgtUNa7sJB45pAmq/okJGjpYkqIBE9kzM1uTo2VJlPWY= Dumy=end  
+20120503 08:37:05 :1.78.14.147 :SC=mymenu_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=ZHlnlpRWcMMC7Z6A9Nw9ciLiuXQzlWCEgtUNa7sJB45pAmq%2FokJGjpYkqIBE9kzM1uTo2VJlPWY%3D Dumy=end  
+20120503 10:07:23 :202.212.4.172 :SC=mymenu_to04 sCptok=DA727600012Tbl9wCdlb0BZskK9tHYw0Os8regmymenugps Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20120503 16:48:25 :202.212.4.172 :SC=mymenu_to04 sCptok=KGn30400012TcP3g63zVaDY3ddKnK17NOnyregmymenuem Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20120503 16:48:35 :202.212.4.172 :SC=mymenu_to05 sSpnm=20120503164825KGn304 sCptok= sSpsppr=KGn30400012TcP3g63zVaDY3ddKnK17NOnyregmymenuem sSlcd=500041625067 sDate=2012-05-03 16:48:25 sType=USER12 sPric=0 sStkn=VZGEbfJ8GNxnMG+Fd8It2BozGTXYo4tHE4pAdbETer7mogA859pSY6kJRxOkN9p1CUFNGMMcMmU= Dumy=end  
+20120503 16:48:42 :202.212.4.172 :SC=mymenu_to04 sCptok=KGn30400012TcP3g63zVaDY3ddKnK17NOnyregmymenuem Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20120503 23:18:59 :202.212.4.172 :SC=mymenu_to04 sCptok=hNI57300012Sho2FHGCk7Bcw3ramU5cuOqCregmymenugame Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20120503 23:19:40 :202.212.4.172 :SC=mymenu_to05 sSpnm=20120503231859hNI573 sCptok= sSpsppr=hNI57300012Sho2FHGCk7Bcw3ramU5cuOqCregmymenugame sSlcd=500041737244 sDate=2012-05-03 23:18:59 sType=USER12 sPric=0 sStkn=G1x2Sycw/UnCDWbHkW/VdgDM4v38af6pNzDbTdLcYEn2j1G/nKpJqZ/mFeerOqIg+n1IRgfgAds= Dumy=end  
+20120503 23:19:47 :1.78.12.151 :SC=mymenu_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=G1x2Sycw%2FUnCDWbHkW%2FVdgDM4v38af6pNzDbTdLcYEn2j1G%2FnKpJqZ%2FmFeerOqIg%2Bn1IRgfgAds%3D Dumy=end  

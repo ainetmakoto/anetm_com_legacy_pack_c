@@ -1,0 +1,52 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN"
+"http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+
+<key>IdentityCertificateUUID</key>
+<string>00000000-0000-0000-0000-000000000000</string>
+
+<key>Topic</key>
+<string>com.apple.mgmt.xyz</string>
+
+<key>ServerURL</key>
+<string>https://www.anetm.com/ntj/t2sxml2ios/mdm/</string>
+
+<key>SignMessage</key>
+<string></string>
+
+<key>CheckInURL</key>
+<string>https://www.anetm.com/ntj/t2sxml2ios/mdm/</string>
+
+<key>CheckOutWhenRemoved</key>
+<string></string>
+
+<key>AccessRights</key>
+<string>256</string>
+
+<key>PayloadType</key>
+<string>com.apple.mdm</string>
+
+<key>PayloadVersion</key>
+<string>1</string>
+
+<key>PayloadIdentifier</key>
+<string>jp.co.nishitele.mdm.mdm1</string>
+
+<key>PayloadUUID</key>
+<string>XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX</string>
+
+<key>UseDevelopmentAPNS</key>
+<true/>
+
+
+<key>PayloadDescription</key>
+<string>MDM Profile</string>
+
+<key>PayloadDisplayName</key>
+<string>MDM</string>
+
+
+</dict>
+</plist>

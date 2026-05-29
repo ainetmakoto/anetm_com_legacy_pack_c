@@ -1,0 +1,11 @@
+20140601 05:39:16 :202.212.4.172 :SC=mymenu_to04 sCptok=x5d56600012SEqz2oDipsBZh8ySVeRM4Os8regmymenugps Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20140601 05:40:32 :1.79.19.92 :SC=mymenu_to08 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20140601 05:41:18 :202.212.4.172 :SC=mymenu_to04 sCptok=85g16900012SEqz2oDipsBZh8ySVeRM4Os8delmymenugps Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20140601 05:41:40 :202.212.4.172 :SC=mymenu_to05 sSpnm= sCptok= sSpsppr=85g16900012SEqz2oDipsBZh8ySVeRM4Os8delmymenugps sSlcd=500028537846 sDate=2014-06-01 05:41:41 sType=USER3 sPric=0 sStkn=19Avs7w/NlOaMn3snR8HaYMDYzwvBhC0glG2OFKKnnXYeqo8jNO9z8UjgOA8h1lKNZZwetlhMXs= Dumy=end  
+20140601 05:41:45 :1.79.19.92 :SC=mymenu_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=19Avs7w%2FNlOaMn3snR8HaYMDYzwvBhC0glG2OFKKnnXYeqo8jNO9z8UjgOA8h1lKNZZwetlhMXs%3D Dumy=end  
+20140601 14:43:03 :202.212.4.172 :SC=mymenu_to04 sCptok=pEh45100012SZpAnvrS2V0WLgG19pzS7Oqiregmymenugps Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20140601 14:43:22 :202.212.4.172 :SC=mymenu_to05 sSpnm=20140601144303pEh451 sCptok= sSpsppr=pEh45100012SZpAnvrS2V0WLgG19pzS7Oqiregmymenugps sSlcd=200100714828 sDate=2014-06-01 14:43:22 sType=USER12 sPric=0 sStkn=KaYwc5k5EbQDRMp0K5OytShOoYsXV17yhK2kNzGgiBXi+lVksJU79Lk0rn1UVlPAOspQdO8QAm8= Dumy=end  
+20140601 14:43:37 :49.97.106.114 :SC=mymenu_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=KaYwc5k5EbQDRMp0K5OytShOoYsXV17yhK2kNzGgiBXi%2BlVksJU79Lk0rn1UVlPAOspQdO8QAm8%3D Dumy=end  
+20140601 14:44:33 :202.212.4.172 :SC=mymenu_to04 sCptok=QEj52500012SZpAnvrS2V0WLgG19pzS7Oqidelmymenugps Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20140601 14:44:49 :202.212.4.172 :SC=mymenu_to05 sSpnm= sCptok= sSpsppr=QEj52500012SZpAnvrS2V0WLgG19pzS7Oqidelmymenugps sSlcd=200100714828 sDate=2014-06-01 14:44:49 sType=USER3 sPric=0 sStkn=P7LSIWBkz3MBk2fDESS3x2lhwp6FPSJNhK2kNzGgiBWlaG3GGs/kirk0rn1UVlPAaPuGyPuNwOU= Dumy=end  
+20140601 14:44:55 :49.97.106.114 :SC=mymenu_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=P7LSIWBkz3MBk2fDESS3x2lhwp6FPSJNhK2kNzGgiBWlaG3GGs%2Fkirk0rn1UVlPAaPuGyPuNwOU%3D Dumy=end  

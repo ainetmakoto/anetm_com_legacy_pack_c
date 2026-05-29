@@ -1,0 +1,13 @@
+20110926 17:31:48 :1.66.105.93 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=9j¦¦k3KeLcCusMB7za9KwN7c9c Dumy=end 
+20110926 17:33:05 :202.212.4.172 :SC=anetm_to04 sCptok=nHVcHVgpsrecorderx Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20110926 17:33:25 :202.212.4.172 :SC=anetm_to05 sSpnm=20110926173305nHVcHV sCptok= sSpsppr=nHVcHVgpsrecorderx sSlcd=500007237786 sDate=2011-09-26 17:33:05 sType=USER sPric=110 sStkn=iw3giInMnz24kGcyjYE7NnUkx6/GviG7i85OEyd1oeCB59Iyv4LmZC6rPc1bE/em Dumy=end  
+20110926 17:33:34 :1.66.105.93 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=iw3giInMnz24kGcyjYE7NnUkx6%2FGviG7i85OEyd1oeCB59Iyv4LmZC6rPc1bE%2Fem Dumy=end  
+20110926 17:37:53 :1.66.105.93 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20110926 17:38:30 :49.98.9.29 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=cjeXNmiL§4I2Ko¦Bve5G3wZGFc Dumy=end 
+20110926 17:38:44 :202.212.4.172 :SC=anetm_to04 sCptok=UHdXHcgpsrecorderx Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20110926 17:39:03 :202.212.4.172 :SC=anetm_to05 sSpnm=20110926173844UHdXHc sCptok= sSpsppr=UHdXHcgpsrecorderx sSlcd=500007238056 sDate=2011-09-26 17:38:44 sType=USER sPric=110 sStkn=UxtC8PWPKjD/uMJ4lj4Aa1sCeQrrhaRd32T/86UON4+B59Iyv4LmZCslSSYQTtE/ Dumy=end  
+20110926 17:39:18 :49.98.9.29 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=UxtC8PWPKjD%2FuMJ4lj4Aa1sCeQrrhaRd32T%2F86UON4%2BB59Iyv4LmZCslSSYQTtE%2F Dumy=end  
+20110926 17:41:13 :49.98.9.29 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=cjeXNmiL§4I2Ko¦Bve5G3wZGFc Dumy=end 
+20110926 20:12:09 :1.72.1.3 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=LhTVL1VUUTp7Hj95xg7EmG7a8f Dumy=end 
+20110926 21:08:43 :1.66.105.154 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=Qk3OmPT7NT1LQapOetjoQmVxmZ Dumy=end 
+20110926 21:09:01 :1.66.105.154 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=Qk3OmPT7NT1LQapOetjoQmVxmZ Dumy=end 

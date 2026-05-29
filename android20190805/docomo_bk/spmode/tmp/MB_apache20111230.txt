@@ -1,0 +1,18 @@
+20111230 02:36:57 :183.74.5.21 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=AWvfe0ydWZjheSHmMKBHtBnUFd Dumy=end 
+20111230 02:37:08 :183.74.5.21 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=BpUxcTZa4LBKZX594Y4GuMsRBe Dumy=end 
+20111230 21:48:59 :1.78.34.103 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=Uf9nekSJxHLXiW485XwyYU8k8c Dumy=end 
+20111230 21:49:22 :202.212.4.172 :SC=anetm_to04 sCptok=yLn8Lmreversiplus Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20111230 21:49:22 :202.212.4.172 :SC=anetm_to04 newif= suid=
+20111230 21:49:26 :1.78.34.103 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=Uf9nekSJxHLXiW485XwyYU8k8c Dumy=end 
+20111230 21:50:32 :1.78.34.103 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=Uf9nekSJxHLXiW485XwyYU8k8c Dumy=end 
+20111230 21:50:56 :1.78.34.103 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=GKJMXSTgOJVFGkzAw§ioWWFmnZ Dumy=end 
+20111230 21:51:10 :1.78.34.103 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=GKJMXSTgOJVFGkzAw§ioWWFmnZ Dumy=end 
+20111230 21:51:18 :1.78.34.103 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=Tttg2RUull8nyGDqIONTxLsTBd Dumy=end 
+20111230 21:51:27 :202.212.4.172 :SC=anetm_to04 sCptok=ILq8Lmreversiplus Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20111230 21:51:27 :202.212.4.172 :SC=anetm_to04 newif= suid=
+20111230 21:52:09 :202.212.4.172 :SC=anetm_to05 sSpnm=20111230215127ILq8Lm sCptok= sSpsppr=ILq8Lmreversiplus sSlcd=500017535888 sDate=2011-12-30 21:51:27 sType=USER sPric=110 sStkn=SF8Szjj2t624d+JFvGfdboTFPtADAt7+r4IwVTtLNNmk/LpBb7nCtceenJArL+TqJaeeXG+luT4= Dumy=end  
+20111230 21:52:09 :202.212.4.172 :SC=anetm_to05 newif= suid=
+20111230 21:52:16 :1.78.34.103 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=SF8Szjj2t624d%2BJFvGfdboTFPtADAt7%2Br4IwVTtLNNmk%2FLpBb7nCtceenJArL%2BTqJaeeXG%2BluT4%3D Dumy=end  
+20111230 21:52:16 :1.78.34.103 :SC=anetm_to06 newif= suid=
+20111230 22:00:29 :1.78.34.103 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=SF8Szjj2t624d%2BJFvGfdboTFPtADAt7%2Br4IwVTtLNNmk%2FLpBb7nCtceenJArL%2BTqJaeeXG%2BluT4%3D Dumy=end  
+20111230 22:00:29 :1.78.34.103 :SC=anetm_to06 newif= suid=

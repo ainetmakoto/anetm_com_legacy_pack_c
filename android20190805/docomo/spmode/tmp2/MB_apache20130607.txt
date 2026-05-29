@@ -1,0 +1,7 @@
+20130607 14:40:41 :202.212.4.172 :SC=mymenu_to04 sCptok=TEf13700012Rij09wNNIKBLviO0BzjKDOuCregmymenuem Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20130607 14:42:53 :202.212.4.172 :SC=mymenu_to05 sSpnm=20130607144041TEf137 sCptok= sSpsppr=TEf13700012Rij09wNNIKBLviO0BzjKDOuCregmymenuem sSlcd=200030706368 sDate=2013-06-07 14:42:53 sType=USER12 sPric=0 sStkn=x95/GMAkuQKRds+NEnmtZDZwXVoYHsQxy+PxDUbO/bxdwdoCezJvHb13ueGNgRse5t7bae2/eE8= Dumy=end  
+20130607 14:42:59 :49.98.153.13 :SC=mymenu_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=x95%2FGMAkuQKRds%2BNEnmtZDZwXVoYHsQxy%2BPxDUbO%2FbxdwdoCezJvHb13ueGNgRse5t7bae2%2FeE8%3D Dumy=end  
+20130607 14:44:08 :202.212.4.172 :SC=mymenu_to04 sCptok=5Ej59000012Rij09wNNIKBLviO0BzjKDOuCdelmymenuem Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20130607 21:48:46 :202.212.4.172 :SC=mymenu_to04 sCptok=eLn31900012TGk8zWteDA6o6K3bQqzaFOqsdelmymenuem Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20130607 21:49:02 :202.212.4.172 :SC=mymenu_to05 sSpnm= sCptok= sSpsppr=eLn31900012TGk8zWteDA6o6K3bQqzaFOqsdelmymenuem sSlcd=500020102174 sDate=2013-06-07 21:49:02 sType=USER3 sPric=0 sStkn=20Eq4Sr5vKT/K4Hz7utX2QgG4E8zqcgnaPHz102+tTMSibnAdGQuAT/qySoOYEJT6W+dbez5+To= Dumy=end  
+20130607 21:49:06 :1.75.12.100 :SC=mymenu_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=20Eq4Sr5vKT%2FK4Hz7utX2QgG4E8zqcgnaPHz102%2BtTMSibnAdGQuAT%2FqySoOYEJT6W%2Bdbez5%2BTo%3D Dumy=end  

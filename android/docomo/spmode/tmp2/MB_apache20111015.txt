@@ -1,0 +1,15 @@
+20111015 07:48:02 :49.98.9.227 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=105gYIORptNdlTInLHEOxNwYtY Dumy=end 
+20111015 07:49:05 :49.98.9.227 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=105gYIORptNdlTInLHEOxNwYtY Dumy=end 
+20111015 07:53:56 :49.98.9.227 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=zudDC1usnEsCGkzA7Z7FoG0b8c Dumy=end 
+20111015 07:55:37 :49.98.9.227 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=zudDC1usnEsCGkzA7Z7FoG0b8c Dumy=end 
+20111015 07:56:33 :49.98.9.227 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=zudDC1usnEsCGkzA7Z7FoG0b8c Dumy=end 
+20111015 09:05:26 :49.98.9.227 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=3uq§MnVS5e¦xpHErHLAK41oUEb Dumy=end 
+20111015 09:05:34 :202.212.4.172 :SC=anetm_to04 sCptok=Q95G95voicemusic Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20111015 09:06:22 :202.212.4.172 :SC=anetm_to05 sSpnm=20111015090534Q95G95 sCptok= sSpsppr=Q95G95voicemusic sSlcd=500008661979 sDate=2011-10-15 09:05:34 sType=USER sPric=100 sStkn=1WsUyFUAJQgoSFKAjfqBLEa290j1WszF4kntcBgIK0ilKw0IMOaTHeoBhvLRSPjB Dumy=end  
+20111015 09:06:27 :49.98.9.227 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=1WsUyFUAJQgoSFKAjfqBLEa290j1WszF4kntcBgIK0ilKw0IMOaTHeoBhvLRSPjB Dumy=end  
+20111015 09:06:28 :49.98.9.227 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=1WsUyFUAJQgoSFKAjfqBLEa290j1WszF4kntcBgIK0ilKw0IMOaTHeoBhvLRSPjB Dumy=end  
+20111015 19:12:35 :183.74.8.17 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=wCXX9BUFd6aQS§kR¦crtWT3etZ Dumy=end 
+20111015 19:12:51 :202.212.4.172 :SC=anetm_to04 sCptok=aJCSJBvoicemusic Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20111015 19:13:26 :183.74.8.17 :SC=anetm_to08 sSpnm=20111015191251aJCSJB sSpsppr=aJCSJBvoicemusic sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20111015 22:06:00 :183.74.0.4 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=qPO7Jmp250XAOcrIoofhKcCkvW Dumy=end 
+20111015 22:06:18 :202.212.4.172 :SC=anetm_to04 sCptok=0M6JM4gpsrecorderx Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  

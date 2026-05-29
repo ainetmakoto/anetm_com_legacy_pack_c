@@ -1,0 +1,17 @@
+20130921 02:30:20 :202.212.4.172 :SC=mymenu_to04 sCptok=C2U17900012Tp3fUBYxOx1o7mdMgILFhOnYregmymenugps Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20130921 13:43:12 :150.70.97.118 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20130921 13:43:12 :150.70.97.118 :SC=anetm_to06 newif= suid=
+20130921 13:43:15 :150.70.75.161 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20130921 13:43:15 :150.70.75.161 :SC=anetm_to06 newif= suid=
+20130921 15:18:11 :150.70.97.124 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20130921 15:18:11 :150.70.97.124 :SC=anetm_to06 newif= suid=
+20130921 15:19:59 :150.70.75.161 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20130921 15:19:59 :150.70.75.161 :SC=anetm_to06 newif= suid=
+20130921 15:38:29 :150.70.97.43 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20130921 15:38:29 :150.70.97.43 :SC=anetm_to06 newif= suid=
+20130921 18:24:15 :150.70.97.86 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20130921 18:24:15 :150.70.97.86 :SC=anetm_to06 newif= suid=
+20130921 22:13:08 :150.70.173.47 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20130921 22:13:08 :150.70.173.47 :SC=anetm_to06 newif= suid=
+20130921 22:15:15 :150.70.172.238 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20130921 22:15:15 :150.70.172.238 :SC=anetm_to06 newif= suid=

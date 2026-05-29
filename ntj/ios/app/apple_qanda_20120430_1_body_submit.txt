@@ -1,0 +1,86 @@
+Follow-up: 199218573
+
+Hello. You. 
+And thank you. 
+It is Matsuzaki SHinji. 
+
+I want you to help me if you please. 
+I am not good at English. 
+ 
+ 
+The status code of 201,204 which Apache returns from a MDM server. 
+iPhone composition   The payload of   and mobile device management is not installable in a utility. 
+iPhone composition   Console of a utility.
+
+Server URL
+https://www.anetm.com/dav/pro 
+CheckIn URL
+https://www.anetm.com/dav/chkin 
+Topic
+com.apple.mgmt.jp.co.nishitele 
+Peculiar name 
+nj_dev_apns-dev-cert.p12 
+
+The MDM server is using Apache 2.2.3. 
+WavDAV is used. 
+The PUT method is supported. 
+The contract of an enterprise is completed. 
+The application of MDM is also completed. 
+I am using the following URL by webdav. 
+It has also checked that it was in the state which can be used. 
+https://www.anetm.com/dav/ 
+However, installation of a MDM composition profile cannot be performed. 
+I want you to help. 
+
+
+Apr 30 10:56:55 Evangerion-iPhone4S profiled [12362] <Notice>:   (Error) MC:   Profile"jp.co.nishitele.mdm.profile"failed. to install with error: NSError: 
+Desc     : installation of the profile went wrong. 
+Sugg     : a profile "jp.co.nishitele.safe.download.service" was not able to be installed. 
+US Desc: Profile Failed to Install 
+US Sugg:   The profile"jp.co.nishitele.safe.download.service"could not be installed. 
+Domain : MCInstallationErrorDomain 
+Code   : 4001
+Type   : MCFatalError 
+...Underlying error: 
+NSError:
+Desc     : a profile "jp.co.nishitele.safe.download.service" was not able to be installed. 
+Sugg     : a payload "mobile device management" was not able to be installed. 
+US Desc:   The profile"jp.co.nishitele.safe.download.service"could not be installed. 
+US Sugg:   The payload "mobile device management" could not be installed. 
+Domain : MCProfileErrorDomain 
+Code   : 1009
+Type   : MCFatalError 
+Params : (
+"jp.co.nishitele.safe.download.service" 
+)
+...Underlying error: 
+NSError:
+Desc     : a payload "mobile device management" was not able to be installed. 
+Sugg    :   Since a transaction with the server in "https://www.anetm.com/dav/chkin" was in the situation of "204", it failed. 
+US Desc:   The payload "mobile device management" could not be installed. 
+US Sugg:   A transaction with the server at"https://www.anetm.com/dav/chkin"has failed with the status"204." 
+Domain : MCInstallationErrorDomain 
+Code   : 4001
+Type   : MCFatalError 
+Params : (
+"\U30e2\U30d0\U30a4\U30eb\U30c7\U30d0\U30a4\U30b9\U7ba1\U7406" 
+)
+...Underlying error: 
+NSError:
+Desc    :   Since a transaction with the server in "https://www.anetm.com/dav/chkin" was in the situation of "204", it failed. 
+US Desc:   A transaction with the server at"https://www.anetm.com/dav/chkin"has failed with the status"204." 
+Domain : MCHTTPTransactionErrorDomain 
+Code   : 23001
+Type   : MCFatalError 
+Params : (
+"https://www.anetm.com/dav/chkin", 
+204
+)
+
+And thank you. 
+
+I would like to solve this problem. 
+If you please, please help me.
+
+Thank you for your consideration. 
+He is waiting for the reply. 

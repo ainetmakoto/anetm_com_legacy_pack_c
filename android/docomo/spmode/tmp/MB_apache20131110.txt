@@ -1,0 +1,11 @@
+20131110 07:36:46 :202.212.4.172 :SC=mymenu_to04 sCptok=c7b19500012TrOKVZ9ToX7vnCGCJzZJbOpmregmymenuem Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20131110 07:37:12 :202.212.4.172 :SC=mymenu_to05 sSpnm=20131110073646c7b195 sCptok= sSpsppr=c7b19500012TrOKVZ9ToX7vnCGCJzZJbOpmregmymenuem sSlcd=200062367561 sDate=2013-11-10 07:37:11 sType=USER12 sPric=0 sStkn=qhb4vyrQz0eQlCLy6qD3FzO59b4FKzo9XlQgDWSZBOZ9y2h0Pi98AzLJyLj7tQxGEmc7KcBsWr8= Dumy=end  
+20131110 07:37:14 :49.97.17.114 :SC=mymenu_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=qhb4vyrQz0eQlCLy6qD3FzO59b4FKzo9XlQgDWSZBOZ9y2h0Pi98AzLJyLj7tQxGEmc7KcBsWr8%3D Dumy=end  
+20131110 07:37:30 :49.97.17.114 :SC=mymenu_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=qhb4vyrQz0eQlCLy6qD3FzO59b4FKzo9XlQgDWSZBOZ9y2h0Pi98AzLJyLj7tQxGEmc7KcBsWr8%3D Dumy=end  
+20131110 13:03:27 :202.212.4.172 :SC=mymenu_to04 sCptok=eD218400012SFWF0YeCDp1f3VwU9pQXmOnAregmymenugame Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20131110 13:08:03 :202.212.4.172 :SC=mymenu_to05 sSpnm=20131110130327eD2184 sCptok= sSpsppr=eD218400012SFWF0YeCDp1f3VwU9pQXmOnAregmymenugame sSlcd=200063399271 sDate=2013-11-10 13:08:03 sType=USER12 sPric=0 sStkn=jtH3SfMmrwXwHzSOUo2wzUJcFS8fDvltNbeceD8DTldkcGZ1XtIVmFyS+LdSfZIUO45H0apjN/Y= Dumy=end  
+20131110 13:08:31 :1.79.32.240 :SC=mymenu_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=jtH3SfMmrwXwHzSOUo2wzUJcFS8fDvltNbeceD8DTldkcGZ1XtIVmFyS%2BLdSfZIUO45H0apjN%2FY%3D Dumy=end  
+20131110 13:38:03 :202.212.4.172 :SC=anetm_to04 sCptok=wDc16100012SnJpfkMvqmHqg7JlY8dOJOrmapdreversiplus Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20131110 13:38:03 :202.212.4.172 :SC=mymenu_to04 newif=1 suid=00012SnJpfkMvqmHqg7JlY8dOJOrm
+20131110 19:29:57 :202.212.4.172 :SC=anetm_to04 sCptok=1JT47100012UIj8DWwOF17UBy6AsMzMZOsaapdgpsrecorderx Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20131110 19:29:57 :202.212.4.172 :SC=mymenu_to04 newif=1 suid=00012UIj8DWwOF17UBy6AsMzMZOsa

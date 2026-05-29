@@ -1,0 +1,256 @@
+<?php
+//メインのルーチン
+// 文字セットの定義
+define("CHARSET", "SJIS");
+
+$debug_sql='';
+
+//$testflg=1;  //テスト
+$testflg=0;  //本番
+
+
+// ヘッダー送信
+header("Content-Type: text/html; charset=".CHARSET);
+
+//言語設定、内部エンコーディングを指定する
+mb_language("Japanese");
+mb_internal_encoding ("SJIS");
+
+//定数と参照ライブラリ、フォーム変数の読み込み
+require_once("./dom01.php");
+
+require_once("./head.php");
+
+//クッキーを確認して、購入済みのクッキーファイル一式の購入期限をすべて更新します。
+//クッキーの読み込み
+
+
+// ディレクトリの一覧を取得
+$dir_list = getDirList("$PCMOJPATH/phdsp");
+		
+//$rirekihtml .= "path : $PCMOJPATH/phdsp <br />";
+
+foreach( $dir_list as $dir ){
+		
+//$rirekihtml .= "dir : $dir <br />";
+
+	
+	//dsp_appdtl_voicemusic.php
+	if (preg_match("/dsp_appdtl_/", $dir)) {
+		$appname = substr($dir,11,strlen($dir)-4-11);
+		
+		if (isset($_COOKIE[$appname."sspnm"])){
+			$sspnm = $_COOKIE[$appname."sspnm"];  //注文番号
+			$nextpagrfile = $appname;
+
+			//期間を延長します
+
+			//クッキーの書き込み
+			$cok_ret=0;
+			$cok_name = $nextpagrfile."sspnm";
+
+			$VSspnm = $sspnm; //注文番号
+
+			//time()+60*60*24*30 はクッキーの有効期限を 30 日後にセットします。
+			$cok_rimit=time()+60*60*24*365;  //365日（一年間有効となります）
+		//	$cok_rimit=time()+60*60*24*360*10;  //１０年間（十年間有効となります）
+
+			//$cok_ret = setcookie ($cok_name,"$VSspnm",$cok_rimit,"/android/","www.anetm.com");
+			$cok_ret = setcookie ($cok_name,"$VSspnm",$cok_rimit,"/android/",".anetm.com");
+
+			//bool setcookie ( string name [, string value [, int expire [, string path
+			//     [, string domain [, int secure]]]]] )
+			//
+			//パラメータ:
+			//  name  クッキーの名前
+			//  value  クッキーの値
+			//  expire  クッキーの有効期限
+			//  path  サーバー上での、クッキーを有効としたいパス
+			//  domain  クッキーが有効なドメイン
+			//  secure  1をセットすると セキュアなHTTPS接続の場合にのみクッキーが
+			//    送信されるようになります。 デフォルトは0です
+			//返り値:
+			//  正常に実行されるとTRUE
+			//
+
+
+
+		}
+
+
+
+	}
+}
+
+
+
+$htmldatas .= $rirekihtml;
+
+$htmldatas .= "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\n";
+$htmldatas .= "<html>\n";
+$htmldatas .= "<head>\n";
+$htmldatas .= "<meta http-equiv=\"content-type\" content=\"text/html; charset=UTF-8\"/>\n";
+$htmldatas .= "<meta name=\"description\" content=\"\">\n";
+$htmldatas .= "<meta name=\"keywords\" content=\"Android,\">\n";
+$htmldatas .= "<meta name=\"google-site-verification\" content=\"yXRI_iChtusiq65CnV4NlFCPXFwfwXKSzf63Vly1gX8\" />\n";
+$htmldatas .= "<meta name=\"viewport\" content=\"width=320, initial-scale=1.0, user-scalable=yes, maximum-scale=2.0, minimum-scale=1.0, \"> \n";
+$htmldatas .= "<title>Android</title>\n";
+$htmldatas .= "<link rel=\"shortcut icon\" href=\"favicon.ico\" >\n";
+$htmldatas .= "<link rel=\"icon\" type=\"image/gif\" href=\"animated_favicon1.gif\" >\n";
+$htmldatas .= "</head>\n";
+$htmldatas .= "<body leftmargin=\"0\" topmargin=\"0\">\n";
+$htmldatas .= "<table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" height=\"100%\">\n";
+$htmldatas .= " <tr>\n";
+$htmldatas .= "  <td valign=\"top\" bgcolor=\"#000000\">\n";
+$htmldatas .= "<image src=\"$PC_MBUSERHEADIMAGE\" />\n";
+$htmldatas .= "  </td>\n";
+$htmldatas .= " </tr>\n";
+$htmldatas .= " <tr>\n";
+$htmldatas .= "  <td valign=\"top\" >\n";
+$htmldatas .= "\n";
+$htmldatas .= "<br />\n";
+$htmldatas .= "ainetmakoto android アプリケーション！\n";
+$htmldatas .= "<br />\n";
+$htmldatas .= "\n";
+$htmldatas .= "<table width=\"90%\" border=\"0\" align=\"center\" cellpadding=\"0\" cellspacing=\"2\" bordercolor=\"#666666\" >\n";
+$htmldatas .= " <tr>\n";
+$htmldatas .= "  <td width=\"10%\">\n";
+$htmldatas .= "   <img src=\"../../vml/images/voicemusiclite.jpg\" border=\"0\" width=\"100\">\n";
+$htmldatas .= "  </td>\n";
+$htmldatas .= "  <td width=\"90%\">\n";
+$htmldatas .= "<font size=\"4\"><b>Voice Music <br />(音声ピアノ)</b></font><br />\n";
+$htmldatas .= "Android 携帯対応<br />\n";
+$htmldatas .= "<a href=\"https://www.anetm.com/android/docomonew/docomo_m.php?SC=dsp_appdtl_voicemusic\" ><image src=\"images/appdtl_download3.png\"  border=\"0\" /></a><br />\n";
+$htmldatas .= "  </td>\n";
+$htmldatas .= " </tr>\n";
+$htmldatas .= "</table>\n";
+$htmldatas .= "\n";
+$htmldatas .= "音声がキーボードになるアプリです。あなただけのオリジナル楽器が作れます（ドレミの音階になります）。演奏を記録したり再生したりする事も出来ます。\n";
+$htmldatas .= "\n";
+$htmldatas .= "<br />\n";
+$htmldatas .= "<br />\n";
+$htmldatas .= "※Galaxy Tab にも対応しました。<br />\n";
+$htmldatas .= "※アップグレードするには、上記の「詳細を見る」をタッチしてください。<br />\n";
+//$htmldatas .= "御不憫をおかけ致しました皆様には、お詫び致します。<br />\n";
+$htmldatas .= "<br />\n";
+$htmldatas .= "\n";
+
+
+//ドコモより確認中のことで、一度取り下げて暮れとの依頼
+/*
+$htmldatas .= "<table width=\"90%\" border=\"0\" align=\"center\" cellpadding=\"0\" cellspacing=\"2\" bordercolor=\"#666666\" >\n";
+$htmldatas .= " <tr>\n";
+$htmldatas .= "  <td width=\"10%\">\n";
+$htmldatas .= "   <img src=\"../../mekurikko/images/mekuri.jpg\" border=\"0\" width=\"100\">\n";
+$htmldatas .= "  </td>\n";
+$htmldatas .= "  <td width=\"90%\" >\n";
+$htmldatas .= "<font size=\"4\"><b>Mekurikko <br />(めくりっこ！)</b></font><br />\n";
+$htmldatas .= "Android 携帯対応<br />\n";
+$htmldatas .= "<a href=\"https://www.anetm.com/android/docomonew/mekurikko.html\" ><image src=\"images/appdtl_download3.png\"  border=\"0\" /></a><br />\n";
+$htmldatas .= "  </td>\n";
+$htmldatas .= " </tr>\n";
+$htmldatas .= "  </td>\n";
+$htmldatas .= " </tr>\n";
+$htmldatas .= "</table>\n";
+$htmldatas .= "\n";
+$htmldatas .= "携帯ならではの手軽さを重視しました。ふつうのリバーシに加え、パズル感覚リバーシ登場！\n";
+$htmldatas .= "\n";
+$htmldatas .= "<br />\n";
+$htmldatas .= "<br />\n";
+$htmldatas .= "\n";
+$htmldatas .= "<table width=\"90%\" border=\"0\" align=\"center\" cellpadding=\"0\" cellspacing=\"2\" bordercolor=\"#666666\" >\n";
+$htmldatas .= " <tr>\n";
+$htmldatas .= "  <td width=\"10%\">\n";
+$htmldatas .= "   <img src=\"../../gpsrecorder/images/gpsrec_512512.jpg\" border=\"0\" width=\"100\">\n";
+$htmldatas .= "  </td>\n";
+$htmldatas .= "  <td width=\"90%\" >\n";
+$htmldatas .= "<font size=\"4\"><b>GPS Recorder X</b></font><br />\n";
+$htmldatas .= "Android 携帯対応<br />\n";
+$htmldatas .= "<a href=\"https://www.anetm.com/android/docomonew/gpsrecorderx.html\" ><image src=\"images/appdtl_download3.png\"  border=\"0\" /></a><br />\n";
+$htmldatas .= "   </td>\n";
+$htmldatas .= " </tr>\n";
+$htmldatas .= "  </td>\n";
+$htmldatas .= " </tr>\n";
+$htmldatas .= "</table>\n";
+$htmldatas .= "\n";
+$htmldatas .= "高機能GPSロガー！プレビュー機能も完備！書き、音声、カメラのメモ機能搭載！「 Google Earth 」からも経路の確認が行えます。\n";
+$htmldatas .= "\n";
+$htmldatas .= "<br />\n";
+$htmldatas .= "<br />\n";
+$htmldatas .= "\n";
+$htmldatas .= "<table width=\"90%\" border=\"0\" align=\"center\" cellpadding=\"0\" cellspacing=\"2\" bordercolor=\"#666666\" >\n";
+$htmldatas .= " <tr>\n";
+$htmldatas .= "  <td width=\"10%\">\n";
+$htmldatas .= "   <img src=\"../../reversip/images/rivp_100.jpg\" border=\"0\" width=\"100\">\n";
+$htmldatas .= "  </td>\n";
+$htmldatas .= "  <td width=\"90%\" >\n";
+$htmldatas .= "<font size=\"4\"><b>RiversiPlus!<br />(リバーシプラス！)</b></font><br />\n";
+$htmldatas .= "Android 携帯対応<br />\n";
+$htmldatas .= "<a href=\"https://www.anetm.com/android/docomonew/reversiplus.html\" ><image src=\"images/appdtl_download3.png\"  border=\"0\" /></a><br />\n";
+$htmldatas .= "  </td>\n";
+$htmldatas .= " </tr>\n";
+$htmldatas .= "</table>\n";
+$htmldatas .= "\n";
+$htmldatas .= "美しいグラフィック！新世代リバーシの登場です。灰色の駒は、意外な反転で驚き！\n";
+*/
+
+
+$htmldatas .= "\n";
+$htmldatas .= "\n";
+$htmldatas .= "<br />\n";
+$htmldatas .= "<br />\n";
+$htmldatas .= "<center><a href=\"rireki.php\">ご購入履歴を見る</a></center><br />\n";
+$htmldatas .= "<br />\n";
+$htmldatas .= "<br />\n";
+$htmldatas .= "<center><a href=\"spmode/kiyaku.html\">利用規約(spモード決済）</a></center><br />\n";
+$htmldatas .= "<br />\n";
+$htmldatas .= "<br />\n";
+$htmldatas .= "$Trkymd $Trktim<br />\n";
+$htmldatas .= "<b>Blog site</b><br />\n";
+$htmldatas .= "<a href=\"http://ameblo.jp/anetmcom/\">Android プロジェクト</a><br />\n";
+$htmldatas .= "Comments or opinions is accepted because of the contribution to the blog site.<br />\n";
+$htmldatas .= "<br />\n";
+$htmldatas .= "<br />\n";
+$htmldatas .= "<hr />\n";
+$htmldatas .= "<a href=\"http://www.anetm.com/android/docomonew/top.php\"><image src=\"images/anetms.png\" border=\"0\" /> (c)2011 Ainetmakoto.</a>\n";
+$htmldatas .= "\n";
+$htmldatas .= "<br /><br /><center><a href=\"mailto:ainetmakoto@gmail.com\">お問い合わせ</a></center><br /><br />\n";
+$htmldatas .= "  </td>\n";
+$htmldatas .= " </tr>\n";
+$htmldatas .= "</table>\n";
+$htmldatas .= "\n";
+$htmldatas .= "</body>\n";
+$htmldatas .= "</html>\n";
+
+echo $htmldatas;
+
+
+
+
+/**
+ * ディレクトリの一覧を取得する
+ *
+ * @param $trgDir 一覧取得開始ディレクトリ
+ *
+ * @return ディレクトリ一覧の配列
+ */
+function getDirList($trgDir){
+  $a = array();
+  if ($dir = opendir($trgDir)) {
+    while (($file = readdir($dir)) !== false) {
+      if ($file != "." && $file != "..") {
+//        if(is_dir($trgDir.'/'.$file)){
+        if(is_file($trgDir.'/'.$file)){
+          array_push($a, $file);
+        }
+      }
+    }
+  closedir($dir);
+  return $a;
+  }
+}
+
+
+
+
+?>

@@ -1,0 +1,15 @@
+20111202 07:38:15 :1.66.96.146 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=W0gB0TZEraTeeSHmMKBK36¦ZuW Dumy=end 
+20111202 07:38:28 :202.212.4.172 :SC=anetm_to04 sCptok=F7dW7cvoicemusic Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20111202 07:38:28 :202.212.4.172 :SC=anetm_to04 newif= suid=
+20111202 07:40:08 :202.212.4.172 :SC=anetm_to05 sSpnm=20111202073828F7dW7c sCptok= sSpsppr=F7dW7cvoicemusic sSlcd=500012880963 sDate=2011-12-02 07:38:28 sType=USER sPric=100 sStkn=iOUapYm9eL8O19BrNZDLcQuP9OF7BS3ccHDKSVDLtL1D6OGVGk0F+us4MJ/xRrQFXDQ1x9r3E08= Dumy=end  
+20111202 07:40:08 :202.212.4.172 :SC=anetm_to05 newif= suid=
+20111202 07:40:17 :1.66.96.146 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=iOUapYm9eL8O19BrNZDLcQuP9OF7BS3ccHDKSVDLtL1D6OGVGk0F%2Bus4MJ%2FxRrQFXDQ1x9r3E08%3D Dumy=end  
+20111202 07:40:17 :1.66.96.146 :SC=anetm_to06 newif= suid=
+20111202 07:43:38 :1.66.96.146 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=W0gB0TZEraTeeSHmMKBK36¦ZuW Dumy=end 
+20111202 12:57:35 :202.212.4.172 :SC=mymenu_to04 sCptok=SCw37800012ScpRqHZ5VH6PsTxkRQgaKOtyregmymenugps Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20111202 12:57:50 :202.212.4.172 :SC=mymenu_to05 sSpnm=20111202125735SCw378 sCptok= sSpsppr=SCw37800012ScpRqHZ5VH6PsTxkRQgaKOtyregmymenugps sSlcd=500012917048 sDate=2011-12-02 12:57:35 sType=USER12 sPric=0 sStkn=qSFAQBSL4hUlrIDxoH3VlOeM+uGiNt7mUaEWbKyMMKljMbm/DKzI0JxhzZvAVuZxXPGDmfkeofw= Dumy=end  
+20111202 12:57:55 :49.98.11.109 :SC=mymenu_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=qSFAQBSL4hUlrIDxoH3VlOeM%2BuGiNt7mUaEWbKyMMKljMbm%2FDKzI0JxhzZvAVuZxXPGDmfkeofw%3D Dumy=end  
+20111202 12:58:40 :202.212.4.172 :SC=mymenu_to04 sCptok=YCx29700012ScpRqHZ5VH6PsTxkRQgaKOtyregmymenugps Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20111202 12:59:09 :49.98.11.109 :SC=mymenu_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=qSFAQBSL4hUlrIDxoH3VlOeM%2BuGiNt7mUaEWbKyMMKljMbm%2FDKzI0JxhzZvAVuZxXPGDmfkeofw%3D Dumy=end  
+20111202 15:55:04 :202.212.4.172 :SC=mymenu_to04 sCptok=dFq11300012SpA6TVg9kbIRwegDyPkX7OoKdelmymenugps Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20111202 16:14:39 :1.66.100.83 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=qOKkbDvxoWgbiW4xFRMVxOyZ9d Dumy=end 

@@ -1,0 +1,124 @@
+Apr 29 10:07:39 Evangerion-iPhone4S wifid[29] <Error>: WiFi:[357354459.064106]: Client dataaccessd set type to background application
+
+
+Apr 29 10:07:40 Evangerion-iPhone4S profiled[11204] <Notice>: (Note ) profiled: Service starting...
+
+
+Apr 29 10:07:40 Evangerion-iPhone4S profiled[11204] <Notice>: (Note ) MC: Profile “jp.co.nishitele.mdm.profile” queued for installation.
+
+
+Apr 29 10:07:41 Evangerion-iPhone4S com.apple.misd[11205] <Notice>: allowing special port forwarding for test fixtures
+
+
+Apr 29 10:07:41 Evangerion-iPhone4S profiled[11204] <Notice>: (Note ) MC: Checking for MDM installation...
+
+
+Apr 29 10:07:41 Evangerion-iPhone4S profiled[11204] <Notice>: (Note ) MC: ...finished checking for MDM installation.
+
+
+Apr 29 10:07:42 Evangerion-iPhone4S profiled[11204] <Notice>: (Note ) MC: Beginning profile installation...
+
+
+Apr 29 10:07:42 Evangerion-iPhone4S wifid[29] <Error>: WiFi:[357354462.497514]: Client dataaccessd set type to background application
+
+
+Apr 29 10:07:42 Evangerion-iPhone4S dataaccessd[54] <Notice>: 11a6f0|BMKDAV|Error|Received a successful finish, but had http status of 404 Self = [[<CoreDAVPropPatchTask: 0x195900> | Request: [<NSMutableURLRequest https://apple%40anetm.com@p08-bookmarks.icloud.com/91501234/bookmarks/17617C29-4490-48BA-8877-F14C794CE93E/>]| Connection: [<NSURLConnection: 0x198df0>]| Response: [<NSHTTPURLResponse: 0x1b54a0>]| Status: [[RequestSent][ReceivedResponse][FinishedLoading]]] | Number of properties to set: [2]| Number of properties to remove: [0]]
+
+
+Apr 29 10:07:42 Evangerion-iPhone4S dataaccessd[54] <Notice>: 11a6f0|BMKDAV|Error|CoreDAVPropPatchTask failed: Error Domain=CoreDAVHTTPStatusErrorDomain Code=404 "The operation couldn’t be completed. (CoreDAVHTTPStatusErrorDomain error 404.)" UserInfo=0x1b18f0 {CoreDAVHTTPHeaders=<CFBasicHash 0x1a28c0 [0x3f3bb630]>{type = immutable dict, count = 4,
+	entries =>
+		0 : Case Insensitive Key: Date = <CFString 0xd698570 [0x3f3bb630]>{contents = "Sun, 29 Apr 2012 01:07:42 GMT"}
+		1 : Case Insensitive Key: Content-Length = <CFString 0xd6985a0 [0x3f3bb630]>{contents = "0"}
+		3 : Case Insensitive Key: X-Responding-Instance = <CFString 0xd698a70 [0x3f3bb630]>{contents = "bookmarkdav:20800901:nk11p08me-bookmarkdav009:8001:1I42:42804"}
+		6 : Case Insensitive Key: X-Apple-Request-UUID = <CFString 0xd698a10 [0x3f3bb630]>{contents = "e7e1a8fb-672a-4002-8b60-d5e8e03ef1e6"}
+	}
+	}
+
+
+Apr 29 10:07:42 Evangerion-iPhone4S dataaccessd[54] <Notice>: 11a6f0|BMKDAV|Error|folderModTask:[[<CoreDAVPropPatchTask: 0x195900> | Request: [<NSMutableURLRequest https://apple%40anetm.com@p08-bookmarks.icloud.com/91501234/bookmarks/17617C29-4490-48BA-8877-F14C794CE93E/>]| Connection: [<NSURLConnection: 0x198df0>]| Response: [<NSHTTPURLResponse: 0x1b54a0>]| Status: [[RequestSent][ReceivedResponse][FinishedLoading]]] | Number of properties to set: [2]| Number of properties to remove: [0]] error:Error Domain=CoreDAVHTTPStatusErrorDomain Code=404 "The operation couldn’t be completed. (CoreDAVHTTPStatusErrorDomain error 404.)" UserInfo=0x1b18f0 {CoreDAVHTTPHeaders=<CFBasicHash 0x1a28c0 [0x3f3bb630]>{type = immutable dict, count = 4,
+	entries =>
+		0 : Case Insensitive Key: Date = <CFString 0xd698570 [0x3f3bb630]>{contents = "Sun, 29 Apr 2012 01:07:42 GMT"}
+		1 : Case Insensitive Key: Content-Length = <CFString 0xd6985a0 [0x3f3bb630]>{contents = "0"}
+		3 : Case Insensitive Key: X-Responding-Instance = <CFString 0xd698a70 [0x3f3bb630]>{contents = "bookmarkdav:20800901:nk11p08me-bookmarkdav009:8001:1I42:42804"}
+		6 : Case Insensitive Key: X-Apple-Request-UUID = <CFString 0xd698a10 [0x3f3bb630]>{contents = "e7e1a8fb-672a-4002-8b60-d5e8e03ef1e6"}
+	}
+	} Ignoring
+
+
+Apr 29 10:07:43 Evangerion-iPhone4S profiled[11204] <Notice>: (Note ) MC: Redirected permanently to URL: https://www.anetm.com/dav/
+
+
+Apr 29 10:07:44 Evangerion-iPhone4S profiled[11204] <Notice>: (Note ) MC: Profile “jp.co.nishitele.mdm.profile” installed.
+
+
+Apr 29 10:07:44 Evangerion-iPhone4S mc_mobile_tunnel[11208] <Notice>: (Note ) MC: mc_mobile_tunnel starting.
+
+
+Apr 29 10:07:44 Evangerion-iPhone4S mc_mobile_tunnel[11208] <Notice>: (Note ) MC: mc_mobile_tunnel shutting down.
+
+
+Apr 29 10:07:44 Evangerion-iPhone4S mdmd[11206] <Notice>: (Note ) MDM: mdmd starting...
+
+
+Apr 29 10:07:44 Evangerion-iPhone4S com.apple.launchd[1] (com.apple.managedconfiguration.mdmd[11206]) <Warning>: (com.apple.managedconfiguration.mdmd) Check-in of Mach service failed. Already active: com.apple.managedconfiguration.mdmdpush-dev
+
+
+Apr 29 10:07:44 Evangerion-iPhone4S mdmd[11206] <Warning>: Unable to bootstrap_check_in() to namedDelegatePort 'com.apple.managedconfiguration.mdmdpush-dev'. APS connections will not persist past process lifetime.
+
+
+Apr 29 10:07:44 Evangerion-iPhone4S com.apple.launchd[1] (com.apple.managedconfiguration.mdmd[11206]) <Warning>: (com.apple.managedconfiguration.mdmd) Check-in of Mach service failed. Already active: com.apple.managedconfiguration.mdmdpush-prod
+
+
+Apr 29 10:07:44 Evangerion-iPhone4S mdmd[11206] <Warning>: Unable to bootstrap_check_in() to namedDelegatePort 'com.apple.managedconfiguration.mdmdpush-prod'. APS connections will not persist past process lifetime.
+
+
+Apr 29 10:07:44 Evangerion-iPhone4S mdmd[11206] <Notice>: (Note ) MDM: Network reachability has changed.
+
+
+Apr 29 10:07:44 Evangerion-iPhone4S mdmd[11206] <Notice>: (Note ) MDM: Network reachability has changed.
+
+
+Apr 29 10:07:44 Evangerion-iPhone4S mdmd[11206] <Notice>: (Note ) MDM: Telling MDM Check-In Server about new device token.
+
+
+Apr 29 10:07:44 Evangerion-iPhone4S mdmd[11206] <Notice>: (Note ) MC: Redirected permanently to URL: https://www.anetm.com/dav/
+
+
+Apr 29 10:07:45 Evangerion-iPhone4S mdmd[11206] <Notice>: (Note ) MDM: Transaction completed. Status: 200
+
+
+Apr 29 10:07:45 Evangerion-iPhone4S mdmd[11206] <Notice>: (Note ) MDM: Telling MDM Check-In Server about new device token.
+
+
+Apr 29 10:07:45 Evangerion-iPhone4S mdmd[11206] <Notice>: (Note ) MC: Redirected permanently to URL: https://www.anetm.com/dav/
+
+
+Apr 29 10:07:45 Evangerion-iPhone4S mdmd[11206] <Notice>: (Note ) MDM: Transaction completed. Status: 200
+
+
+Apr 29 10:07:45 Evangerion-iPhone4S mdmd[11206] <Notice>: (Note ) MDM: Telling MDM Check-In Server about new device token.
+
+
+Apr 29 10:07:45 Evangerion-iPhone4S mdmd[11206] <Notice>: (Note ) MC: Redirected permanently to URL: https://www.anetm.com/dav/
+
+
+Apr 29 10:07:46 Evangerion-iPhone4S mdmd[11206] <Notice>: (Note ) MDM: Transaction completed. Status: 200
+
+
+Apr 29 10:07:48 Evangerion-iPhone4S mdmd[11206] <Notice>: (Note ) MDM: mdmd stopping...
+
+
+Apr 29 10:08:44 Evangerion-iPhone4S profiled[11204] <Notice>: (Note ) profiled: Idled.
+
+
+Apr 29 10:08:44 Evangerion-iPhone4S profiled[11204] <Notice>: (Note ) profiled: Service stopping.
+
+
+Apr 29 10:08:56 Evangerion-iPhone4S SpringBoard[15] <Notice>: Posting 'com.apple.iokit.hid.displayStatus' notifyState=0
+
+
+Apr 29 10:08:56 Evangerion-iPhone4S SpringBoard[15] <Notice>: MultitouchHID: detection mode: 3->255
+
+
+Apr 29 10:08:56 Evangerion-iPhone4S SpringBoard[15] <Warning>: MobileSafari[6853]: Could not stat /private/var/tmp/etilqs_Zf7Rojf4wwZ08fI: No such file or directory
+

@@ -1,0 +1,5 @@
+20140219 23:43:43 :HIT!:49.98.172.34 :  SSTKN = 'utL7k4wlnsgdzugLgDCo4XVOPEOt74HI7Bvqy+LENuZN2jbn+TdGy6w9lIUZEHCStQlM6XgGlYU='   and concat(SP5YMD,SP5TIM) >= '2014021923:36:43'  Dumy=end  
+20140219 23:45:33 :Err:0:49.98.172.34 :  SSTKN = ''   and concat(SP5YMD,SP5TIM) >= '2014021923:38:33'  Dumy=end  
+20140219 23:46:19 :Err:0:49.98.172.34 :  SSTKN = ''   and concat(SP5YMD,SP5TIM) >= '2014021923:39:19'  Dumy=end  
+20140219 23:49:23 :Err:0:49.98.172.34 :  SSTKN = ''   and concat(SP5YMD,SP5TIM) >= '2014021923:42:23'  Dumy=end  
+20140219 23:50:18 :Err:0:49.98.172.34 :  SSTKN = ''   and concat(SP5YMD,SP5TIM) >= '2014021923:43:18'  Dumy=end  

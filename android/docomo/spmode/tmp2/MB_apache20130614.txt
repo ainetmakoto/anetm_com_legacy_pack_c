@@ -1,0 +1,8 @@
+20130614 06:18:33 :150.70.172.238 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20130614 06:18:33 :150.70.172.238 :SC=anetm_to06 newif= suid=
+20130614 20:28:02 :202.212.4.172 :SC=anetm_to04 sCptok=49418200012TAR4KsGkNE2KAiL292IkLOraapdgpsrecorderx Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20130614 20:28:02 :202.212.4.172 :SC=mymenu_to04 newif=1 suid=00012TAR4KsGkNE2KAiL292IkLOra
+20130614 22:27:25 :150.70.97.119 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20130614 22:27:25 :150.70.97.119 :SC=anetm_to06 newif= suid=
+20130614 22:29:18 :150.70.75.161 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20130614 22:29:18 :150.70.75.161 :SC=anetm_to06 newif= suid=

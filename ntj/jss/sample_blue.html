@@ -1,0 +1,3713 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>ebisgao</title>
+
+	<!-- jquery core [css] -->
+	<link rel="stylesheet" type="text/css" href="./jquery-ui-1.9.1.custom/css/ui-lightness/jquery-ui-1.9.1.custom.min.css" />
+
+	<!-- 
+	<link rel="stylesheet" type="text/css" href="./jquery.mobile.custom_1.2.0/jquery.mobile-1.2.0.min.css" />
+	 -->
+	<link rel="stylesheet" type="text/css" href="./jquery.mobile.custom_1.2.0/jquery.mobile-1.2.0.blue.css" />
+
+	<!-- datebox [css] -->
+	<link rel="stylesheet" type="text/css" href="./jqm-datebox_1.1.1/jqm-datebox-1.1.1.css" /> 
+
+	<!-- fullcalender [css] -->
+	<link rel='stylesheet' type='text/css' href='./fullcalendar/fullcalendar.css' />
+	<link rel='stylesheet' type='text/css' href='./fullcalendar/fullcalendar.print.css' media='print' />
+
+	<!-- jquery core [js] -->
+	<script type="text/javascript" src="./jquery_1.8.2/jquery-1.8.2.min.js"></script> 
+	<script type='text/javascript' src="./jquery-ui-1.9.1.custom/js/jquery-ui-1.9.1.custom.min.js"></script>
+	<script type="text/javascript" src="./jquery.mobile.custom_1.2.0/jquery.mobile-1.2.0.min.js"></script>
+
+	<!-- DateBox core [js] -->
+	<script type="text/javascript" src="./jqm-datebox_1.1.1/jqm-datebox-1.1.1.core.min.js"></script>
+	<!-- DateBox CalBox mode -->
+	<script type="text/javascript" src="./jqm-datebox_1.1.1/jqm-datebox-1.1.1.mode.calbox.custom.js"></script>
+	<!-- DateBox DateBox mode -->
+	<script type="text/javascript" src="./jqm-datebox_1.1.1/jqm-datebox-1.1.1.mode.datebox.min.js"></script>
+	<!-- DateBox FlipBox mode -->
+	<script type="text/javascript" src="./jqm-datebox_1.1.1/jqm-datebox-1.1.1.mode.flipbox.min.js"></script>
+	<!-- 以下は日本語表記のために必要 -->
+	<script type="text/javascript" src="./jqm-datebox_1.1.1/jquery.mobile.datebox.i18n.ja.utf8.js"></script>
+
+	<!-- fullcalender [js] -->
+	<script type='text/javascript' src='./fullcalendar/fullcalendarCustom.js'></script>
+
+	<!-- 以下はjqplot -->
+	<!--[if lt IE 9]>
+	    <script type="text/javascript" src="./jqplot/excanvas.min.js"></script>
+	<![endif]-->
+	<script type="text/javascript" src="./jqplot/jquery.jqplot.min.js"></script>
+	<script type="text/javascript" src="./jqplot/plugins/jqplot.barRenderer.min.js"></script>
+	<script type="text/javascript" src="./jqplot/plugins/jqplot.categoryAxisRenderer.min.js"></script>
+	<!-- なぜかエラーになる。
+	<script type="text/javascript" src="./jqplot/plugins/jqplot.enhancedLegendRenderer.min.js></script>
+	 -->
+	<link rel="stylesheet" type="text/css" href="./jqplot/jquery.jqplot.min.css" />
+
+	<!-- 外部利用のJS -->
+	<script type="text/javascript" src="./format.js"></script>
+	<script type="text/javascript" src="./md5.js"></script>
+	<script type="text/javascript" src="./cryptico/cryptico.min.js"></script>
+
+	<!-- sample.html用 -->
+	<script  type="text/javascript">
+		var HOME_PAGE = "#portalpage";
+	</script>
+	<script type="text/javascript" src="./sample_common.js"></script>
+	<script type="text/javascript" src="./sample_jqm_initialize.js"></script>
+	<script type="text/javascript" src="./sample_jqm_common.js"></script>
+	<script type="text/javascript" src="./sample_jqm_schedule.js"></script>
+	<script type="text/javascript" src="./sample_jqm_negotiation.js"></script>
+	<script type="text/javascript" src="./sample_jqm_calculation.js"></script>
+<style type="text/css">
+<!--
+.wordbreak{
+overflow: visible;
+white-space: normal;
+}
+
+.ui-field-contain, fieldset.ui-field-contain {
+	padding: 0 0; margin: 0; border-width: 0 0 1px 0; overflow: visible;
+}
+
+/* 商談情報ページのインジケータを狭くする */
+A { text-decoration: none; }
+
+/* ヘッダボタンを狭くする
+.ui-header .ui-btn-inner,
+.ui-header .ui-btn-icon-top 
+.ui-btn-inner, .ui-header 
+.ui-btn-icon-right 
+.ui-btn-inner, 
+.ui-header .ui-btn-icon-bottom .ui-btn-inner, 
+.ui-header .ui-btn-icon-left .ui-btn-inner {
+	padding-top: 5px !important;
+	padding-bottom: 5px !important;
+}
+ */
+
+#calendar {
+	margin: 0 auto;
+	text-align: center;
+	font-size: 12px;
+}
+:disabled { background-color: #cccccc; color: #00ffff;}
+
+.ui-pageNAMI {
+    background: transparent url(./images/background_wave2.png);
+
+}
+
+/* 集計表を狭くする */
+.calctablepage_title
+ {
+	border-top: 1px solid #993333;
+	border-right: 0px solid #999933;
+	border-bottom: 1px solid #333399;
+	border-left: 0px solid #339933;
+	background-color: #696969;
+	color: #fffafa;
+	font-size:small;
+	font-weight: normal;
+	
+}
+.calctablepage_th {
+	border-top: 1px solid #993333;
+	border-right: 0px solid #999933;
+	border-bottom: 1px solid #333399;
+	border-left: 0px solid #339933;
+	background-color: #3333ff;
+	color: #fffafa;
+	font-size:small;
+	font-weight: normal;
+	
+}
+.calctablepage_trOddRow {
+	border-top: 1px solid #993333;
+	border-right: 0px solid #999933;
+	border-bottom: 1px solid #333399;
+	border-left: 0px solid #339933;
+	background-color: #fffafa;
+	font-size:small;
+	font-weight: normal;
+}
+.calctablepage_trEvenRow {
+	border-top: 1px solid #993333;
+	border-right: 0px solid #999933;
+	border-bottom: 1px solid #333399;
+	border-left: 0px solid #339933;
+	background-color: #9999ff;
+	color: #fffafa;
+	font-size:small;
+	font-weight: normal;
+}
+.calctablepage_commandButtonRow {
+	border-top: 0px;
+	border-right: 0px;
+	border-bottom: 0px;
+	border-left: 0px;
+	font-size:small;
+	font-weight: normal;
+}
+.trOddRow {
+}
+
+/* 商談タブのカスケードタブ */
+.selectTab {
+	background: #eeee80;
+}
+
+/* 商談タブ */
+.salesField {
+	background: #fffff0;
+}
+
+.costField {
+	background: #0099ff; color:#fffff0
+}
+
+-->
+</style>
+
+<style type="text/css">
+<!--
+ul.icon-menu {
+    display: none;
+}
+ul.negotiation_sub_menu {
+    display: none;
+}
+-->
+</style>
+
+<style type="text/css">
+<!-- ボタンのアイコン変更に挑戦
+.ui-icon-myapp-custom {
+	background: url("custom.png") no-repeat rgba(0, 0, 0, 0.4) !important;
+}
+@media only screen and (-webkit-min-device-pixel-ratio: 2) {
+	// declarations go here
+	.ui-icon-myapp-custom {
+		background: url("custom_2x.png") no-repeat rgba(0, 0, 0, 0.4) !important;
+		background-size: 18px 18px;
+	}
+	// more declarations here
+}
+-->
+
+</style>
+
+</head>
+
+<body>
+
+<!--
+  * ログイン/ログアウト設定ページ basic
+  *~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<div id="environmentpage" data-role="page" data-theme="c" data-title="ログイン" style="position:static" data-add-back-btn="false" data-back-btn-text="戻る">
+	<div data-role="header" data-theme="g" data-position="fixed" data-tap-toggle="false" class="ui-bar-b">
+		<!--
+		<h1 id="header_loginout">ログイン</h1>
+		-->
+		<img src='./images/ebisgaoLOGO.png' alt='ebisgao' width='100%' height='100%' style='opacity: 1.0; margin: 0 auto;'>
+	</div>
+	<br>
+	<div data-role="fieldcontain" data-theme="c" style="border:0px;">
+		<div class="ui-grid ui-bar ui-bar-c" style="border:0px;">
+			<label for="loginID-environmentpage" class="cssTextLabelSize">ログインID</label>
+			<input type="text" id="loginID-environmentpage" name="LoginID" value="nezu" size="24" autocomplete="on" placeholder="ログインID"/>
+		</div>
+		<div class="ui-grid ui-bar ui-bar-c" style="border:0px;">
+			<label for="loginPWD-environmentpage">パスワード</label>
+			<input type="password" class="cssTextSize" id="loginPWD-environmentpage" name="LoginPWD" value="nz-land555" size="24" autocomplete="on" placeholder="パスワード"/>
+		</div>
+		<div class="ui-bar ui-bar ui-bar-c" style="border:0px;">
+			<label for="auto_login" style="font-weight:normal;">自動ログイン設定</label><br>
+			<select name="auto_login" data-role="slider" >
+				<option value="no">未設定</option>
+				<option value="yes" selected>設定中</option>
+			</select>
+		</div>
+		<br>
+	</div>
+	<br/><span>PassPhrase:<span id='PassPhrase'>nezu@cec-ltd.co.jp</span></span>
+	<br/><span>Bit length:<span id='BitLength'>512</span></span>
+	<br/><span>MattsRSAkey    :<span id='MattsRSAkey'></span></span>
+	<br/><span>MattsPublicKey :<span id='MattsPublicKey'></span></span>
+	<br/><span>EncryptionResult :<span id='EncryptionResult'></span></span>
+	<br/><span>DecryptionResult :<span id='DecryptionResult'></span></span>
+	<div data-role="footer" data-position="fixed" data-tap-toggle="false" class="ui-bar-b">
+		<br>
+		<div class="ui-grid-a">
+			<div class="ui-block-a" style="width:100%; text-align:center;">
+				<span id="login_message" style="width:100%; text-align:center; font-weight:bold;">ログインしますか？</span>
+			</div>
+		</div>
+		<br>
+		<div data-role="navbar" data-iconpos="left">
+			<ul>
+				<li><a href="#" id="loginoutok" data-icon="check" class="ui-btn-active">OK</a></li>
+				<li><a href="#" id="loginoutcancel" data-icon="delete">ｷｬﾝｾﾙ</a></li>
+			</ul>
+		</div> 
+	</div> 
+</div>
+
+<!--
+  * ポータルトップメニューページ（ナビゲーションメニュー版）
+  *~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<div id="portalpage" data-role="page" data-theme="c" data-title="ebisgao" style="position:static" class='ui-pageNAMI'>
+	<div data-role="header" data-theme="g" data-position="fixed" style="background:#00000">
+		<a href="#" id='icon-menu-nav-portalpage' submenuid='portalpage-menu-sub' class="ui-btn-left" data-iconpos="notext" data-icon="grid">ﾒﾆｭｰ</a>
+		<img src='./images/ebisgaoLOGO.png' alt='ebisgao' width='100%' height='40px' style='opacity: 1.0; margin: 0 auto;'>
+		<a href="#" id="login-portalpage" class="ui-btn-right" data-iconpos="notext" data-icon="gear" data-theme="a">ログイン中</a>
+		<div data-role="navbar" data-iconpos="left">
+			<ul class="icon-menu" id="portalpage-menu-sub">
+				<li><a href="#schedulecalendarpage" data-icon=""  data-mini="true" data-iconpos="notext" id='menuicon_submenuitem_schedulecalendarpage-portalpage'>
+					<img src='./images/menu_sch.png' width='50' height='50' alt='スケジュール' style='position:center; opacity: 1.0;'>
+					</a></li>
+				<li><a href="#negotiationlistpage"  data-icon=""  data-mini="true" data-iconpos="notext" id='menuicon_submenuitem_negotiationlistpage-portalpage'>
+					<img src='./images/menu_busi.png' width='50' height='50' alt='商談一覧' style='position:center; opacity: 1.0;'>
+					</a></li>
+				<li><a href="#calcconditionpage"    data-icon=""  data-mini="true" data-iconpos="notext" id='menuicon_submenuitem_calcconditionpage-portalpage'>
+					<img src='./images/menu_sum.png' width='50' height='50' alt='集計' style='position:center; opacity: 1.0;'>
+					</a></li>
+				<li><a href="#"                     data-icon=""  data-mini="true" data-iconpos="notext" id='menuicon_submenuitem_portalpage-portalpage'>
+					<img src='./images/menu_chk.png' width='50' height='50' alt='アラームリスト' style='position:center; opacity: 1.0;'>
+					</a></li>
+			</ul>
+		</div>
+	</div>
+	<div data-role="fieldcontain" data-theme="c" style="border:0px;">
+		<br/><br/><br/><br/>
+		<div data-role="collapsible-set">
+			<div data-role="collapsible" data-collapsed="true" data-content-theme="c">
+				<h3><span>活動報告未作成 </span><span id="alermreportscount" style="font-size:small; color:red; float:right;">3</span></h3>
+				<ul id="portalpage_alerm_report_list" data-role="listview">
+			  		<li>
+						<a href='#schedulereportpage' data-mini="true" scheduleId='sche_nez_20121117103132003'>
+							<h3>北海道海洋物産「海の家」</h3>
+							<p>アザラシ観光タワー建設商談</p>
+							<p class='ui-li-aside' style='width:25%'><span>11/09</span><br><span>14:00</span></p>
+						</a>
+					</li>
+			  		<li>
+						<a href='#schedulereportpage' data-mini="true" scheduleId='sche_nez_20121117103132002'>
+							<h3>北海道海洋物産「海の家」</h3>
+							<p>アザラシ観光タワー建設商談</p>
+							<p class='ui-li-aside' style='width:25%'><span>11/07</span><br><span>10:00</span></p>
+						</a>
+					</li>
+			  		<li>
+						<a href='#schedulereportpage' data-mini="true" scheduleId='sche_nez_20121117103132001'>
+							<h3>北海道海洋物産「海の家」</h3>
+							<p>アザラシ観光タワー建設商談</p>
+							<p class='ui-li-aside' style='width:25%'><span>11/05</span><br><span>09:00</span></p>
+						</a>
+					</li>
+				</ul> 
+			</div>
+		</div>
+		<div data-role="collapsible-set">
+			<div data-role="collapsible" data-collapsed="true" class="" data-content-theme="c">
+				<h3><span>要チェック商談</span>
+					<span id="alermnegotiationscount-portalpage" style="font-size:small; color:red; float:right;"></span>
+				</h3>
+				<ul id="alerm_negotiation_list-portalpage" data-role="listview">
+				</ul> 
+			</div>
+		</div>
+		<br/>
+		<div data-role="collapsible-set" data-content-theme="c">
+			<div data-role="collapsible" data-collapsed="true">
+				<h3><span>活動報告通知 </span><span id="changeschedulecount" style="color:red;  float:right;"></span></h3>
+				<ul id="portalpage_change_schedule_list" data-role="listview">
+				</ul> 
+			</div>
+		</div>
+		<div data-role="collapsible-set" data-content-theme="c">
+			<div data-role="collapsible" data-collapsed="true">
+				<h3><span>商談情報変更通知 </span><span id="changenegotiationscount" style="color:red;  float:right;"></span></h3>
+				<ul id="portalpage_change_negotiation_list" data-role="listview">
+				</ul> 
+			</div>
+		</div>
+		<br><br><br><br>
+		<div style='width: 100%;'>
+			<div style='width: 40%; margin: 0 auto;'>
+				<img src='./images/dancing_seabream.gif' width='100' height='100' alt='ebisgao' style='opacity: 0.5;'>
+			</div>
+		</div>
+	</div>
+	<!--
+	<div data-role="footer" data-theme="g" data-position="fixed" data-tap-toggle="false" class="ui-bar-b">
+		<div data-role="collapsible-set">
+			<div data-role="collapsible" data-collapsed="true">
+				<h3><span>お知らせ </span><span id="newscount" style="color:red;  float:right;"></span></h3>
+				<ul id="newslist" data-role="listview">
+				</ul> 
+			</div>
+		</div>
+	</div>
+	-->
+</div>
+
+<!--
+  * スケジュールカレンダページ
+  *~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<div id="schedulecalendarpage" data-role="page" data-theme="c" data-title="スケジュール" style="position:static" data-add-back-btn="false" data-back-btn-text="戻る">
+	<div data-role="header" data-theme="g" data-position="fixed" data-tap-toggle="false">
+		<a href="#" id='icon-menu-nav-schedulecalendarpage' submenuid='schedulecalendarpage-menu-sub' class="ui-btn-left" data-iconpos="notext" data-icon="grid">ﾒﾆｭｰ</a>
+		<h1>スケジュール</h1>
+		<a href="#" class="ui-btn-right" data-icon="home" data-iconpos="notext" id="returnhome-schedulecalendarpage">Home</a>
+		<div data-role="navbar" data-iconpos="left">
+			<ul class="icon-menu" id="schedulecalendarpage-menu-sub">
+				<li><a href="#"                     data-icon=""  data-mini="true" data-iconpos="notext" id='menuicon_submenuitem_schedulecalendarpage-schedulecalendarpage'>
+					<img src='./images/menu_sch.png' width='50' height='50' alt='スケジュール' style='position:center; opacity: 1.0;'>
+					</a></li>
+				<li><a href="#negotiationlistpage"  data-icon=""  data-mini="true" data-iconpos="notext" id='menuicon_submenuitem_negotiationlistpage-schedulecalendarpage'>
+					<img src='./images/menu_busi.png' width='50' height='50' alt='商談一覧' style='position:center; opacity: 1.0;'>
+					</a></li>
+				<li><a href="#calcconditionpage"    data-icon=""  data-mini="true" data-iconpos="notext" id='menuicon_submenuitem_calcconditionpage-schedulecalendarpage'>
+					<img src='./images/menu_sum.png' width='50' height='50' alt='集計' style='position:center; opacity: 1.0;'>
+					</a></li>
+				<li><a href="#portalpage"           data-icon=""  data-mini="true" data-iconpos="notext" id='menuicon_submenuitem_portalpage-schedulecalendarpage'>
+					<img src='./images/menu_chk.png' width='50' height='50' alt='アラームリスト' style='position:center; opacity: 1.0;'>
+					</a></li>
+			</ul>
+		</div>
+	</div>
+	<div data-role="fieldcontain" data-theme="c" style="border:0px;">
+		<div id="calendar"></div>
+		<div>
+			<ul id="calendar_listview" data-role="listview">
+				<li>
+					<a href='#' id="calendar_scheduleid" name='branchSchedulePage' scheduleId='' negotiationId=''>
+						<h1 id="calendar_customers"></h1>
+						<p id="calendar_negotiationname"></p>
+						<p id="calendar_datetime" name='setupScheduleDatetime' startDatetime="" endDatetime="" allDay=""></p>
+					</a>
+				</li>
+			</ul>
+		</div>
+	</div>
+	<div data-role="footer" data-theme="g" data-position="fixed" data-tap-toggle="false">
+		<div data-role="navbar" data-iconpos="left">
+			<ul>
+				<li><a href="#" id="calendar_button_year" data-icon="home"  data-mini="true" data-iconpos="notext">月</a></li>
+				<li><a href="#" id="calendar_button_month" data-icon="plus" data-mini="true" data-iconpos="notext">週</a></li>
+				<li><a href="#" id="calendar_button_day" data-icon="minus" data-mini="true" data-iconpos="notext">日</a></li>
+				<li><a href="#" id="calendar_button_list" data-icon="grid" data-mini="true" data-iconpos="notext">TODO</a></li>
+			</ul>
+		</div> 
+	</div>
+</div>
+
+<!--
+  * 予定一覧ページ
+  *~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<div id="schedulelistpage" data-role="page" data-theme="c" data-title="スケジュール" style="position:static" data-add-back-btn="false" data-back-btn-text="戻る">
+	<div data-role="header" data-theme="g" data-position="fixed" data-tap-toggle="false">
+		<a href="#" id='icon-menu-nav-schedulelistpage' submenuid='schedulelistpage-menu-sub' class="ui-btn-left" data-iconpos="notext" data-icon="grid">ﾒﾆｭｰ</a>
+		<h1>予定一覧</h1>
+		<a href="#" class="ui-btn-right" data-icon="home" data-iconpos="notext" id="returnhome-schedulelistpage">Home</a>
+		<div data-role="navbar" data-iconpos="left">
+			<ul class="icon-menu" id="schedulelistpage-menu-sub">
+				<li><a href="#"                     data-icon=""  data-mini="true" data-iconpos="notext" id='menuicon_submenuitem_schedulecalendarpage-schedulelistpage'>
+					<img src='./images/menu_sch.png' width='50' height='50' alt='スケジュール' style='position:center; opacity: 1.0;'>
+					</a></li>
+				<li><a href="#negotiationlistpage"  data-icon=""  data-mini="true" data-iconpos="notext" id='menuicon_submenuitem_negotiationlistpage-schedulelistpage'>
+					<img src='./images/menu_busi.png' width='50' height='50' alt='商談一覧' style='position:center; opacity: 1.0;'>
+					</a></li>
+				<li><a href="#calcconditionpage"    data-icon=""  data-mini="true" data-iconpos="notext" id='menuicon_submenuitem_calcconditionpage-schedulelistpage'>
+					<img src='./images/menu_sum.png' width='50' height='50' alt='集計' style='position:center; opacity: 1.0;'>
+					</a></li>
+				<li><a href="#portalpage"           data-icon=""  data-mini="true" data-iconpos="notext"  id='menuicon_submenuitem_portalpage-schedulelistpage'>
+					<img src='./images/menu_chk.png' width='50' height='50' alt='アラームリスト' style='position:center; opacity: 1.0;'>
+					</a></li>
+			</ul>
+		</div>
+		<div class="ui-grid-a ui-bar-c" style="width:100%; border:0px;">
+			<div class="ui-block-a" style="width:20%; text-align:center;">
+				<a href="#" data-role="button" data-icon="arrow-l"  data-iconpos="left" data-mini="true" style="padding: 1 1; margin: 0; border-width: 0 0 0px 0; overflow: visible;">前週</a>
+			</div>
+			<div class="ui-block-b" style="width:60%; vertical-align:bottom text-align:center;" id="currentweek_schedulelistpage">
+				&nbsp;
+			</div>
+			<div class="ui-block-c" style="width:20%; text-align:center;">
+				<a href="#" data-role="button" data-icon="arrow-r" data-iconpos="right" data-mini="true" style="padding: 1 1; margin: 0; border-width: 0 0 0px 0; overflow: visible;">次週</a>
+			</div>
+		</div>
+	</div>
+	<div data-role="fieldcontain" data-theme="c" style="border:0px;">
+		<ul id="schedulelistpage_list" data-role="listview">
+		</ul> 
+	</div>
+	<div data-role="footer" data-theme="g" data-position="fixed" data-tap-toggle="false">
+		<div data-role="navbar" data-iconpos="left">
+			<ul>
+				<li><a href="#" id="schedulelistpage_button_year"   data-icon="home"  data-mini="true" data-iconpos="notext">月</a></li>
+				<li><a href="#" id="schedulelistpage_button_month"  data-icon="plus"  data-mini="true" data-iconpos="notext">週</a></li>
+				<li><a href="#" id="schedulelistpage_button_day"    data-icon="minus" data-mini="true" data-iconpos="notext">日</a></li>
+				<li><a href="#" id="schedulelistpage_button_apend"  data-icon="plus"  data-mini="true" data-iconpos="notext">新規</a></li>
+			</ul>
+		</div> 
+	</div>
+</div>
+
+<!--
+  * 商談一覧ページ
+  *~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<div id="negotiationlistpage" data-role="page" data-theme="c" data-title="商談一覧" style="position:static" data-add-back-btn="false" data-back-btn-text="戻る">
+	<div data-role="header" data-theme="g" data-position="fixed" data-tap-toggle="false">
+		<a href="#" id='icon-menu-nav-negotiationlistpage' submenuid='negotiationlistpage-menu-sub' class="ui-btn-left" data-iconpos="notext" data-icon="grid">ﾒﾆｭｰ</a>
+		<h1>商談一覧</h1>
+		<a href="#" class="ui-btn-right" data-icon="home" data-iconpos="notext" id="returnhome-negotiationlistpage">Home</a>
+		<div data-role="navbar" data-iconpos="left">
+			<ul class="icon-menu" id="negotiationlistpage-menu-sub">
+				<li><a href="#schedulecalendarpage" data-icon=""  data-mini="true" data-iconpos="notext" id='menuicon_submenuitem_schedulecalendarpage-negotiationlistpage'>
+					<img src='./images/menu_sch.png' width='50' height='50' alt='スケジュール' style='position:center; opacity: 1.0;'>
+					</a></li>
+				<li><a href="#"                     data-icon=""  data-mini="true" data-iconpos="notext" id='menuicon_submenuitem_negotiationlistpage-negotiationlistpage'>
+					<img src='./images/menu_busi.png' width='50' height='50' alt='商談一覧' style='position:center; opacity: 1.0;'>
+					</a></li>
+				<li><a href="#calcconditionpage"    data-icon=""  data-mini="true" data-iconpos="notext" id='menuicon_submenuitem_calcconditionpage-negotiationlistpage'>
+					<img src='./images/menu_sum.png' width='50' height='50' alt='集計' style='position:center; opacity: 1.0;'>
+					</a></li>
+				<li><a href="#portalpage"           data-icon=""  data-mini="true" data-iconpos="notext" id='menuicon_submenuitem_portalpage-negotiationlistpage'>
+					<img src='./images/menu_chk.png' width='50' height='50' alt='アラームリスト' style='position:center; opacity: 1.0;'>
+					</a></li>
+			</ul>
+		</div>
+		<div class="ui-grid-a ui-bar-b" style="width:100%; border:0px;">
+			<div class="ui-block-a" style="width:50%; text-align:center;">
+				<a href="#negotiationbasepage" name="newNegotiationItem" data-role="button" data-icon="check"   data-iconpos="left"  data-mini="true" style="padding: 1 1; margin: 0; border-width: 0 0 0px 0; overflow: visible;">新規商談</a>
+			</div>
+			<div class="ui-block-b" style="width:50%; text-align:center;" id="currentweek_schedulelistpage">
+				<a href="#negotiationsearchpage"   name="negotiationsearchpage" data-role="button" data-icon="search"  data-iconpos="right" data-mini="true" style="padding: 1 1; margin: 0; border-width: 0 0 0px 0; overflow: visible;">検索</a>
+			</div>
+		</div>
+	</div>
+	<div data-role="fieldcontain" data-theme="c" style="border:0px;">
+		<br>
+		<ul id="negotiation_list-negotiationlistpage" data-role="listview" data-filter="true">
+		</ul> 
+	</div>
+	<div data-role="footer" data-theme="g" data-position="fixed" data-tap-toggle="false">
+	</div>
+</div>
+
+<!--
+  * 商談基本ページ
+  *~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<div id="negotiationbasepage" name="negotiationpage" data-role="page" data-theme="c" data-title="担当商談" style="position:static" data-add-back-btn="false" data-back-btn-text="戻る">
+	<div data-role="header" data-theme="g" data-theme="g" data-position="fixed" data-tap-toggle="false">
+		<a href="#" class="ui-btn-left" data-icon="home" data-iconpos="notext" id="returnhome-negotiationbasepage">Home</a>
+		<h1 id="pagetitle_negotiationbasepage" class="wordbreak">商談基本</h1>
+		<a href="#" class="ui-btn-right" data-icon="back" data-iconpos="notext" id="returnbacklist-negotiationbasepage">戻る</a>
+		<div class="ui-grid-b" style="width:100%; border:0px;">
+			<div class="ui-block-a">
+				<a href="#" id="negotiation_undo-negotiationbasepage" data-role="button" data-icon="refresh"  data-iconpos="left" data-mini="true" style="padding: 1 1; margin: 0; border-width: 0 0 0px 0; overflow: visible;">やり直し</a>
+			</div>
+			<div class="ui-block-b">
+				<a href="#" id="negotiation_delete-negotiationbasepage" data-role="button" data-icon="delete"  data-iconpos="right" data-mini="true" style="padding: 1 1; margin: 0; border-width: 0 0 0px 0; overflow: visible;">削除</a>
+			</div>
+			<div class="ui-block-c">
+				<a href="#" id="negotiation_regist-negotiationbasepage" data-role="button" data-icon="check"   data-iconpos="right"  data-mini="true" style="padding: 1 1; margin: 0; border-width: 0 0 0px 0; overflow: visible;">登録</a>
+			</div>
+		</div>
+	</div>
+	<div data-role="fieldcontain" data-theme="c" style="border:0px;" id="newnegotiationpage_fieldcontain_1">
+		<div class="ui-grid ui-bar ui-bar-c" style="border:0px;">
+			<label for="BUSINESS_ID-negotiationbasepage" class="cssTextLabelSize">商談名</label>
+			<input type="text" id="BUSINESS_ID-negotiationbasepage" name="BUSINESS_NAME" value="" BUSINESS_ID="" REVISION="" autocomplete="on" placeholder="商談名を設定してください" style="text-align:center" />
+		</div>
+		<div class="ui-grid ui-bar ui-bar-c" style="border:0px;">
+			<label for="CLIENT_ID-negotiationbasepage" class="cssTextLabelSize">顧客名</label>
+			<input type="text" id="CLIENT_ID-negotiationbasepage" name="CLIENT_NAME" value="" CLIENT_ID="" REVISION="" autocomplete="on" placeholder="顧客名を設定してください" style="text-align:center" />
+		</div>
+		<div class="ui-grid-a ui-bar ui-bar-c" style="border:0px;">
+			<div class="ui-block-a" style="width:30%; text-align:left;">
+				<label for="STAGE-negotiationbasepage" class="cssTextLabelSize">ステージ</label>
+			</div>
+			<div class="ui-block-b" style="width:70%; text-align:center;">
+				<select id="STAGE-negotiationbasepage" name="STAGE-negotiationbasepage" data-native-menu="false">
+					<optgroup label="商談ステージ">
+						<option value="salesstage_excavation">商談発掘</option>
+						<option value="salesstage_organized">商談情報整理</option>
+						<option value="salesstage_proposal">提案</option>
+						<option value="salesstage_presentsestimates">見積り提示</option>
+						<option value="salesstage_contractprocedures">契約手続き</option>
+						<option value="salesstage_contract">契約</option>
+						<option value="salesstage_loss">失注</option>
+					</optgroup>
+				</select>
+			</div>
+		</div>
+		<div class="ui-grid-a ui-bar ui-bar-c" style="border:0px;">
+			<div class="ui-block-a" style="width:50%; text-align:center;">
+				<label for="PRIORITY-negotiationbasepage" class="cssTextLabelSize">優先度</label>
+			</div>
+			<div class="ui-block-b" style="width:50%; text-align:center;">
+				<label for="RANK-negotiationbasepage" class="cssTextLabelSize">ランク</label>
+			</div>
+			<div class="ui-block-a" style="width:50%; text-align:center;">
+				<select id="PRIORITY-negotiationbasepage" name="PRIORITY-negotiationbasepage" data-native-menu="false">
+					<optgroup label="優先度">
+						<option value="priority_toppriority">最優先</option>
+						<option value="priority_high">高</option>
+						<option value="priority_midium">中</option>
+						<option value="priority_low">低</option>
+					</optgroup>
+				</select>
+			</div>
+			<div class="ui-block-b" style="width:50%; text-align:center;">
+				<select id="RANK-negotiationbasepage" name="RANK-negotiationbasepage" data-native-menu="false">
+					<optgroup label="商談ランク">
+						<option value="A">A</option>
+						<option value="B">B</option>
+						<option value="C">C</option>
+						<option value="D">D</option>
+						<option value="E">E</option>
+						<option value="F">F</option>
+						<option value="FT">FT</option>
+						<option value="Z">Z</option>
+					</optgroup>
+				</select>
+			</div>
+		</div>
+		<div class="ui-grid-a ui-bar ui-bar-c" style="border:0px;">
+			<div class="ui-block-a" style="width:30%; text-align:left;">
+				<label for="ORDER_TIME-negotiationbasepage" class="cssTextLabelSize">受注時期</label>
+			</div>
+			<div class="ui-block-b" style="width:70%; text-align:center;">
+				<input type="text" id="ORDER_TIME-negotiationbasepage" name="ORDER_TIME" data-role="datebox" data-options='{"mode":"calbox", "themeDateToday":"e", "lockInput":true, "useModal":true}' value=""  style="text-align:center;" actionTiming="doBlur"/>
+			</div>
+		</div>
+		<div class="ui-grid-a ui-bar ui-bar-c" style="border:0px;">
+			<div class="ui-block-a" style="width:30%; text-align:left;">
+				<label for="ORDER_AMOUNT-negotiationbasepage" class="cssTextLabelSize">受注金額</label>
+			</div>
+			<div class="ui-block-b" style="width:70%; text-align:center;">
+				<input type="text" id="ORDER_AMOUNT-negotiationbasepage" name="ORDER_AMOUNT" value="" size="10" autocomplete="on" placeholder="受注金額を入力してください" style="text-align:center" actionTiming="doBlur" editType="money"/>
+			</div>
+		</div>
+	</div>
+	<div data-role="footer" data-theme="g" data-position="fixed" data-tap-toggle="false">
+		<div data-role="navbar" data-iconpos="left">
+			<ul class="negotiation_sub_menu" id="newnegotiation_submenu-negotiationbasepage">
+				<li><a href="#" menutype="negotiation_sub_menu" transpage=""                        data-transition="slide"  class="selectTab">基本</a></li>
+				<li><a href="#" menutype="negotiation_sub_menu" transpage="negotiationdetailpage_1" data-transition="slide">詳細</a></li>
+				<li><a href="#" menutype="negotiation_sub_menu" transpage="negotiationcostplanpage" data-transition="slide">原価</a></li>
+				<li><a href="#" menutype="negotiation_sub_menu" transpage="negotiationcheckpage_1"  data-transition="slide">チェック</a></li>
+			</ul>
+		</div> 
+		<div data-role="navbar" data-iconpos="left">
+			<ul>
+				<li><a href="#" menutype="negotiation_main_menu" transpage=""                        class="selectTab" submenuid='newnegotiation_submenu-negotiationbasepage'>商談</a></li>
+				<li><a href="#" menutype="negotiation_main_menu" transpage="negotiationvisitlogpage" data-transition="slide">履歴</a></li>
+				<li><a href="#" menutype="negotiation_main_menu" transpage="schedulereportpage"      data-transition="slide">報告</a></li>
+				<li><a href="#" menutype="negotiation_main_menu" transpage="newschedulepage"         data-transition="slide">予定</a></li>
+			</ul>
+		</div> 
+	</div>
+</div>
+
+<!* アニメーションページ -->
+<div data-role="page" id="salesstage_contract_dialog">
+	<div data-role="header" data-theme="g" >
+		<h1>Dialog</h1>
+	</div>
+	<div data-role="content">
+		<p><span style="color:red; text-align:center;">ご契約、おめでとーございます。</span></p>
+		<div style='width: 100%;'>
+			<div style='width: 40%; margin: 0 auto;'>
+				<img id="negotiation_salesstage_contract_image" src='./images/negotiation_salesstage_contract.gif' width='100' height='100' alt='' style='position:center; opacity: 1.0;'>
+			</div>
+		</div>
+	</div>
+</div> 
+
+<!--
+  * 商談詳細ページ１
+  *~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<div id="negotiationdetailpage_1" name="negotiationpage" data-role="page" data-theme="c" data-title="担当商談" style="position:static" data-add-back-btn="false" data-back-btn-text="戻る">
+	<div data-role="header" data-theme="g" data-position="fixed" data-tap-toggle="false">
+		<a href="#" class="ui-btn-left" data-icon="home" data-iconpos="notext" id="returnhome-negotiationdetailpage_1">Home</a>
+		<h1 name="pagetitle_negotiationdetailpage" class="wordbreak">担当商談</h1>
+		<a href="#" class="ui-btn-right" data-icon="back" data-iconpos="notext" id="returnbacklist-negotiationdetailpage_1">戻る</a>
+		<div class="ui-grid-b" style="width:100%; border:0px;">
+			<div class="ui-block-a">
+				<a href="#" id="negotiation_undo-negotiationdetailpage_1" data-role="button" data-icon="refresh"  data-iconpos="left" data-mini="true" style="padding: 1 1; margin: 0; border-width: 0 0 0px 0; overflow: visible;">やり直し</a>
+			</div>
+			<div class="ui-block-b">
+				<a href="#" id="negotiation_delete-negotiationdetailpage_1" data-role="button" data-icon="delete"  data-iconpos="right" data-mini="true" style="padding: 1 1; margin: 0; border-width: 0 0 0px 0; overflow: visible;">削除</a>
+			</div>
+			<div class="ui-block-c">
+				<a href="#" id="negotiation_regist-negotiationdetailpage_1" data-role="button" data-icon="check"   data-iconpos="right"  data-mini="true" style="padding: 1 1; margin: 0; border-width: 0 0 0px 0; overflow: visible;">登録</a>
+			</div>
+		</div>
+		<div class="ui-bar-c" style="border:0px; text-align:right;">
+				<span><a href="#">●</a></span>&nbsp;&nbsp;&nbsp;
+				<span><a href="#negotiationdetailpage_2" data-transition="slide">○</a></span>&nbsp;&nbsp;&nbsp;
+				<span><a href="#negotiationdetailpage_3" data-transition="slide">○</a></span>&nbsp;&nbsp;&nbsp;
+				<span><a href="#negotiationdetailpage_4" data-transition="slide">○</a></span>&nbsp;&nbsp;&nbsp;
+				<span><a href="#negotiationdetailpage_5" data-transition="slide">○</a></span>&nbsp;&nbsp;&nbsp;
+		</div> 
+	</div>
+	<div data-role="fieldcontain" data-theme="c" style="border:0px;" id="negotiationdetailpage_fieldcontain_1">
+		<div class="ui-grid ui-bar ui-bar-c" style="border:0px;">
+			<label for="CUTOVER-negotiationdetailpage_1" class="cssTextLabelSize">稼働時期</label>
+			<input name="CUTOVER" id="CUTOVER-negotiationdetailpage_1" type="text" data-role="datebox" data-options='{"mode":"calbox", "themeDateToday":"e", "lockInput":true, "useModal":true}' value=""  style="text-align:center;"/>
+		</div>
+		<div class="ui-grid ui-bar ui-bar-c" style="border:0px;">
+			<label for="INSPECT_TIME-negotiationdetailpage_1" class="cssTextLabelSize">検収予定時期</label>
+			<input name="INSPECT_TIME" id="INSPECT_TIME-negotiationdetailpage_1" type="text" data-role="datebox" data-options='{"mode":"calbox", "themeDateToday":"e", "lockInput":true, "useModal":true}' value=""  style="text-align:center;"/>
+		</div>
+		<div class="ui-grid ui-bar ui-bar-c" style="border:0px;">
+			<label for="PRODUCT_ID-negotiationdetailpage_1" class="cssTextLabelSize">商材</label>
+			<input type="text" id="PRODUCT_ID-negotiationdetailpage_1" name="PRODUCT_NAME" value="" PRODUCT_ID="" autocomplete="on" placeholder="商材を設定してください" style="text-align:center" />
+		</div>
+		<div data-role="none" class="ui-grid ui-bar ui-bar-c" style="border:0px; text-align:left;">
+			<fieldset id="STOCK_KIND-negotiationdetailpage_1" data-role="controlgroup" data-type="horizontal">
+				<legend>スポット区分</legend>
+				<input id="STOCK_KIND-0-negotiationdetailpage_1" name="STOCK_KIND-negotiationdetailpage_1" type="radio" value="0" checked />
+				<label for="STOCK_KIND-0-negotiationdetailpage_1">スポット</label>
+				<input id="STOCK_KIND-1-negotiationdetailpage_1" name="STOCK_KIND-negotiationdetailpage_1" type="radio" value="1" />
+				<label for="STOCK_KIND-1-negotiationdetailpage_1">ストック</label>
+			</fieldset>
+		</div>
+		<div data-role="none" class="ui-grid ui-bar ui-bar-c" style="border:0px; text-align:left;">
+			<fieldset data-role="controlgroup" data-type="horizontal">
+				<legend>ランク滞留アラーム</legend>
+				<input type="checkbox" id="RANK_ALARM-negotiationcheckpage_1" name="RANK_ALARM-negotiationcheckpage_1" class="custom" />  
+				<label for="RANK_ALARM-negotiationcheckpage_1">対象外</label>  
+			</fieldset>  
+		</div>
+	</div>
+	<div data-role="footer" data-theme="g" data-position="fixed" data-tap-toggle="false">
+		<div data-role="navbar" data-iconpos="left">
+			<ul class="negotiation_sub_menu" id="newnegotiation_submenu-negotiationdetailpage_1">
+				<li><a href="#" menutype="negotiation_sub_menu" transpage="negotiationbasepage"      data-transition="slide" data-direction="reverse">基本</a></li>
+				<li><a href="#" menutype="negotiation_sub_menu" transpage=""                         data-transition="slide" class="selectTab">詳細</a></li>
+				<li><a href="#" menutype="negotiation_sub_menu" transpage="negotiationcostplanpage"  data-transition="slide">原価</a></li>
+				<li><a href="#" menutype="negotiation_sub_menu" transpage="negotiationcheckpage_1"   data-transition="slide">チェック</a></li>
+			</ul>
+		</div> 
+		<div data-role="navbar" data-iconpos="left">
+			<ul>
+				<li><a href="#" menutype="negotiation_main_menu" transpage=""                        class="selectTab" submenuid='newnegotiation_submenu-negotiationdetailpage_1'>商談</a></li>
+				<li><a href="#" menutype="negotiation_main_menu" transpage="negotiationvisitlogpage" data-transition="slide">履歴</a></li>
+				<li><a href="#" menutype="negotiation_main_menu" transpage="schedulereportpage"      data-transition="slide">報告</a></li>
+				<li><a href="#" menutype="negotiation_main_menu" transpage="newschedulepage"         data-transition="slide">予定</a></li>
+			</ul>
+		</div> 
+	</div>
+</div>
+
+<!--
+  * 商談詳細ページ２
+  *~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<div id="negotiationdetailpage_2" name="negotiationpage" data-role="page" data-theme="c" data-title="担当商談" style="position:static" data-add-back-btn="false" data-back-btn-text="戻る">
+	<div data-role="header" data-theme="g" data-position="fixed" data-tap-toggle="false">
+		<a href="#" class="ui-btn-left" data-icon="home" data-iconpos="notext" id="returnhome-negotiationdetailpage_2">Home</a>
+		<h1 name="pagetitle_negotiationdetailpage" class="wordbreak">担当商談</h1>
+		<a href="#" class="ui-btn-right" data-icon="back" data-iconpos="notext" id="returnbacklist-negotiationdetailpage_2">戻る</a>
+		<div class="ui-grid-b" style="width:100%; border:0px;">
+			<div class="ui-block-a">
+				<a href="#" id="negotiation_undo-negotiationdetailpage_2" data-role="button" data-icon="refresh"  data-iconpos="left" data-mini="true" style="padding: 1 1; margin: 0; border-width: 0 0 0px 0; overflow: visible;">やり直し</a>
+			</div>
+			<div class="ui-block-b">
+				<a href="#" id="negotiation_delete-negotiationdetailpage_2" data-role="button" data-icon="delete"  data-iconpos="right" data-mini="true" style="padding: 1 1; margin: 0; border-width: 0 0 0px 0; overflow: visible;">削除</a>
+			</div>
+			<div class="ui-block-c">
+				<a href="#" id="negotiation_regist-negotiationdetailpage_2" data-role="button" data-icon="check"   data-iconpos="right"  data-mini="true" style="padding: 1 1; margin: 0; border-width: 0 0 0px 0; overflow: visible;">登録</a>
+			</div>
+		</div>
+		<div class="ui-bar-c" style="border:0px; text-align:right;">
+				<span><a href="#negotiationdetailpage_1" data-transition="slide" data-direction="reverse">○</a></span>&nbsp;&nbsp;&nbsp;
+				<span><a href="#">●</a></span>&nbsp;&nbsp;&nbsp;
+				<span><a href="#negotiationdetailpage_3" data-transition="slide">○</a></span>&nbsp;&nbsp;&nbsp;
+				<span><a href="#negotiationdetailpage_4" data-transition="slide">○</a></span>&nbsp;&nbsp;&nbsp;
+				<span><a href="#negotiationdetailpage_5" data-transition="slide">○</a></span>&nbsp;&nbsp;&nbsp;
+		</div> 
+	</div>
+	<div data-role="fieldcontain" data-theme="c" style="border:0px;" id="negotiationdetailpage_fieldcontain_2">
+		<div class="ui-grid ui-bar ui-bar-c" style="border:0px;">
+			<label for="ORDER_POST_ID-negotiationdetailpage_2" class="cssTextLabelSize">営業担当部署</label>
+			<input type="text" id="ORDER_POST_ID-negotiationdetailpage_2" name="RESPONSIBLE_SECTION_NAME" value="" ORDER_POST_ID="" RESPONSIBLE_SETTEING_ID_ATTR="ORDER_POST_ID" autocomplete="on" placeholder="営業担当部署を設定してください" style="text-align:center" />
+		</div>
+		<div class="ui-grid ui-bar ui-bar-c" style="border:0px;">
+			<label for="ORDER_ID-negotiationdetailpage_2" class="cssTextLabelSize">営業担当者</label>
+			<input type="text" id="ORDER_ID-negotiationdetailpage_2" name="RESPONSIBLE_PERSON_NAME" value="" ORDER_ID="" RESPONSIBLE_SETTEING_ID_ATTR="ORDER_ID" autocomplete="on" placeholder="商談名を設定してください" style="text-align:center" />
+		</div>
+		<div class="ui-grid ui-bar ui-bar-c" style="border:0px;">
+			<label for="ACCEPT_POST_ID-negotiationdetailpage_2" class="cssTextLabelSize">受注担当部署</label>
+			<input type="text" id="ACCEPT_POST_ID-negotiationdetailpage_2" name="RESPONSIBLE_SECTION_NAME" value="" ACCEPT_POST_ID="" RESPONSIBLE_SETTEING_ID_ATTR="ACCEPT_POST_ID" autocomplete="on" placeholder="受注担当部署を設定してください" style="text-align:center" />
+		</div>
+		<div class="ui-grid ui-bar ui-bar-c" style="border:0px;">
+			<label for="SALES_POST_ID-negotiationdetailpage_2" class="cssTextLabelSize">売上担当部署</label>
+			<input type="text" id="SALES_POST_ID-negotiationdetailpage_2" name="RESPONSIBLE_SECTION_NAME" value="" SALES_POST_ID="" RESPONSIBLE_SETTEING_ID_ATTR="SALES_POST_ID" autocomplete="on" placeholder="売上担当部署を設定してください" style="text-align:center" />
+		</div>
+	</div>
+	<div data-role="footer" data-theme="g" data-position="fixed" data-tap-toggle="false">
+		<div data-role="navbar" data-iconpos="left">
+			<ul class="negotiation_sub_menu" id="newnegotiation_submenu-negotiationdetailpage_2">
+				<li><a href="#" menutype="negotiation_sub_menu" transpage="negotiationbasepage"      data-transition="slide" data-direction="reverse">基本</a></li>
+				<li><a href="#" menutype="negotiation_sub_menu" transpage=""                         data-transition="slide" class="selectTab">詳細</a></li>
+				<li><a href="#" menutype="negotiation_sub_menu" transpage="negotiationcostplanpage"  data-transition="slide">原価</a></li>
+				<li><a href="#" menutype="negotiation_sub_menu" transpage="negotiationcheckpage_1"   data-transition="slide">チェック</a></li>
+			</ul>
+		</div> 
+		<div data-role="navbar" data-iconpos="left">
+			<ul>
+				<li><a href="#" menutype="negotiation_main_menu" transpage=""                        class="selectTab" submenuid='newnegotiation_submenu-negotiationdetailpage_2'>商談</a></li>
+				<li><a href="#" menutype="negotiation_main_menu" transpage="negotiationvisitlogpage" data-transition="slide">履歴</a></li>
+				<li><a href="#" menutype="negotiation_main_menu" transpage="schedulereportpage"      data-transition="slide">報告</a></li>
+				<li><a href="#" menutype="negotiation_main_menu" transpage="newschedulepage"         data-transition="slide">予定</a></li>
+			</ul>
+		</div> 
+	</div>
+</div>
+
+<!--
+  * 商談詳細ページ３
+  *~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<div id="negotiationdetailpage_3" name="negotiationpage" data-role="page" data-theme="c" data-title="担当商談" style="position:static" data-add-back-btn="false" data-back-btn-text="戻る">
+	<div data-role="header" data-theme="g" data-position="fixed" data-tap-toggle="false">
+		<a href="#" class="ui-btn-left" data-icon="home" data-iconpos="notext" id="returnhome-negotiationdetailpage_3">Home</a>
+		<h1 name="pagetitle_negotiationdetailpage" class="wordbreak">担当商談</h1>
+		<a href="#" class="ui-btn-right" data-icon="back" data-iconpos="notext" id="returnbacklist-negotiationdetailpage_3">戻る</a>
+		<div class="ui-grid-b" style="width:100%; border:0px;">
+			<div class="ui-block-a">
+				<a href="#" id="negotiation_undo-negotiationdetailpage_3" data-role="button" data-icon="refresh"  data-iconpos="left" data-mini="true" style="padding: 1 1; margin: 0; border-width: 0 0 0px 0; overflow: visible;">やり直し</a>
+			</div>
+			<div class="ui-block-b">
+				<a href="#" id="negotiation_delete-negotiationdetailpage_3" data-role="button" data-icon="delete"  data-iconpos="right" data-mini="true" style="padding: 1 1; margin: 0; border-width: 0 0 0px 0; overflow: visible;">削除</a>
+			</div>
+			<div class="ui-block-c">
+				<a href="#" id="negotiation_regist-negotiationdetailpage_3" data-role="button" data-icon="check"   data-iconpos="right"  data-mini="true" style="padding: 1 1; margin: 0; border-width: 0 0 0px 0; overflow: visible;">登録</a>
+			</div>
+		</div>
+		<div class="ui-bar-c" style="border:0px; text-align:right;">
+				<span><a href="#negotiationdetailpage_1" data-transition="slide" data-direction="reverse">○</a></span>&nbsp;&nbsp;&nbsp;
+				<span><a href="#negotiationdetailpage_2" data-transition="slide" data-direction="reverse">○</a></span>&nbsp;&nbsp;&nbsp;
+				<span><a href="#">●</a></span>&nbsp;&nbsp;&nbsp;
+				<span><a href="#negotiationdetailpage_4" data-transition="slide">○</a></span>&nbsp;&nbsp;&nbsp;
+				<span><a href="#negotiationdetailpage_5" data-transition="slide">○</a></span>&nbsp;&nbsp;&nbsp;
+		</div> 
+	</div>
+	<div data-role="fieldcontain" data-theme="c" style="border:0px;" id="negotiationdetailpage_fieldcontain_3">
+		<div class="ui-grid ui-bar ui-bar-c" style="border:0px;">
+			<label for="BRIEF-negotiationdetailpage_3" class="cssTextLabelSize">商談概要</label>
+			<textarea id="BRIEF-negotiationdetailpage_3" name="BRIEF"></textarea>
+		</div>
+		<div class="ui-grid ui-bar ui-bar-c" style="border:0px;">
+			<label for="DEVELOPMENT-negotiationdetailpage_3" class="cssTextLabelSize">今後の展開</label>
+			<textarea id="DEVELOPMENT-negotiationdetailpage_3" name="DEVELOPMENT"></textarea>
+		</div>
+	</div>
+	<div data-role="footer" data-theme="g" data-position="fixed" data-tap-toggle="false">
+		<div data-role="navbar" data-iconpos="left">
+			<ul class="negotiation_sub_menu" id="newnegotiation_submenu-negotiationdetailpage_3">
+				<li><a href="#" menutype="negotiation_sub_menu" transpage="negotiationbasepage"     data-transition="slide" data-direction="reverse">基本</a></li>
+				<li><a href="#" menutype="negotiation_sub_menu" transpage=""                        data-transition="slide"  class="selectTab">詳細</a></li>
+				<li><a href="#" menutype="negotiation_sub_menu" transpage="negotiationcostplanpage" data-transition="slide">原価</a></li>
+				<li><a href="#" menutype="negotiation_sub_menu" transpage="negotiationcheckpage_1"  data-transition="slide">チェック</a></li>
+			</ul>
+		</div> 
+		<div data-role="navbar" data-iconpos="left">
+			<ul>
+				<li><a href="#" menutype="negotiation_main_menu" transpage=""                        class="selectTab" submenuid='newnegotiation_submenu-negotiationdetailpage_3'>商談</a></li>
+				<li><a href="#" menutype="negotiation_main_menu" transpage="negotiationvisitlogpage" data-transition="slide">履歴</a></li>
+				<li><a href="#" menutype="negotiation_main_menu" transpage="schedulereportpage"      data-transition="slide">報告</a></li>
+				<li><a href="#" menutype="negotiation_main_menu" transpage="newschedulepage"         data-transition="slide">予定</a></li>
+			</ul>
+		</div> 
+	</div>
+</div>
+
+<!--
+  * 商談詳細ページ４
+  *~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<div id="negotiationdetailpage_4" name="negotiationpage" data-role="page" data-theme="c" data-title="担当商談" style="position:static" data-add-back-btn="false" data-back-btn-text="戻る">
+	<div data-role="header" data-theme="g" data-position="fixed" data-tap-toggle="false">
+		<a href="#" class="ui-btn-left" data-icon="home" data-iconpos="notext" id="returnhome-negotiationdetailpage_4">Home</a>
+		<h1 name="pagetitle_negotiationdetailpage" class="wordbreak">担当商談</h1>
+		<a href="#" class="ui-btn-right" data-icon="back" data-iconpos="notext" id="returnbacklist-negotiationdetailpage_4">戻る</a>
+		<div class="ui-grid-b" style="width:100%; border:0px;">
+			<div class="ui-block-a">
+				<a href="#" id="negotiation_undo-negotiationdetailpage_4" data-role="button" data-icon="refresh"  data-iconpos="left" data-mini="true" style="padding: 1 1; margin: 0; border-width: 0 0 0px 0; overflow: visible;">やり直し</a>
+			</div>
+			<div class="ui-block-b">
+				<a href="#" id="negotiation_delete-negotiationdetailpage_4" data-role="button" data-icon="delete"  data-iconpos="right" data-mini="true" style="padding: 1 1; margin: 0; border-width: 0 0 0px 0; overflow: visible;">削除</a>
+			</div>
+			<div class="ui-block-c">
+				<a href="#" id="negotiation_regist-negotiationdetailpage_4" data-role="button" data-icon="check"   data-iconpos="right"  data-mini="true" style="padding: 1 1; margin: 0; border-width: 0 0 0px 0; overflow: visible;">登録</a>
+			</div>
+		</div>
+		<div class="ui-bar-c" style="border:0px; text-align:right;">
+				<span><a href="#negotiationdetailpage_1" data-transition="slide" data-direction="reverse">○</a></span>&nbsp;&nbsp;&nbsp;
+				<span><a href="#negotiationdetailpage_2" data-transition="slide" data-direction="reverse">○</a></span>&nbsp;&nbsp;&nbsp;
+				<span><a href="#negotiationdetailpage_3" data-transition="slide" data-direction="reverse">○</a></span>&nbsp;&nbsp;&nbsp;
+				<span><a href="#">●</a></span>&nbsp;&nbsp;&nbsp;
+				<span><a href="#negotiationdetailpage_5" data-transition="slide">○</a></span>&nbsp;&nbsp;&nbsp;
+		</div> 
+	</div>
+	<div data-role="fieldcontain" data-theme="c" style="border:0px;" id="negotiationdetailpage_fieldcontain_4">
+		<div data-role="none" class="ui-grid ui-bar ui-bar-c" style="border:0px; text-align:left;">
+			<fieldset id="CUSTOMER_KIND-negotiationdetailpage_4" data-role="controlgroup" data-type="horizontal">
+				<legend>顧客区分</legend>
+				<input id="CUSTOMER_KIND-0-negotiationdetailpage_4" name="CUSTOMER_KIND-negotiationdetailpage_4" type="radio" value="0" checked />
+				<label for="CUSTOMER_KIND-0-negotiationdetailpage_4">既存顧客</label>
+				<input id="CUSTOMER_KIND-1-negotiationdetailpage_4" name="CUSTOMER_KIND-negotiationdetailpage_4" type="radio" value="1" />
+				<label for="CUSTOMER_KIND-1-negotiationdetailpage_4">新規顧客</label>
+			</fieldset>
+		</div>
+		<div class="ui-grid ui-bar ui-bar-c" style="border:0px;">
+			<label for="PERSON-negotiationdetailpage_4" class="cssTextLabelSize">顧客担当者情報</label>
+			<textarea id="PERSON-negotiationdetailpage_4" name="PERSON"></textarea>
+		</div>
+	</div>
+	<div data-role="footer" data-theme="g" data-position="fixed" data-tap-toggle="false">
+		<div data-role="navbar" data-iconpos="left">
+			<ul class="negotiation_sub_menu" id="newnegotiation_submenu-negotiationdetailpage_4">
+				<li><a href="#" menutype="negotiation_sub_menu" transpage="negotiationbasepage"      data-transition="slide" data-direction="reverse">基本</a></li>
+				<li><a href="#" menutype="negotiation_sub_menu" transpage="" data-transition="slide" class="selectTab">詳細</a></li>
+				<li><a href="#" menutype="negotiation_sub_menu" transpage="negotiationcostplanpage"  data-transition="slide">原価</a></li>
+				<li><a href="#" menutype="negotiation_sub_menu" transpage="negotiationcheckpage_1"   data-transition="slide">チェック</a></li>
+			</ul>
+		</div> 
+		<div data-role="navbar" data-iconpos="left">
+			<ul>
+				<li><a href="#" menutype="negotiation_main_menu" transpage=""                        class="selectTab" submenuid='newnegotiation_submenu-negotiationdetailpage_4'>商談</a></li>
+				<li><a href="#" menutype="negotiation_main_menu" transpage="negotiationvisitlogpage" data-transition="slide">履歴</a></li>
+				<li><a href="#" menutype="negotiation_main_menu" transpage="schedulereportpage"      data-transition="slide">報告</a></li>
+				<li><a href="#" menutype="negotiation_main_menu" transpage="newschedulepage"         data-transition="slide">予定</a></li>
+			</ul>
+		</div> 
+	</div>
+</div>
+<!--
+  * 商談詳細ページ５
+  *~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<div id="negotiationdetailpage_5" name="negotiationpage" data-role="page" data-theme="c" data-title="担当商談" style="position:static" data-add-back-btn="false" data-back-btn-text="戻る">
+	<div data-role="header" data-theme="g" data-position="fixed" data-tap-toggle="false">
+		<a href="#" class="ui-btn-left" data-icon="home" data-iconpos="notext" id="returnhome-negotiationdetailpage_5">Home</a>
+		<h1 name="pagetitle_negotiationdetailpage" class="wordbreak">担当商談</h1>
+		<a href="#" class="ui-btn-right" data-icon="back" data-iconpos="notext" id="returnbacklist-negotiationdetailpage_5">戻る</a>
+		<div class="ui-grid-b" style="width:100%; border:0px;">
+			<div class="ui-block-a">
+				<a href="#" id="negotiation_undo-negotiationdetailpage_5" data-role="button" data-icon="refresh"  data-iconpos="left" data-mini="true" style="padding: 1 1; margin: 0; border-width: 0 0 0px 0; overflow: visible;">やり直し</a>
+			</div>
+			<div class="ui-block-b">
+				<a href="#" id="negotiation_delete-negotiationdetailpage_5" data-role="button" data-icon="delete"  data-iconpos="right" data-mini="true" style="padding: 1 1; margin: 0; border-width: 0 0 0px 0; overflow: visible;">削除</a>
+			</div>
+			<div class="ui-block-c">
+				<a href="#" id="negotiation_regist-negotiationdetailpage_5" data-role="button" data-icon="check"   data-iconpos="right"  data-mini="true" style="padding: 1 1; margin: 0; border-width: 0 0 0px 0; overflow: visible;">登録</a>
+			</div>
+		</div>
+		<div class="ui-bar-c" style="border:0px; text-align:right;">
+				<span><a href="#negotiationdetailpage_1" data-transition="slide" data-direction="reverse">○</a></span>&nbsp;&nbsp;&nbsp;
+				<span><a href="#negotiationdetailpage_2" data-transition="slide" data-direction="reverse">○</a></span>&nbsp;&nbsp;&nbsp;
+				<span><a href="#negotiationdetailpage_3" data-transition="slide" data-direction="reverse">○</a></span>&nbsp;&nbsp;&nbsp;
+				<span><a href="#negotiationdetailpage_4" data-transition="slide" data-direction="reverse">○</a></span>&nbsp;&nbsp;&nbsp;
+				<span><a href="#">●</a></span>&nbsp;&nbsp;&nbsp;
+		</div> 
+	</div>
+	<div data-role="fieldcontain" data-theme="c" style="border:0px;" id="negotiationdetailpage_fieldcontain_5">
+		<div class="ui-grid-a ui-bar ui-bar-c" style="border:0px;">
+			<div class="ui-block-a" style="width:30%; text-align:left;">
+				<label for="CONTRACT_TYPE-negotiationdetailpage_5" class="cssTextLabelSize">契約形態</label>
+			</div>
+			<div class="ui-block-b" style="width:70%; text-align:left;">
+				<select id="CONTRACT_TYPE-negotiationdetailpage_5" name="CONTRACT_TYPE-negotiationdetailpage_5" data-native-menu="false" actionTiming="doChange">
+					<optgroup label="契約形態">
+						<option value="" selected="selected"></option>
+						<option value="工事進行基準のコード">工事進行基準</option>
+						<option value="保守のコード">保守</option>
+						<option value="物販のコード">物販</option>
+						<option value="その他のコード">その他</option>
+					</optgroup>
+				</select>
+			</div>
+		</div>
+		<div class="ui-grid ui-bar ui-bar-c" style="border:0px;">
+			<label for="PERIOD_FROM-negotiationdetailpage_5" class="cssTextLabelSize">作業期間</label>
+			<div class="ui-grid-a ui-bar ui-bar-c" style="border:0px;">
+				<div class="ui-block-a" style="width:30%; text-align:center; padding: 1 1; margin: 0;">
+					<label for="PERIOD_FROM-negotiationdetailpage_5" class="cssTextLabelSize">開始</label>
+				</div>
+				<div class="ui-block-b" style="width:70%; text-align:center;">
+					<input name="PERIOD_FROM" id="PERIOD_FROM-negotiationdetailpage_5" type="text" data-role="datebox" data-options='{"mode":"calbox", "themeDateToday":"e", "lockInput":true, "useModal":false, "focusMode":true}' value=""  style="text-align:center;" data-mini="true"/>
+				</div>
+				<div class="ui-block-a" style="width:30%; text-align:center;padding: 1 1; margin: 0;">
+					<label for="PERIOD_TO-negotiationdetailpage_5" class="cssTextLabelSize">終了</label>
+				</div>
+				<div class="ui-block-b" style="width:70%; text-align:center;">
+					<input name="PERIOD_TO" id="PERIOD_TO-negotiationdetailpage_5" type="text" data-role="datebox" data-options='{"mode":"calbox", "themeDateToday":"e", "lockInput":true, "useModal":false, "focusMode":true}' value=""  style="text-align:center;" data-mini="true"/>
+				</div>
+			</div>
+		</div>
+		<div class="ui-grid-a ui-bar ui-bar-c" style="border:0px;">
+			<div class="ui-block-a" style="width:30%; text-align:left;">
+				<label for="SALES_SUM-negotiationdetailpage_5" class="cssTextLabelSize" style="padding: 1 1; margin: 0;">売上金額</label>
+			</div>
+			<div class="ui-block-b" style="width:70%; text-align:center;">
+				<input type="text" id="SALES_SUM-negotiationdetailpage_5" name="SALES_SUM" value="" size="10" autocomplete="on" placeholder="受注金額を入力してください" style="text-align:center" data-mini="true" editType="money" actionTiming="doBlur"/>
+			</div>
+		</div>
+		<div class="ui-grid-a ui-bar ui-bar-c" style="border:0px;">
+			<div class="ui-block-a" style="width:30%; text-align:left;">
+				<label for="COST_SUM-negotiationdetailpage_5" class="cssTextLabelSize" style="padding: 1 1; margin: 0;">計画原価</label>
+			</div>
+			<div class="ui-block-b" style="width:70%; text-align:center;">
+				<input type="text" id="COST_SUM-negotiationdetailpage_5" name="COST_SUM" value="" size="10" autocomplete="on" placeholder="計画原価を入力してください" style="text-align:center" data-mini="true" editType="money" actionTiming="doBlur"/>
+			</div>
+		</div>
+		<div class="ui-grid-a ui-bar ui-bar-c" style="border:0px;">
+			<div class="ui-block-a" style="width:30%; text-align:left;">
+				<label for="PROFIT_SUM-negotiationdetailpage_5" class="cssTextLabelSize" style="padding: 1 1; margin: 0;">粗利率</label>
+			</div>
+			<div class="ui-block-b" style="width:70%; text-align:center;">
+				<input type="text" id="PROFIT_SUM-negotiationdetailpage_5" name="PROFIT_SUM" value="" size="10" autocomplete="on" placeholder="粗利率です" style="text-align:center;" data-mini="true" editType="money"/>
+			</div>
+		</div>
+		<div data-role="none" class="ui-grid ui-bar ui-bar-c" style="border:0px; text-align:left;">
+			<fieldset data-role="controlgroup" data-type="horizontal">
+				<legend>重要事項変更アラーム</legend>  
+				<input type="checkbox" id="CHANGE_ALARM-negotiationdetailpage_5" name="CHANGE_ALARM-negotiationdetailpage_5" class="custom" />  
+				<label for="CHANGE_ALARM-negotiationdetailpage_5">対象外</label>  
+			</fieldset>  
+		</div>
+	</div>
+	<div data-role="footer" data-theme="g" data-position="fixed" data-tap-toggle="false">
+		<div data-role="navbar" data-iconpos="left">
+			<ul class="negotiation_sub_menu" id="newnegotiation_submenu-negotiationdetailpage_5">
+				<li><a href="#" menutype="negotiation_sub_menu" transpage="negotiationbasepage"      data-transition="slide" data-direction="reverse">基本</a></li>
+				<li><a href="#" menutype="negotiation_sub_menu" transpage="" data-transition="slide" class="selectTab">詳細</a></li>
+				<li><a href="#" menutype="negotiation_sub_menu" transpage="negotiationcostplanpage"  data-transition="slide">原価</a></li>
+				<li><a href="#" menutype="negotiation_sub_menu" transpage="negotiationcheckpage_1"   data-transition="slide">チェック</a></li>
+			</ul>
+		</div> 
+		<div data-role="navbar" data-iconpos="left">
+			<ul>
+				<li><a href="#" menutype="negotiation_main_menu" transpage=""                        class="selectTab" submenuid='newnegotiation_submenu-negotiationdetailpage_5'>商談</a></li>
+				<li><a href="#" menutype="negotiation_main_menu" transpage="negotiationvisitlogpage" data-transition="slide">履歴</a></li>
+				<li><a href="#" menutype="negotiation_main_menu" transpage="schedulereportpage"      data-transition="slide">報告</a></li>
+				<li><a href="#" menutype="negotiation_main_menu" transpage="newschedulepage"         data-transition="slide">予定</a></li>
+			</ul>
+		</div> 
+	</div>
+</div>
+
+
+<!--
+  * 原価計画ページ
+  *~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<div id="negotiationcostplanpage" name="negotiationpage" data-role="page" data-theme="c" data-title="原価計画" style="position:static" data-add-back-btn="false" data-back-btn-text="戻る">
+	<div data-role="header" data-theme="g" data-position="fixed" data-tap-toggle="false">
+		<a href="#" class="ui-btn-left" data-icon="home" data-iconpos="notext" id="returnhome-negotiationcostplanpage">Home</a>
+		<h1 name="pagetitle_negotiationcostplanpage" class="wordbreak">原価計画</h1>
+		<a href="#" class="ui-btn-right" data-icon="back" data-iconpos="notext" id="returnbacklist-negotiationcostplanpage">戻る</a>
+		<div class="ui-grid-b" style="width:100%; border:0px;">
+			<div class="ui-block-a">
+				<a href="#" id="negotiation_undo-negotiationcostplanpage" data-role="button" data-icon="refresh"  data-iconpos="left" data-mini="true" style="padding: 1 1; margin: 0; border-width: 0 0 0px 0; overflow: visible;">やり直し</a>
+			</div>
+			<div class="ui-block-b">
+				<a href="#" id="negotiation_delete-negotiationcostplanpage" data-role="button" data-icon="delete"  data-iconpos="right" data-mini="true" style="padding: 1 1; margin: 0; border-width: 0 0 0px 0; overflow: visible;">削除</a>
+			</div>
+			<div class="ui-block-c">
+				<a href="#" id="negotiation_regist-negotiationcostplanpage" data-role="button" data-icon="check"   data-iconpos="right"  data-mini="true" style="padding: 1 1; margin: 0; border-width: 0 0 0px 0; overflow: visible;">登録</a>
+			</div>
+		</div>
+	</div>
+	<div data-role="fieldcontain" data-theme="c" style="border:0px;" id="negotiationcostplanpage_fieldcontain">
+		<div class="ui-block-b" style="width:30%; text-align:center;">
+			<a href="#" id="calc-negotiationcostplanpage" data-role="button" data-icon="myapp-custom"  data-mini="true" data-iconpos="left">再計算</a>
+		</div>
+		<div id="COST_PLAN_TABLE_TITLE-negotiationcostplanpage" class="ui-grid-b ui-bar ui-bar-c" style="border:0px; font-weight:normal; margin:0; padding:0">
+			<div class="ui-block-a" style="width:25%; text-align:center;">
+				<span style="border:0px; font-weight:normal; margin:0; padding:0">年月</span>
+			</div>
+			<div class="ui-block-b" style="width:25%; text-align:right;">
+				<span  style="border:0px; font-weight:normal; margin:0; padding:0">利益率</span>
+			</div>
+			<div class="ui-block-c" style="width:50%; text-align:right;">
+				<span style="border:0px; font-weight:normal; margin:0; padding:0">売上額<br>計画原価</span>
+			</div>
+		</div>
+		<div id="COST_PLAN_TABLE_1-negotiationcostplanpage" class="ui-grid-b ui-bar ui-bar-c" style="border:0px; font-weight:normal; margin:0; padding:0">
+			<div class="ui-block-a" style="width:25%; text-align:left;">
+				<span style="border:0px; font-weight:normal; margin:0; padding:0">2013/04</span>
+			</div>
+			<div class="ui-block-b" style="width:25%; text-align:right;">
+				<span style="border:0px; font-weight:normal; margin:0; padding:0">00.00%</span>&nbsp;
+			</div>
+			<div class="ui-block-c" style="width:50%; text-align:right;">
+				<input type="text" id="newnegotiation_costmoney_1" name="newnegotiation_ordersmoney" value="" size="10" autocomplete="on" placeholder="" class="salesField" style="text-align:right; border:0px;" data-mini="true" editType="money"/>
+				<input type="text" id="newnegotiation_costmoney_1" name="newnegotiation_ordersmoney" value="" size="10" autocomplete="on" placeholder="" class="costField"  style="text-align:right; border:0px;" data-mini="true" editType="money"/>
+			</div>
+		</div>
+		<div id="COST_PLAN_TABLE_2-negotiationcostplanpage" class="ui-grid-b ui-bar ui-bar-c" style="border:0px; font-weight:normal; margin:0; padding:0">
+			<div class="ui-block-a" style="width:25%; text-align:left;">
+				<span  style="border:0px; font-weight:normal; margin:0; padding:0">2013/05</span>
+			</div>
+			<div class="ui-block-b" style="width:25%; text-align:right;">
+				<span style="border:0px; font-weight:normal; margin:0; padding:0">00.00%</span>&nbsp;
+			</div>
+			<div class="ui-block-c" style="width:50%; text-align:right;">
+				<input type="text" id="newnegotiation_costmoney_2" name="newnegotiation_ordersmoney" value="" size="10" autocomplete="on" placeholder="" class="salesField" style="text-align:right; border:0px;" data-mini="true" editType="money"/>
+				<input type="text" id="newnegotiation_costmoney_2" name="newnegotiation_ordersmoney" value="" size="10" autocomplete="on" placeholder="" class="costField"  style="text-align:right; border:0px;" data-mini="true" editType="money"/>
+			</div>
+		</div>
+		<div id="COST_PLAN_TABLE_3-negotiationcostplanpage" class="ui-grid-b ui-bar ui-bar-c" style="border:0px; font-weight:normal; margin:0; padding:0">
+			<div class="ui-block-a" style="width:25%; text-align:left;">
+				<span  style="border:0px; font-weight:normal; margin:0; padding:0">2013/06</span>
+			</div>
+			<div class="ui-block-b" style="width:25%; text-align:right;">
+				<span style="border:0px; font-weight:normal; margin:0; padding:0">00.00%</span>&nbsp;
+			</div>
+			<div class="ui-block-c" style="width:50%; text-align:right;">
+				<input type="text" id="newnegotiation_costmoney_3" name="newnegotiation_ordersmoney" value="" size="10" autocomplete="on" placeholder="" class="salesField" style="text-align:right; border:0px;" data-mini="true" editType="money"/>
+				<input type="text" id="newnegotiation_costmoney_3" name="newnegotiation_ordersmoney" value="" size="10" autocomplete="on" placeholder="" class="costField"  style="text-align:right; border:0px;" data-mini="true" editType="money"/>
+			</div>
+		</div>
+	</div>
+	<div data-role="footer" data-theme="g" data-position="fixed" data-tap-toggle="false">
+		<div data-role="navbar" data-iconpos="left">
+			<ul class="negotiation_sub_menu" id="newnegotiation_submenu-negotiationcostplanpage">
+				<li><a href="#" menutype="negotiation_sub_menu" transpage="negotiationbasepage"     data-transition="slide" data-direction="reverse">基本</a></li>
+				<li><a href="#" menutype="negotiation_sub_menu" transpage="negotiationdetailpage_1" data-transition="slide" data-direction="reverse">詳細</a></li>
+				<li><a href="#" menutype="negotiation_sub_menu" transpage=""                        class="selectTab">原価</a></li>
+				<li><a href="#" menutype="negotiation_sub_menu" transpage="negotiationcheckpage_1"  data-transition="slide">チェック</a></li>
+			</ul>
+		</div> 
+		<div data-role="navbar" data-iconpos="left">
+			<ul>
+				<li><a href="#" menutype="negotiation_main_menu" transpage=""                        class="selectTab" submenuid='newnegotiation_submenu-negotiationcostplanpage'>商談</a></li>
+				<li><a href="#" menutype="negotiation_main_menu" transpage="negotiationvisitlogpage" data-transition="slide">履歴</a></li>
+				<li><a href="#" menutype="negotiation_main_menu" transpage="schedulereportpage"      data-transition="slide">報告</a></li>
+				<li><a href="#" menutype="negotiation_main_menu" transpage="newschedulepage"         data-transition="slide">予定</a></li>
+			</ul>
+		</div> 
+	</div>
+</div>
+
+<!--
+  * 行動チェックページ１(商談発掘ステージ)
+  *~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<div id="negotiationcheckpage_1" name="negotiationpage" data-role="page" data-theme="c" data-title="行動チェック" style="position:static" data-add-back-btn="false" data-back-btn-text="戻る">
+	<div data-role="header" data-theme="g" data-position="fixed" data-tap-toggle="false">
+		<a href="#" class="ui-btn-left" data-icon="home" data-iconpos="notext" id="returnhome-negotiationcheckpage_1">Home</a>
+		<h1 name="pagetitle_negotiationcheckpage" class="wordbreak">ステージチェック</h1>
+		<a href="#" class="ui-btn-right" data-icon="back" data-iconpos="notext" id="returnbacklist-negotiationcheckpage_1">戻る</a>
+		<div class="ui-grid-b" style="width:100%; border:0px;">
+			<div class="ui-block-a">
+				<a href="#" id="negotiation_undo-negotiationcheckpage_1" data-role="button" data-icon="refresh"  data-iconpos="left" data-mini="true" style="padding: 1 1; margin: 0; border-width: 0 0 0px 0; overflow: visible;">やり直し</a>
+			</div>
+			<div class="ui-block-b">
+				<a href="#" id="negotiation_delete-negotiationcheckpage_1" data-role="button" data-icon="delete"  data-iconpos="right" data-mini="true" style="padding: 1 1; margin: 0; border-width: 0 0 0px 0; overflow: visible;">削除</a>
+			</div>
+			<div class="ui-block-c">
+				<a href="#" id="negotiation_regist-negotiationcheckpage_1" data-role="button" data-icon="check"   data-iconpos="right"  data-mini="true" style="padding: 1 1; margin: 0; border-width: 0 0 0px 0; overflow: visible;">登録</a>
+			</div>
+		</div>
+		<div class="ui-bar-c" style="border:0px; text-align:right;">
+				<span><a href="#">商談発掘</a></span>&nbsp;
+				<span><a href="#negotiationcheckpage_2" data-transition="slide">○</a></span>&nbsp;
+				<span><a href="#negotiationcheckpage_3" data-transition="slide">○</a></span>&nbsp;
+				<span><a href="#negotiationcheckpage_4" data-transition="slide">○</a></span>&nbsp;
+				<span><a href="#negotiationcheckpage_5" data-transition="slide">○</a></span>&nbsp;
+				<span><a href="#negotiationcheckpage_6" data-transition="slide">○</a></span>&nbsp;
+				<span><a href="#negotiationcheckpage_7" data-transition="slide">○</a></span>&nbsp;
+		</div> 
+	</div>
+	<div data-role="fieldcontain" data-theme="c" style="border:0px;">
+		<div data-role="none" class="ui-grid ui-bar ui-bar-c" style="border:0px; text-align:left;">
+			<fieldset id="COMPANY_DESCRIPTION_FLAG-negotiationcheckpage_1" data-role="controlgroup" data-type="horizontal">
+				<legend>会社説明</legend>
+				<input id="COMPANY_DESCRIPTION_FLAG-yet-negotiationcheckpage_1" name="COMPANY_DESCRIPTION_FLAG-negotiationcheckpage_1" type="radio" value="yet" checked />
+				<label for="COMPANY_DESCRIPTION_FLAG-yet-negotiationcheckpage_1">未</label>
+				<input id="COMPANY_DESCRIPTION_FLAG-pre-negotiationcheckpage_1" name="COMPANY_DESCRIPTION_FLAG-negotiationcheckpage_1" type="radio" value="pre" />
+				<label for="COMPANY_DESCRIPTION_FLAG-pre-negotiationcheckpage_1">済</label>
+				<input id="COMPANY_DESCRIPTION_FLAG-non-negotiationcheckpage_1" name="COMPANY_DESCRIPTION_FLAG-negotiationcheckpage_1" type="radio" value="non" />
+				<label for="COMPANY_DESCRIPTION_FLAG-non-negotiationcheckpage_1">必要なし</label>
+			</fieldset>
+		</div>
+		<div data-role="none" class="ui-grid ui-bar ui-bar-c" style="border:0px; text-align:left;">
+			<fieldset id="PRODUCT_DESCRIPTION_FLAG-negotiationcheckpage_1" data-role="controlgroup" data-type="horizontal">
+				<legend>製品説明</legend>
+				<input id="PRODUCT_DESCRIPTION_FLAG-yet-negotiationcheckpage_1" name="PRODUCT_DESCRIPTION_FLAG-negotiationcheckpage_1" type="radio" value="yet" checked />
+				<label for="PRODUCT_DESCRIPTION_FLAG-yet-negotiationcheckpage_1">未</label>
+				<input id="PRODUCT_DESCRIPTION_FLAG-pre-negotiationcheckpage_1" name="PRODUCT_DESCRIPTION_FLAG-negotiationcheckpage_1" type="radio" value="pre" />
+				<label for="PRODUCT_DESCRIPTION_FLAG-pre-negotiationcheckpage_1">済</label>
+				<input id="PRODUCT_DESCRIPTION_FLAG-non-negotiationcheckpage_1" name="PRODUCT_DESCRIPTION_FLAG-negotiationcheckpage_1" type="radio" value="non" />
+				<label for="PRODUCT_DESCRIPTION_FLAG-non-negotiationcheckpage_1">必要なし</label>
+			</fieldset>
+		</div>
+		<div data-role="none" class="ui-grid ui-bar ui-bar-c" style="border:0px; text-align:left;">
+			<fieldset id="DEMONSTRATION_FLAG-negotiationcheckpage_1" data-role="controlgroup" data-type="horizontal">
+				<legend>デモ</legend>
+				<input id="DEMONSTRATION_FLAG-yet-negotiationcheckpage_1" name="DEMONSTRATION_FLAG-negotiationcheckpage_1" type="radio" value="yet" checked />
+				<label for="DEMONSTRATION_FLAG-yet-negotiationcheckpage_1">未</label>
+				<input id="DEMONSTRATION_FLAG-pre-negotiationcheckpage_1" name="DEMONSTRATION_FLAG-negotiationcheckpage_1" type="radio" value="pre" />
+				<label for="DEMONSTRATION_FLAG-pre-negotiationcheckpage_1">済</label>
+				<input id="DEMONSTRATION_FLAG-non-negotiationcheckpage_1" name="DEMONSTRATION_FLAG-negotiationcheckpage_1" type="radio" value="non" />
+				<label for="DEMONSTRATION_FLAG-non-negotiationcheckpage_1">必要なし</label>
+			</fieldset>
+		</div>
+		<div data-role="none" class="ui-grid ui-bar ui-bar-c" style="border:0px; text-align:left;">
+			<fieldset id="OUR_SERVICES_FLAG-negotiationcheckpage_1" data-role="controlgroup" data-type="horizontal">
+				<legend>サービス紹介</legend>
+				<input id="OUR_SERVICES_FLAG-yet-negotiationcheckpage_1" name="OUR_SERVICES_FLAG-negotiationcheckpage_1" type="radio" value="yet" checked />
+				<label for="OUR_SERVICES_FLAG-yet-negotiationcheckpage_1">未</label>
+				<input id="OUR_SERVICES_FLAG-pre-negotiationcheckpage_1" name="OUR_SERVICES_FLAG-negotiationcheckpage_1" type="radio" value="pre" />
+				<label for="OUR_SERVICES_FLAG-pre-negotiationcheckpage_1">済</label>
+				<input id="OUR_SERVICES_FLAG-non-negotiationcheckpage_1" name="OUR_SERVICES_FLAG-negotiationcheckpage_1" type="radio" value="non" />
+				<label for="OUR_SERVICES_FLAG-non-negotiationcheckpage_1">必要なし</label>
+			</fieldset>
+		</div>
+		<div data-role="none" class="ui-grid ui-bar ui-bar-c" style="border:0px; text-align:left;">
+			<fieldset id="CASE_STUDIES_FLAG-negotiationcheckpage_1" data-role="controlgroup" data-type="horizontal">
+				<legend>事例紹介</legend>
+				<input id="CASE_STUDIES_FLAG-yet-negotiationcheckpage_1" name="CASE_STUDIES_FLAG-negotiationcheckpage_1" type="radio" value="yet" checked />
+				<label for="CASE_STUDIES_FLAG-yet-negotiationcheckpage_1">未</label>
+				<input id="CASE_STUDIES_FLAG-pre-negotiationcheckpage_1" name="CASE_STUDIES_FLAG-negotiationcheckpage_1" type="radio" value="pre" />
+				<label for="CASE_STUDIES_FLAG-pre-negotiationcheckpage_1">済</label>
+				<input id="CASE_STUDIES_FLAG-non-negotiationcheckpage_1" name="CASE_STUDIES_FLAG-negotiationcheckpage_1" type="radio" value="non" />
+				<label for="CASE_STUDIES_FLAG-non-negotiationcheckpage_1">必要なし</label>
+			</fieldset>
+		</div>
+		<div class="ui-grid ui-bar ui-bar-c" style="border:0px;">
+			<label for="PROJECT_NAME-negotiationcheckpage_1" class="cssTextLabelSize">プロジェクト名</label>
+			<input type="text" id="PROJECT_NAME-negotiationcheckpage_1" name="PROJECT_NAME-negotiationcheckpage_1" value="" size="100" autocomplete="on" placeholder="プロジェクト名を入力・選択してください"/>
+		</div>
+		<div class="ui-grid ui-bar ui-bar-c" style="border:0px;">
+			<label for="BACKGROUND-negotiationcheckpage_1" class="cssTextLabelSize">背景</label>
+			<textarea id="BACKGROUND-negotiationcheckpage_1" name="BACKGROUND-negotiationcheckpage_1"></textarea>
+		</div>
+		<div class="ui-grid ui-bar ui-bar-c" style="border:0px;">
+			<label for="PURPOSE-negotiationcheckpage_1" class="cssTextLabelSize">目的</label>
+			<textarea id="PURPOSE-negotiationcheckpage_1" name="PURPOSE-negotiationcheckpage_1"></textarea>
+		</div>
+		<div class="ui-grid ui-bar ui-bar-c" style="border:0px;">
+			<label for="GOAL-negotiationcheckpage_1" class="cssTextLabelSize">目標</label>
+			<textarea id="GOAL-negotiationcheckpage_1" name="GOAL-negotiationcheckpage_1"></textarea>
+		</div>
+		<div class="ui-grid ui-bar ui-bar-c" style="border:0px;">
+			<label for="SETTLEMENT_AUTHORITY-negotiationcheckpage_1" class="cssTextLabelSize">決済者</label>
+			<input type="text" id="SETTLEMENT_AUTHORITY-negotiationcheckpage_1" name="SETTLEMENT_AUTHORITY-negotiationcheckpage_1" value="" size="100" autocomplete="on" placeholder="決裁者を入力・選択してください"/>
+		</div>
+		<div class="ui-grid ui-bar ui-bar-c" style="border:0px;">
+			<label for="CONSTRUCTION_PERIOD_START-negotiationcheckpage_1" class="cssTextLabelSize">構築期間</label>
+			<div id="CONSTRUCTION_PERIOD-negotiationcheckpage_1" class="ui-grid-a ui-bar ui-bar-c" style="border:0px;">
+				<div class="ui-block-a" style="width:30%; text-align:center;">
+					<label for="CONSTRUCTION_PERIOD_START-negotiationcheckpage_1" class="cssTextLabelSize">開始</label>
+				</div>
+				<div class="ui-block-b" style="width:70%;">
+					<input name="CONSTRUCTION_PERIOD_START" id="CONSTRUCTION_PERIOD_START-negotiationcheckpage_1" type="text" data-role="datebox" data-options='{"mode":"calbox", "themeDateToday":"e", "lockInput":true, "useModal":false, "focusMode":true}' value=""  style="text-align:center;" data-mini="true"/>
+				</div>
+				<div class="ui-block-a" style="width:30%; text-align:center;">
+					<label for="CONSTRUCTION_PERIOD_END-negotiationcheckpage_1" class="cssTextLabelSize">終了</label>
+				</div>
+				<div class="ui-block-b" style="width:70%; text-align:center;">
+					<input name="CONSTRUCTION_PERIOD_END" id="CONSTRUCTION_PERIOD_END-negotiationcheckpage_1" type="text" data-role="datebox" data-options='{"mode":"calbox", "themeDateToday":"e", "lockInput":true, "useModal":false, "focusMode":true}' value=""  style="text-align:center;" data-mini="true"/>
+				</div>
+			</div>
+		</div>
+		<div class="ui-grid ui-bar ui-bar-c" style="border:0px;">
+			<label for="OPERATING_SEASON-negotiationcheckpage_1" class="cssTextLabelSize">稼働時期</label>
+			<input name="OPERATING_SEASON" id="OPERATING_SEASON-negotiationcheckpage_1" type="text" data-role="datebox" data-options='{"mode":"calbox", "themeDateToday":"e", "lockInput":true, "useModal":false, "focusMode":true}' value=""  style="text-align:center;" data-mini="true"/>
+		</div>
+		<div class="ui-grid-a ui-bar ui-bar-c" style="border:0px;">
+			<div class="ui-block-a" style="width:30%; text-align:left;">
+				<label for="BUDGET-negotiationcheckpage_1" class="cssTextLabelSize">予算金額</label>
+			</div>
+			<div class="ui-block-b" style="width:70%; text-align:center;">
+				<input type="text" id="BUDGET-negotiationcheckpage_1" name="BUDGET-negotiationcheckpage_1" value="" size="10" autocomplete="on" placeholder="予算金額を入力してください" style="text-align:center" data-mini="true"/>
+			</div>
+		</div>
+	</div>
+	<div data-role="footer" data-theme="g" data-position="fixed" data-tap-toggle="false">
+		<div data-role="navbar" data-iconpos="left">
+			<ul class="negotiation_sub_menu" id="newnegotiation_submenu-negotiationcheckpage_1">
+				<li><a href="#" menutype="negotiation_sub_menu" transpage="negotiationbasepage"      data-transition="slide" data-direction="reverse">基本</a></li>
+				<li><a href="#" menutype="negotiation_sub_menu" transpage="negotiationdetailpage_1"  data-transition="slide" data-direction="reverse">詳細</a></li>
+				<li><a href="#" menutype="negotiation_sub_menu" transpage="negotiationcostplanpage"  data-transition="slide">原価</a></li>
+				<li><a href="#" menutype="negotiation_sub_menu" transpage="" data-transition="slide" data-transition="slide" class="selectTab">チェック</a></li>
+			</ul>
+		</div> 
+		<div data-role="navbar" data-iconpos="left">
+			<ul>
+				<li><a href="#" menutype="negotiation_main_menu" transpage=""                        class="selectTab" submenuid='newnegotiation_submenu-negotiationcheckpage_1'>商談</a></li>
+				<li><a href="#" menutype="negotiation_main_menu" transpage="negotiationvisitlogpage" data-transition="slide">履歴</a></li>
+				<li><a href="#" menutype="negotiation_main_menu" transpage="schedulereportpage"      data-transition="slide">報告</a></li>
+				<li><a href="#" menutype="negotiation_main_menu" transpage="newschedulepage"         data-transition="slide">予定</a></li>
+			</ul>
+		</div> 
+	</div>
+</div>
+
+<!--
+  * 行動チェックページ２(商談情報整理ステージ)
+  *~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<div id="negotiationcheckpage_2" name="negotiationpage" data-role="page" data-theme="c" data-title="行動チェック" style="position:static" data-add-back-btn="false" data-back-btn-text="戻る">
+	<div data-role="header" data-theme="g" data-position="fixed" data-tap-toggle="false">
+		<a href="#" class="ui-btn-left" data-icon="home" data-iconpos="notext" id="returnhome-negotiationcheckpage_2">Home</a>
+		<h1 name="pagetitle_negotiationcheckpage" class="wordbreak">ステージチェック</h1>
+		<a href="#" class="ui-btn-right" data-icon="back" data-iconpos="notext" id="returnbacklist-negotiationcheckpage_2">戻る</a>
+		<div class="ui-grid-b" style="width:100%; border:0px;">
+			<div class="ui-block-a">
+				<a href="#" id="negotiation_undo-negotiationcheckpage_2" data-role="button" data-icon="refresh"  data-iconpos="left" data-mini="true" style="padding: 1 1; margin: 0; border-width: 0 0 0px 0; overflow: visible;">やり直し</a>
+			</div>
+			<div class="ui-block-b">
+				<a href="#" id="negotiation_delete-negotiationcheckpage_2" data-role="button" data-icon="delete"  data-iconpos="right" data-mini="true" style="padding: 1 1; margin: 0; border-width: 0 0 0px 0; overflow: visible;">削除</a>
+			</div>
+			<div class="ui-block-c">
+				<a href="#" id="negotiation_regist-negotiationcheckpage_2" data-role="button" data-icon="check"   data-iconpos="right"  data-mini="true" style="padding: 1 1; margin: 0; border-width: 0 0 0px 0; overflow: visible;">登録</a>
+			</div>
+		</div>
+		<div class="ui-bar-c" style="border:0px; text-align:right;">
+				<span><a href="#negotiationcheckpage_1" data-transition="slide" data-direction="reverse">○</a></span>&nbsp;
+				<span><a href="#">商談情報整理</a></span>&nbsp;
+				<span><a href="#negotiationcheckpage_3" data-transition="slide">○</a></span>&nbsp;
+				<span><a href="#negotiationcheckpage_4" data-transition="slide">○</a></span>&nbsp;
+				<span><a href="#negotiationcheckpage_5" data-transition="slide">○</a></span>&nbsp;
+				<span><a href="#negotiationcheckpage_6" data-transition="slide">○</a></span>&nbsp;
+				<span><a href="#negotiationcheckpage_7" data-transition="slide">○</a></span>&nbsp;
+		</div> 
+	</div>
+	<div data-role="fieldcontain" data-theme="c" style="border:0px;">
+		<div class="ui-grid ui-bar ui-bar-c" style="border:0px;">
+			<label for="BUSINESS_ISSUES-negotiationcheckpage_2" class="cssTextLabelSize">ビジネス課題</label>
+			<textarea id="BUSINESS_ISSUES-negotiationcheckpage_2" name="BUSINESS_ISSUES-negotiationcheckpage_2"></textarea>
+		</div>
+		<div data-role="none" class="ui-grid ui-bar ui-bar-c" style="border:0px; text-align:left;">
+			<fieldset id="RFP_AVAILABLE_FLAG-negotiationcheckpage_2" data-role="controlgroup" data-type="horizontal">
+				<legend>ＲＦＰの入手</legend>
+				<input id="RFP_AVAILABLE_FLAG-yet-negotiationcheckpage_2" name="RFP_AVAILABLE_FLAG-negotiationcheckpage_2" type="radio" value="yet" checked />
+				<label for="RFP_AVAILABLE_FLAG-yet-negotiationcheckpage_2">未</label>
+				<input id="RFP_AVAILABLE_FLAG-pre-negotiationcheckpage_2" name="RFP_AVAILABLE_FLAG-negotiationcheckpage_2" type="radio" value="pre" />
+				<label for="RFP_AVAILABLE_FLAG-pre-negotiationcheckpage_2">済</label>
+				<input id="RFP_AVAILABLE_FLAG-non-negotiationcheckpage_2" name="RFP_AVAILABLE_FLAG-negotiationcheckpage_2" type="radio" value="non" />
+				<label for="RFP_AVAILABLE_FLAG-non-negotiationcheckpage_2">必要なし</label>
+			</fieldset>
+		</div>
+		<div data-role="none" class="ui-grid ui-bar ui-bar-c" style="border:0px; text-align:left;">
+			<fieldset id="CONFLICT_FLAG-negotiationcheckpage_2" data-role="controlgroup" data-type="horizontal">
+				<legend>競合</legend>
+				<input id="CONFLICT_FLAG-yet-negotiationcheckpage_2" name="CONFLICT_FLAG-negotiationcheckpage_2" type="radio" value="non" checked />
+				<label for="CONFLICT_FLAG-yet-negotiationcheckpage_2">なし</label>
+				<input id="CONFLICT_FLAG-pre-negotiationcheckpage_2" name="CONFLICT_FLAG-negotiationcheckpage_2" type="radio" value="pre" />
+				<label for="CONFLICT_FLAG-pre-negotiationcheckpage_2">あり</label>
+			</fieldset>
+			<textarea id="CONFLICT_MEASURES-negotiationcheckpage_2" name="CONFLICT_MEASURES" placeholder="競合対策を入力してください"></textarea>
+		</div>
+		<div data-role="none" class="ui-grid ui-bar ui-bar-c" style="border:0px; text-align:left;">
+			<label for="CONFIRM_DECISION_PROCESS-negotiationcheckpage_2" class="cssTextLabelSize">決定プロセス確認</label>
+			<textarea id="CONFIRM_DECISION_PROCESS-negotiationcheckpage_2" name="CONFIRM_DECISION_PROCESS-negotiationcheckpage_2" placeholder="確認内容を入力してください"></textarea>
+		</div>
+		<div data-role="none" class="ui-grid ui-bar ui-bar-c" style="border:0px; text-align:left;">
+			<label for="CONFIRM_CRITERIA_DECISION-negotiationcheckpage_2" class="cssTextLabelSize">決定判断基準確認</label>
+			<textarea id="CONFIRM_CRITERIA_DECISION-negotiationcheckpage_2" name="CONFIRM_CRITERIA_DECISION-negotiationcheckpage_2" placeholder="確認内容を入力してください"></textarea>
+		</div>
+	</div>
+	<div data-role="footer" data-theme="g" data-position="fixed" data-tap-toggle="false">
+		<div data-role="navbar" data-iconpos="left">
+			<ul class="negotiation_sub_menu" id="newnegotiation_submenu-negotiationcheckpage_2">
+				<li><a href="#" menutype="negotiation_sub_menu" transpage="negotiationbasepage"      data-transition="slide" data-direction="reverse">基本</a></li>
+				<li><a href="#" menutype="negotiation_sub_menu" transpage="negotiationdetailpage_1"  data-transition="slide" data-direction="reverse">詳細</a></li>
+				<li><a href="#" menutype="negotiation_sub_menu" transpage="negotiationcostplanpage"  data-transition="slide">原価</a></li>
+				<li><a href="#" menutype="negotiation_sub_menu" transpage="" data-transition="slide" data-transition="slide" class="selectTab">チェック</a></li>
+			</ul>
+		</div> 
+		<div data-role="navbar" data-iconpos="left">
+			<ul>
+				<li><a href="#" menutype="negotiation_main_menu" transpage=""                        class="selectTab" submenuid='newnegotiation_submenu-negotiationcheckpage_1'>商談</a></li>
+				<li><a href="#" menutype="negotiation_main_menu" transpage="negotiationvisitlogpage" data-transition="slide">履歴</a></li>
+				<li><a href="#" menutype="negotiation_main_menu" transpage="schedulereportpage"      data-transition="slide">報告</a></li>
+				<li><a href="#" menutype="negotiation_main_menu" transpage="newschedulepage"         data-transition="slide">予定</a></li>
+			</ul>
+		</div> 
+	</div>
+</div>
+
+<!--
+  * 行動チェックページ３(提案ステージ)
+  *~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<div id="negotiationcheckpage_3" name="negotiationpage" data-role="page" data-theme="c" data-title="行動チェック" style="position:static" data-add-back-btn="false" data-back-btn-text="戻る">
+	<div data-role="header" data-theme="g" data-position="fixed" data-tap-toggle="false">
+		<a href="#" class="ui-btn-left" data-icon="home" data-iconpos="notext" id="returnhome-negotiationcheckpage_3">Home</a>
+		<h1 name="pagetitle_negotiationcheckpage" class="wordbreak">ステージチェック</h1>
+		<a href="#" class="ui-btn-right" data-icon="back" data-iconpos="notext" id="returnbacklist-negotiationcheckpage_3">戻る</a>
+		<div class="ui-grid-b" style="width:100%; border:0px;">
+			<div class="ui-block-a">
+				<a href="#" id="negotiation_undo-negotiationcheckpage_3" data-role="button" data-icon="refresh"  data-iconpos="left" data-mini="true" style="padding: 1 1; margin: 0; border-width: 0 0 0px 0; overflow: visible;">やり直し</a>
+			</div>
+			<div class="ui-block-b">
+				<a href="#" id="negotiation_delete-negotiationcheckpage_3" data-role="button" data-icon="delete"  data-iconpos="right" data-mini="true" style="padding: 1 1; margin: 0; border-width: 0 0 0px 0; overflow: visible;">削除</a>
+			</div>
+			<div class="ui-block-c">
+				<a href="#" id="negotiation_regist-negotiationcheckpage_3" data-role="button" data-icon="check"   data-iconpos="right"  data-mini="true" style="padding: 1 1; margin: 0; border-width: 0 0 0px 0; overflow: visible;">登録</a>
+			</div>
+		</div>
+		<div class="ui-bar-c" style="border:0px; text-align:right;">
+				<span><a href="#negotiationcheckpage_1" data-transition="slide" data-direction="reverse">○</a></span>&nbsp;
+				<span><a href="#negotiationcheckpage_2" data-transition="slide" data-direction="reverse">○</a></span>&nbsp;
+				<span><a href="#">提案</a></span>&nbsp;
+				<span><a href="#negotiationcheckpage_4" data-transition="slide">○</a></span>&nbsp;
+				<span><a href="#negotiationcheckpage_5" data-transition="slide">○</a></span>&nbsp;
+				<span><a href="#negotiationcheckpage_6" data-transition="slide">○</a></span>&nbsp;
+				<span><a href="#negotiationcheckpage_7" data-transition="slide">○</a></span>&nbsp;
+		</div> 
+	</div>
+	<div data-role="fieldcontain" data-theme="c" style="border:0px;">
+		<div data-role="none" class="ui-grid ui-bar ui-bar-c" style="border:0px; text-align:left;">
+			<fieldset data-role="controlgroup" data-type="horizontal">
+				<legend>概算見積もり・提案書提示</legend>  
+				<input type="checkbox" id="PROPOSAL_PRESENT_FLAG-negotiationcheckpage_3" name="PROPOSAL_PRESENT_FLAG-negotiationcheckpage_3" class="custom" />  
+				<label for="PROPOSAL_PRESENT_FLAG-negotiationcheckpage_3">提示済み</label>  
+			</fieldset>  
+		</div>
+	</div>
+	<div data-role="footer" data-theme="g" data-position="fixed" data-tap-toggle="false">
+		<div data-role="navbar" data-iconpos="left">
+			<ul class="negotiation_sub_menu" id="newnegotiation_submenu-negotiationcheckpage_3">
+				<li><a href="#" menutype="negotiation_sub_menu" transpage="negotiationbasepage"      data-transition="slide" data-direction="reverse">基本</a></li>
+				<li><a href="#" menutype="negotiation_sub_menu" transpage="negotiationdetailpage_1"  data-transition="slide" data-direction="reverse">詳細</a></li>
+				<li><a href="#" menutype="negotiation_sub_menu" transpage="negotiationcostplanpage"  data-transition="slide">原価</a></li>
+				<li><a href="#" menutype="negotiation_sub_menu" transpage="" data-transition="slide" data-transition="slide" class="selectTab">チェック</a></li>
+			</ul>
+		</div> 
+		<div data-role="navbar" data-iconpos="left">
+			<ul>
+				<li><a href="#" menutype="negotiation_main_menu" transpage=""                        class="selectTab" submenuid='newnegotiation_submenu-negotiationcheckpage_1'>商談</a></li>
+				<li><a href="#" menutype="negotiation_main_menu" transpage="negotiationvisitlogpage" data-transition="slide">履歴</a></li>
+				<li><a href="#" menutype="negotiation_main_menu" transpage="schedulereportpage"      data-transition="slide">報告</a></li>
+				<li><a href="#" menutype="negotiation_main_menu" transpage="newschedulepage"         data-transition="slide">予定</a></li>
+			</ul>
+		</div> 
+	</div>
+</div>
+
+<!--
+  * 行動チェックページ４(見積提示ステージ)
+  *~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<div id="negotiationcheckpage_4" name="negotiationpage" data-role="page" data-theme="c" data-title="行動チェック" style="position:static" data-add-back-btn="false" data-back-btn-text="戻る">
+	<div data-role="header" data-theme="g" data-position="fixed" data-tap-toggle="false">
+		<a href="#" class="ui-btn-left" data-icon="home" data-iconpos="notext" id="returnhome-negotiationcheckpage_4">Home</a>
+		<h1 id="pagetitle_negotiationcheckpage" class="wordbreak">ステージチェック</h1>
+		<a href="#" class="ui-btn-right" data-icon="back" data-iconpos="notext" id="returnbacklist-negotiationcheckpage_4">戻る</a>
+		<div class="ui-grid-b" style="width:100%; border:0px;">
+			<div class="ui-block-a">
+				<a href="#" id="negotiation_undo-negotiationcheckpage_4" data-role="button" data-icon="refresh"  data-iconpos="left" data-mini="true" style="padding: 1 1; margin: 0; border-width: 0 0 0px 0; overflow: visible;">やり直し</a>
+			</div>
+			<div class="ui-block-b">
+				<a href="#" id="negotiation_delete-negotiationcheckpage_4" data-role="button" data-icon="delete"  data-iconpos="right" data-mini="true" style="padding: 1 1; margin: 0; border-width: 0 0 0px 0; overflow: visible;">削除</a>
+			</div>
+			<div class="ui-block-c">
+				<a href="#" id="negotiation_regist-negotiationcheckpage_4" data-role="button" data-icon="check"   data-iconpos="right"  data-mini="true" style="padding: 1 1; margin: 0; border-width: 0 0 0px 0; overflow: visible;">登録</a>
+			</div>
+		</div>
+		<div class="ui-bar-c" style="border:0px; text-align:right;">
+				<span><a href="#negotiationcheckpage_1" data-transition="slide" data-direction="reverse">○</a></span>&nbsp;
+				<span><a href="#negotiationcheckpage_2" data-transition="slide" data-direction="reverse">○</a></span>&nbsp;
+				<span><a href="#negotiationcheckpage_3" data-transition="slide" data-direction="reverse">○</a></span>&nbsp;
+				<span><a href="#">見積提示</a></span>&nbsp;
+				<span><a href="#negotiationcheckpage_5" data-transition="slide">○</a></span>&nbsp;
+				<span><a href="#negotiationcheckpage_6" data-transition="slide">○</a></span>&nbsp;
+				<span><a href="#negotiationcheckpage_7" data-transition="slide">○</a></span>&nbsp;
+		</div> 
+	</div>
+	<div data-role="fieldcontain" data-theme="c" style="border:0px;">
+		<div data-role="none" class="ui-grid ui-bar ui-bar-c" style="border:0px; text-align:left;">
+			<fieldset data-role="controlgroup" data-type="horizontal">
+				<legend>受注金額確認</legend>  
+				<input type="checkbox" id="CONFIRM_PRESENT_ESTIMATES_ORDER_AMOUNT_FLAG-negotiationcheckpage_4" name="CONFIRM_PRESENT_ESTIMATES_ORDER_AMOUNT_FLAG-negotiationcheckpage_4" class="custom" />  
+				<label for="CONFIRM_PRESENT_ESTIMATES_ORDER_AMOUNT_FLAG-negotiationcheckpage_4">確認済み</label>  
+				<span id="CONFIRM_PRESENT_ESTIMATES_ORDER_AMOUNT-negotiationcheckpage_4" style="text-align:right; border:0px; font-weight:normal; margin:0; padding:0">0</span>千円
+			</fieldset>  
+		</div>
+		<div data-role="none" class="ui-grid ui-bar ui-bar-c" style="border:0px; text-align:left;">
+			<fieldset data-role="controlgroup" data-type="horizontal">
+				<legend>顧客発注時期確認</legend>  
+				<input type="checkbox" id="CONFIRM_PRESENT_ESTIMATES_ORDER_TIMING_FLAG-negotiationcheckpage_4" name="CONFIRM_PRESENT_ESTIMATES_ORDER_TIMING_FLAG-negotiationcheckpage_4" class="custom" />  
+				<label for="CONFIRM_PRESENT_ESTIMATES_ORDER_TIMING_FLAG-negotiationcheckpage_4">確認済み</label>  
+				<span id="CONFIRM_PRESENT_ESTIMATES_ORDER_TIMING-negotiationcheckpage_4" style="text-align:right; border:0px; font-weight:normal; margin:0; padding:0">yyyy/MM/dd</span>
+			</fieldset>  
+		</div>
+		<div data-role="none" class="ui-grid ui-bar ui-bar-c" style="border:0px; text-align:left;">
+			<fieldset data-role="controlgroup" data-type="horizontal">
+				<legend>正式見積りの提示</legend>  
+				<input type="checkbox" id="OFFICIAL_ESTIMATES_PRESENT_FLAG-negotiationcheckpage_4" name="OFFICIAL_ESTIMATES_PRESENT_FLAG-negotiationcheckpage_4" class="custom" />  
+				<label for="OFFICIAL_ESTIMATES_PRESENT_FLAG-negotiationcheckpage_4">提示済み</label>  
+			</fieldset>  
+		</div>
+	</div>
+	<div data-role="footer" data-theme="g" data-position="fixed" data-tap-toggle="false">
+		<div data-role="navbar" data-iconpos="left">
+			<ul class="negotiation_sub_menu" id="newnegotiation_submenu-negotiationcheckpage_4">
+				<li><a href="#" menutype="negotiation_sub_menu" transpage="negotiationbasepage"      data-transition="slide" data-direction="reverse">基本</a></li>
+				<li><a href="#" menutype="negotiation_sub_menu" transpage="negotiationdetailpage_1"  data-transition="slide" data-direction="reverse">詳細</a></li>
+				<li><a href="#" menutype="negotiation_sub_menu" transpage="negotiationcostplanpage"  data-transition="slide">原価</a></li>
+				<li><a href="#" menutype="negotiation_sub_menu" transpage="" data-transition="slide" data-transition="slide" class="selectTab">チェック</a></li>
+			</ul>
+		</div> 
+		<div data-role="navbar" data-iconpos="left">
+			<ul>
+				<li><a href="#" menutype="negotiation_main_menu" transpage=""                        class="selectTab" submenuid='newnegotiation_submenu-negotiationcheckpage_1'>商談</a></li>
+				<li><a href="#" menutype="negotiation_main_menu" transpage="negotiationvisitlogpage" data-transition="slide">履歴</a></li>
+				<li><a href="#" menutype="negotiation_main_menu" transpage="schedulereportpage"      data-transition="slide">報告</a></li>
+				<li><a href="#" menutype="negotiation_main_menu" transpage="newschedulepage"         data-transition="slide">予定</a></li>
+			</ul>
+		</div> 
+	</div>
+</div>
+
+<!--
+  * 行動チェックページ５(契約手続きステージ)
+  *~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<div id="negotiationcheckpage_5" name="negotiationpage" data-role="page" data-theme="c" data-title="行動チェック" style="position:static" data-add-back-btn="false" data-back-btn-text="戻る">
+	<div data-role="header" data-theme="g" data-position="fixed" data-tap-toggle="false">
+		<a href="#" class="ui-btn-left" data-icon="home" data-iconpos="notext" id="returnhome-negotiationcheckpage_5">Home</a>
+		<h1 name="pagetitle_negotiationcheckpage" class="wordbreak">ステージチェック</h1>
+		<a href="#" class="ui-btn-right" data-icon="back" data-iconpos="notext" id="returnbacklist-negotiationcheckpage_5">戻る</a>
+		<div class="ui-grid-b" style="width:100%; border:0px;">
+			<div class="ui-block-a">
+				<a href="#" id="negotiation_undo-negotiationcheckpage_5" data-role="button" data-icon="refresh"  data-iconpos="left" data-mini="true" style="padding: 1 1; margin: 0; border-width: 0 0 0px 0; overflow: visible;">やり直し</a>
+			</div>
+			<div class="ui-block-b">
+				<a href="#" id="negotiation_delete-negotiationcheckpage_5" data-role="button" data-icon="delete"  data-iconpos="right" data-mini="true" style="padding: 1 1; margin: 0; border-width: 0 0 0px 0; overflow: visible;">削除</a>
+			</div>
+			<div class="ui-block-c">
+				<a href="#" id="negotiation_regist-negotiationcheckpage_5" data-role="button" data-icon="check"   data-iconpos="right"  data-mini="true" style="padding: 1 1; margin: 0; border-width: 0 0 0px 0; overflow: visible;">登録</a>
+			</div>
+		</div>
+		<div class="ui-bar-c" style="border:0px; text-align:right;">
+				<span><a href="#negotiationcheckpage_1" data-transition="slide" data-direction="reverse">○</a></span>&nbsp;
+				<span><a href="#negotiationcheckpage_2" data-transition="slide" data-direction="reverse">○</a></span>&nbsp;
+				<span><a href="#negotiationcheckpage_3" data-transition="slide" data-direction="reverse">○</a></span>&nbsp;
+				<span><a href="#negotiationcheckpage_4" data-transition="slide" data-direction="reverse">○</a></span>&nbsp;
+				<span><a href="#">契約手続き</a></span>&nbsp;
+				<span><a href="#negotiationcheckpage_6" data-transition="slide">○</a></span>&nbsp;
+				<span><a href="#negotiationcheckpage_7" data-transition="slide">○</a></span>&nbsp;
+		</div> 
+	</div>
+	<div data-role="fieldcontain" data-theme="c" style="border:0px;">
+		<div data-role="none" class="ui-grid ui-bar ui-bar-c" style="border:0px; text-align:left;">
+			<fieldset data-role="controlgroup" data-type="horizontal">
+				<legend>契約手続きの合意</legend>  
+				<input type="checkbox" id="CONTRACT_PROCEDURES_AGREEMENT_CONTRACT_PROCEDURES_FLAG-negotiationcheckpage_5" name="CONTRACT_PROCEDURES_AGREEMENT_CONTRACT_PROCEDURES_FLAG-negotiationcheckpage_5" class="custom" />  
+				<label for="CONTRACT_PROCEDURES_AGREEMENT_CONTRACT_PROCEDURES_FLAG-negotiationcheckpage_5">合意済み</label>  
+			</fieldset>  
+		</div>
+		<div data-role="none" class="ui-grid ui-bar ui-bar-c" style="border:0px; text-align:left;">
+			<fieldset data-role="controlgroup" data-type="horizontal">
+				<legend>契約書条件の合意</legend>  
+				<input type="checkbox" id="CONTRACT_PROCEDURES_AGREEMENT_CONTRACT_TERMS_FLAG-negotiationcheckpage_5" name="CONTRACT_PROCEDURES_AGREEMENT_CONTRACT_TERMS_FLAG-negotiationcheckpage_5" class="custom" />  
+				<label for="CONTRACT_PROCEDURES_AGREEMENT_CONTRACT_TERMS_FLAG-negotiationcheckpage_5">合意済み</label>  
+			</fieldset>  
+		</div>
+		<div data-role="none" class="ui-grid ui-bar ui-bar-c" style="border:0px; text-align:left;">
+			<fieldset data-role="controlgroup" data-type="horizontal">
+				<legend>内示書の入手</legend>  
+				<input type="checkbox" id="CONTRACT_PROCEDURES_OBTAINING_CERTIFICATE_UNOFFICIAL_ANNOUNCEMENT_FLAG-negotiationcheckpage_5" name="CONTRACT_PROCEDURES_OBTAINING_CERTIFICATE_UNOFFICIAL_ANNOUNCEMENT_FLAG-negotiationcheckpage_5" class="custom" />  
+				<label for="CONTRACT_PROCEDURES_OBTAINING_CERTIFICATE_UNOFFICIAL_ANNOUNCEMENT_FLAG-negotiationcheckpage_5">入手済み</label>
+			</fieldset>  
+		</div>
+		<div data-role="none" class="ui-grid ui-bar ui-bar-c" style="border:0px; text-align:left;">
+			<fieldset data-role="controlgroup" data-type="horizontal">
+				<legend>顧客稟議通過確認</legend>  
+				<input type="checkbox" id="CONTRACT_PROCEDURES_PASSAGE_CONFIRMATION_INTERNAL_MEMO_FLAG-negotiationcheckpage_5" name="CONTRACT_PROCEDURES_PASSAGE_CONFIRMATION_INTERNAL_MEMO_FLAG-negotiationcheckpage_5" class="custom" />  
+				<label for="CONTRACT_PROCEDURES_PASSAGE_CONFIRMATION_INTERNAL_MEMO_FLAG-negotiationcheckpage_5">確認済み</label>
+			</fieldset>  
+		</div>
+		<div data-role="none" class="ui-grid ui-bar ui-bar-c" style="border:0px; text-align:left;">
+			<fieldset data-role="controlgroup" data-type="horizontal">
+				<legend>契約書締結</legend>  
+				<input type="checkbox" id="CONTRACT_PROCEDURES_CONTRACT_ENTERED_INTO_FLAG-negotiationcheckpage_5" name="CONTRACT_PROCEDURES_CONTRACT_ENTERED_INTO_FLAG-negotiationcheckpage_5" class="custom" />  
+				<label for="CONTRACT_PROCEDURES_CONTRACT_ENTERED_INTO_FLAG-negotiationcheckpage_5">締結済み</label>
+			</fieldset>  
+		</div>
+		<div data-role="none" class="ui-grid ui-bar ui-bar-c" style="border:0px; text-align:left;">
+			<fieldset data-role="controlgroup" data-type="horizontal">
+				<legend>証憑の取得</legend>  
+				<input type="checkbox" id="CONTRACT_PROCEDURES_OBTAIN_EVIDENCE_FLAG-negotiationcheckpage_5" name="CONTRACT_PROCEDURES_OBTAIN_EVIDENCE_FLAG-negotiationcheckpage_5" class="custom" />  
+				<label for="CONTRACT_PROCEDURES_OBTAIN_EVIDENCE_FLAG-negotiationcheckpage_5">取得済み</label>
+			</fieldset>  
+		</div>
+	</div>
+	<div data-role="footer" data-theme="g" data-position="fixed" data-tap-toggle="false">
+		<div data-role="navbar" data-iconpos="left">
+			<ul class="negotiation_sub_menu" id="newnegotiation_submenu-negotiationcheckpage_5">
+				<li><a href="#" menutype="negotiation_sub_menu" transpage="negotiationbasepage"      data-transition="slide" data-direction="reverse">基本</a></li>
+				<li><a href="#" menutype="negotiation_sub_menu" transpage="negotiationdetailpage_1"  data-transition="slide" data-direction="reverse">詳細</a></li>
+				<li><a href="#" menutype="negotiation_sub_menu" transpage="negotiationcostplanpage"  data-transition="slide">原価</a></li>
+				<li><a href="#" menutype="negotiation_sub_menu" transpage="" data-transition="slide" data-transition="slide" class="selectTab">チェック</a></li>
+			</ul>
+		</div> 
+		<div data-role="navbar" data-iconpos="left">
+			<ul>
+				<li><a href="#" menutype="negotiation_main_menu" transpage=""                        class="selectTab" submenuid='newnegotiation_submenu-negotiationcheckpage_1'>商談</a></li>
+				<li><a href="#" menutype="negotiation_main_menu" transpage="negotiationvisitlogpage" data-transition="slide">履歴</a></li>
+				<li><a href="#" menutype="negotiation_main_menu" transpage="schedulereportpage"      data-transition="slide">報告</a></li>
+				<li><a href="#" menutype="negotiation_main_menu" transpage="newschedulepage"         data-transition="slide">予定</a></li>
+			</ul>
+		</div> 
+	</div>
+</div>
+<!--
+  * 行動チェックページ６(契約ステージ)
+  *~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<div id="negotiationcheckpage_6" name="negotiationpage" data-role="page" data-theme="c" data-title="行動チェック" class='ui-pageNAMI' style="position:static" data-add-back-btn="false" data-back-btn-text="戻る">
+	<div data-role="header" data-theme="g" data-position="fixed" data-tap-toggle="false">
+		<a href="#" class="ui-btn-left" data-icon="home" data-iconpos="notext" id="returnhome-negotiationcheckpage_6">Home</a>
+		<h1 name="pagetitle_negotiationcheckpage" class="wordbreak">ステージチェック</h1>
+		<a href="#" class="ui-btn-right" data-icon="back" data-iconpos="notext" id="returnbacklist-negotiationcheckpage_6">戻る</a>
+		<div class="ui-grid-b" style="width:100%; border:0px;">
+			<div class="ui-block-a">
+				<a href="#" id="negotiation_undo-negotiationcheckpage_6" data-role="button" data-icon="refresh"  data-iconpos="left" data-mini="true" style="padding: 1 1; margin: 0; border-width: 0 0 0px 0; overflow: visible;">やり直し</a>
+			</div>
+			<div class="ui-block-b">
+				<a href="#" id="negotiation_delete-negotiationcheckpage_6" data-role="button" data-icon="delete"  data-iconpos="right" data-mini="true" style="padding: 1 1; margin: 0; border-width: 0 0 0px 0; overflow: visible;">削除</a>
+			</div>
+			<div class="ui-block-c">
+				<a href="#" id="negotiation_regist-negotiationcheckpage_6" data-role="button" data-icon="check"   data-iconpos="right"  data-mini="true" style="padding: 1 1; margin: 0; border-width: 0 0 0px 0; overflow: visible;">登録</a>
+			</div>
+		</div>
+		<div class="ui-bar-c" style="border:0px; text-align:right;">
+				<span><a href="#negotiationcheckpage_1" data-transition="slide" data-direction="reverse">○</a></span>&nbsp;
+				<span><a href="#negotiationcheckpage_2" data-transition="slide" data-direction="reverse">○</a></span>&nbsp;
+				<span><a href="#negotiationcheckpage_3" data-transition="slide" data-direction="reverse">○</a></span>&nbsp;
+				<span><a href="#negotiationcheckpage_4" data-transition="slide" data-direction="reverse">○</a></span>&nbsp;
+				<span><a href="#negotiationcheckpage_5" data-transition="slide" data-direction="reverse">○</a></span>&nbsp;
+				<span><a href="#">契約</a></span>&nbsp;
+				<span><a href="#negotiationcheckpage_7" data-transition="slide">○</a></span>&nbsp;
+		</div> 
+	</div>
+	<div data-role="fieldcontain" data-theme="c" style="border:0px;">
+		<div style='width: 100%;'>
+			<div style='width: 100%; text-align:center;'>
+				<h3><span style="color:red;">おめでとーございます。</span></h3>
+				<h><span style="color:white;">契約ステージに商談チェックはありません。</span></h>
+			</div>
+			<div style='width: 40%; margin: 0 auto;'>
+				<img id="negotiation_salesstage_contract_image" src='./images/negotiation_salesstage_contract.gif' width='100' height='100' alt='' style='position:center; opacity: 1.0;'>
+			</div>
+		</div>
+	</div>
+	<div data-role="footer" data-theme="g" data-position="fixed" data-tap-toggle="false">
+		<div data-role="navbar" data-iconpos="left">
+			<ul class="negotiation_sub_menu" id="newnegotiation_submenu-negotiationcheckpage_6">
+				<li><a href="#" menutype="negotiation_sub_menu" transpage="negotiationbasepage"      data-transition="slide" data-direction="reverse">基本</a></li>
+				<li><a href="#" menutype="negotiation_sub_menu" transpage="negotiationdetailpage_1"  data-transition="slide" data-direction="reverse">詳細</a></li>
+				<li><a href="#" menutype="negotiation_sub_menu" transpage="negotiationcostplanpage"  data-transition="slide">原価</a></li>
+				<li><a href="#" menutype="negotiation_sub_menu" transpage="" data-transition="slide" data-transition="slide" class="selectTab">チェック</a></li>
+			</ul>
+		</div> 
+		<div data-role="navbar" data-iconpos="left">
+			<ul>
+				<li><a href="#" menutype="negotiation_main_menu" transpage=""                        class="selectTab" submenuid='newnegotiation_submenu-negotiationcheckpage_1'>商談</a></li>
+				<li><a href="#" menutype="negotiation_main_menu" transpage="negotiationvisitlogpage" data-transition="slide">履歴</a></li>
+				<li><a href="#" menutype="negotiation_main_menu" transpage="schedulereportpage"      data-transition="slide">報告</a></li>
+				<li><a href="#" menutype="negotiation_main_menu" transpage="newschedulepage"         data-transition="slide">予定</a></li>
+			</ul>
+		</div> 
+	</div>
+</div>
+
+<!--
+  * 行動チェックページ７(失注)
+  *~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<div id="negotiationcheckpage_7" name="negotiationpage" data-role="page" data-theme="c" data-title="行動チェック" style="position:static" data-add-back-btn="false" data-back-btn-text="戻る">
+	<div data-role="header" data-theme="g" data-position="fixed" data-tap-toggle="false">
+		<a href="#" class="ui-btn-left" data-icon="home" data-iconpos="notext" id="returnhome-negotiationcheckpage_7">Home</a>
+		<h1 name="pagetitle_negotiationcheckpage" class="wordbreak">ステージチェック</h1>
+		<a href="#" class="ui-btn-right" data-icon="back" data-iconpos="notext" id="returnbacklist-negotiationcheckpage_7">戻る</a>
+		<div class="ui-grid-b" style="width:100%; border:0px;">
+			<div class="ui-block-a">
+				<a href="#" id="negotiation_undo-negotiationcheckpage_7" data-role="button" data-icon="refresh"  data-iconpos="left" data-mini="true" style="padding: 1 1; margin: 0; border-width: 0 0 0px 0; overflow: visible;">やり直し</a>
+			</div>
+			<div class="ui-block-b">
+				<a href="#" id="negotiation_delete-negotiationcheckpage_7" data-role="button" data-icon="delete"  data-iconpos="right" data-mini="true" style="padding: 1 1; margin: 0; border-width: 0 0 0px 0; overflow: visible;">削除</a>
+			</div>
+			<div class="ui-block-c">
+				<a href="#" id="negotiation_regist-negotiationcheckpage_7" data-role="button" data-icon="check"   data-iconpos="right"  data-mini="true" style="padding: 1 1; margin: 0; border-width: 0 0 0px 0; overflow: visible;">登録</a>
+			</div>
+		</div>
+		<div class="ui-bar-c" style="border:0px; text-align:right;">
+				<span><a href="#negotiationcheckpage_1" data-transition="slide" data-direction="reverse">○</a></span>&nbsp;
+				<span><a href="#negotiationcheckpage_2" data-transition="slide" data-direction="reverse">○</a></span>&nbsp;
+				<span><a href="#negotiationcheckpage_3" data-transition="slide" data-direction="reverse">○</a></span>&nbsp;
+				<span><a href="#negotiationcheckpage_4" data-transition="slide" data-direction="reverse">○</a></span>&nbsp;
+				<span><a href="#negotiationcheckpage_5" data-transition="slide" data-direction="reverse">○</a></span>&nbsp;
+				<span><a href="#negotiationcheckpage_6" data-transition="slide" data-direction="reverse">○</a></span>&nbsp;
+				<span><a href="#">失注</a></span>&nbsp;
+		</div> 
+	</div>
+	<div data-role="fieldcontain" data-theme="c" style="border:0px;">
+		<div class="ui-grid ui-bar ui-bar-c" style="border:0px;">
+			<label for="LOST_REASON-negotiationcheckpage_7" class="cssTextLabelSize">失注理由</label>
+			<textarea id="LOST_REASON-negotiationcheckpage_7" name="LOST_REASON"></textarea>
+		</div>
+	</div>
+	<div data-role="footer" data-theme="g" data-position="fixed" data-tap-toggle="false">
+		<div data-role="navbar" data-iconpos="left">
+			<ul class="negotiation_sub_menu" id="newnegotiation_submenu-negotiationcheckpage_7">
+				<li><a href="#" menutype="negotiation_sub_menu" transpage="negotiationbasepage"      data-transition="slide" data-direction="reverse">基本</a></li>
+				<li><a href="#" menutype="negotiation_sub_menu" transpage="negotiationdetailpage_1"  data-transition="slide" data-direction="reverse">詳細</a></li>
+				<li><a href="#" menutype="negotiation_sub_menu" transpage="negotiationcostplanpage"  data-transition="slide">原価</a></li>
+				<li><a href="#" menutype="negotiation_sub_menu" transpage="" data-transition="slide" data-transition="slide" class="selectTab">チェック</a></li>
+			</ul>
+		</div> 
+		<div data-role="navbar" data-iconpos="left">
+			<ul>
+				<li><a href="#" menutype="negotiation_main_menu" transpage=""                        class="selectTab" submenuid='newnegotiation_submenu-negotiationcheckpage_1'>商談</a></li>
+				<li><a href="#" menutype="negotiation_main_menu" transpage="negotiationvisitlogpage" data-transition="slide">履歴</a></li>
+				<li><a href="#" menutype="negotiation_main_menu" transpage="schedulereportpage"      data-transition="slide">報告</a></li>
+				<li><a href="#" menutype="negotiation_main_menu" transpage="newschedulepage"         data-transition="slide">予定</a></li>
+			</ul>
+		</div> 
+	</div>
+</div>
+
+
+<!--
+  * 活動履歴ページ
+  *~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<div id="negotiationvisitlogpage" data-role="page" data-theme="c" data-title="担当商談" style="position:static" data-add-back-btn="false" data-back-btn-text="戻る">
+	<div data-role="header" data-theme="g" data-position="fixed" data-tap-toggle="false">
+		<a href="#" class="ui-btn-left" data-icon="home" data-iconpos="notext" id="returnhome-negotiationvisitlogpage">Home</a>
+		<h1 id="pagetitle_negotiationvisitlogpage" class="wordbreak">活動履歴</h1>
+		<a href="#" class="ui-btn-right" data-icon="back" data-iconpos="notext" id="returnbacklist-negotiationvisitlogpage">戻る</a>
+	</div>
+	<div data-role="fieldcontain" data-theme="c" style="border:0px;" id="newnegotiationdetailpage_fieldcontain_5">
+		<div class="ui-grid ui-bar ui-bar-c" style="border:0px;">
+			<div class="ui-block-a" style="width:70%; text-align:left;">
+				<label for="newnegotiation_newschedule" class="cssTextLabelSize">訪問履歴</label>
+				<br/><span style="color:red;">このページの表示形式は将来検討</span>
+			</div>
+			<div data-role="collapsible" data-collapsed="false">
+				<h1><span>2012年09月18日 10:00～11：00</span></h1>
+				<ul id="portalpage_alerm_report_list1" data-role="listview">
+					<li>
+						<a href="#schedulereportpage">
+							<p>矢吹 哲郎</p>
+							<p><span>今季は予算が厳しく、導入は難しいとのこと。</span><span></span></p>
+							<p class="ui-li-aside" style="width:30%"><span>09/18</span><br><span>13：30</span></p>
+						</a>
+					</li>
+					<li>
+						<a href="#schedulereportpage">
+							<p>山下 仁</p>
+							<p><span>来季なら検討の余地があるのか。<br/>予算の規模感はヒヤリングしているのか。</span><span></span></p>
+							<p class="ui-li-aside" style="width:30%"><span>09/18</span><br><span>14：30</span></p>
+						</a>
+					</li>
+					<li>
+						<a href="#schedulereportpage">
+							<p>矢吹 哲郎</p>
+							<p><span>来週に訪問予定があるので、その折に聞きます。</span><span></span></p>
+							<p class="ui-li-aside" style="width:30%"><span>09/18</span><br><span>13：30</span></p>
+						</a>
+					</li>
+				</ul> 
+			</div>
+			<div data-role="collapsible" data-collapsed="false">
+				<h1><span>2012年09月25日 15:00～16：00</span></h1>
+				<ul id="portalpage_alerm_report_list2" data-role="listview">
+					<li>
+						<a href="#schedulereportpage">
+							<p>矢吹 哲郎</p>
+							<p><span>今季の補正予算で導入を行うとのこと。<br/>予算規模は3,000万以下を想定しているとのことです。</span><span></span></p>
+							<p class="ui-li-aside" style="width:30%"><span>09/18</span><br><span>17：30</span></p>
+						</a>
+					</li>
+					<li>
+						<a href="#schedulereportpage">
+							<p>山下 仁</p>
+							<p><span>おめでとう。<br/>早々に見積り提示が行えるよう段取りをしてください。</span><span></span></p>
+							<p class="ui-li-aside" style="width:30%"><span>09/18</span><br><span>17：35</span></p>
+						</a>
+					</li>
+					<li>
+						<a href="#schedulereportpage">
+							<p>矢吹 哲郎</p>
+							<p><span>了解しました。SE側と調整します。<br/>また、見積りは、来週提示します。</span><span></span></p>
+							<p class="ui-li-aside" style="width:30%"><span>09/18</span><br><span>18：30</span></p>
+						</a>
+					</li>
+				</ul> 
+			</div>
+
+			<div data-role="collapsible" data-collapsed="true">
+				<h1><span>2012年11月18日 15:00～16：00</span></h1>
+				<ul id="portalpage_alerm_report_list3" data-role="listview">
+				</ul> 
+			</div>
+			<div data-role="collapsible" data-collapsed="true">
+				<h1><span>2012年11月20日 15:00～16：00</span></h1>
+				<ul id="portalpage_alerm_report_list4" data-role="listview">
+				</ul> 
+			</div>
+			<div data-role="collapsible" data-collapsed="true">
+				<h1><span>2012年11月25日 15:00～16：00</span></h1>
+				<ul id="portalpage_alerm_report_list5" data-role="listview">
+				</ul> 
+			</div>
+		</div>
+	</div>
+	<div data-role="footer" data-theme="g" data-position="fixed" data-tap-toggle="false">
+		<div data-role="navbar" data-iconpos="left">
+			<ul>
+				<li><a href="#" menutype="negotiation_main_menu" transpage="negotiationbasepage" data-transition="slide" data-direction="reverse">商談</a></li>
+				<li><a href="#" menutype="negotiation_main_menu" transpage=""                    data-transition="slide" class="selectTab">履歴</a></li>
+				<li><a href="#" menutype="negotiation_main_menu" transpage="schedulereportpage"  data-transition="slide">報告</a></li>
+				<li><a href="#" menutype="negotiation_main_menu" transpage="newschedulepage"     data-transition="slide">予定</a></li>
+			</ul>
+		</div> 
+	</div>
+</div>
+
+<!--
+  * 訪問活動報告ページ base
+  *~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<div id="schedulereportpage" data-role="page" data-theme="c" data-title="活動報告" style="position:static" data-add-back-btn="false" data-back-btn-text="戻る">
+	<div data-role="header" data-theme="g" data-position="fixed" data-tap-toggle="false">
+		<a href="#" class="ui-btn-left" data-icon="home" data-iconpos="notext" id="returnhome-schedulereportpage">Home</a>
+		<h1 id="pagetitle_schedulereportpage" class="wordbreak">活動報告</h1>
+		<a href="#" class="ui-btn-right" data-icon="back" data-iconpos="notext" id="returnbacklist-schedulereportpage">戻る</a>
+		<div class="ui-grid-b" style="width:100%; border:0px;">
+			<div class="ui-block-a">
+				<a href="#" name="schedulereportpage_undo" data-role="button" data-icon="refresh"  data-iconpos="left" data-mini="true" style="padding: 1 1; margin: 0; border-width: 0 0 0px 0; overflow: visible;">やり直し</a>
+			</div>
+			<div class="ui-block-b">
+				<a href="#" name="schedulereportpage_delete" data-role="button" data-icon="delete"  data-iconpos="right" data-mini="true" style="padding: 1 1; margin: 0; border-width: 0 0 0px 0; overflow: visible;">削除</a>
+			</div>
+			<div class="ui-block-c">
+				<a href="#" name="schedulereportpage_regist" data-role="button" data-icon="check"   data-iconpos="right"  data-mini="true" style="padding: 1 1; margin: 0; border-width: 0 0 0px 0; overflow: visible;">登録</a>
+			</div>
+		</div>
+	</div>
+	<div data-role="fieldcontain" data-theme="c" style="border:0px;">
+		<div class="ui-grid ui-bar ui-bar-c" style="border:0px;">
+			<label for="SCHEDULE_NAME-schedulereportpage" class="cssTextLabelSize">予定名</label>
+			<input type="text" id="SCHEDULE_NAME-schedulereportpage" name="SCHEDULE_NAME-schedulereportpage" value="" size="100" autocomplete="on" readonly placeholder=""/>
+		</div>
+		<div class="ui-grid ui-bar ui-bar-c" style="border:0px;">
+				<label for="START_DATE_DATE-schedulereportpage">開始日時</label>
+				<div class="ui-grid-b">
+					<div class="ui-block-a" style="width:50%; text-align:center;">
+						<input name="START_DATE-schedulereportpage" id="START_DATE_DATE-schedulereportpage" type="text" data-role="datebox" data-options='{"mode":"calbox", "themeDateToday":"e", "lockInput":true, "useModal":false, "focusMode":true}' value=""  style="text-align:left;"/>
+					</div>
+					<div class="ui-block-b" style="width:5%; text-align:center;">
+						&nbsp;
+					</div>
+					<div class="ui-block-c" style="width:40%; text-align:center;">
+						<input name="START_DATE-schedulereportpage" id="START_DATE_TIME-schedulereportpage" type="text" data-role="datebox" data-options='{"mode":"timeflipbox", "lockInput":true, "useModal":false, "focusMode":true, "useClearButton":true,"useCollapsedBut":true}' value="10:00" style="text-align:left;"/>
+					</div>
+					<div class="ui-block-a" style="width:50%; text-align:center;">
+						&nbsp;
+					</div>
+					<div class="ui-block-b" style="width:5%; text-align:center;">
+						&nbsp;
+					</div>
+					<div class="ui-block-c" style="width:40%; text-align:center;">
+						<fieldset data-role="controlgroup" data-type="horizontal">
+							<legend></legend>  
+							<input type="checkbox" id="ALLDAY-schedulereportpage" name="ALLDAY-schedulereportpage" class="custom" />  
+							<label for="ALLDAY-schedulereportpage">終日</label>
+						</fieldset>  
+					</div>
+				</div>
+		</div>
+		<div class="ui-grid ui-bar ui-bar-c" style="border:0px;">
+				<label for="END_DATE_DATE-schedulereportpage">終了日時</label>
+				<div class="ui-grid-b">
+					<div class="ui-block-a" style="width:50%; text-align:center;">
+						<input name="END_DATE-schedulereportpage" id="END_DATE_DATE-schedulereportpage" type="text" data-role="datebox" data-options='{"mode":"calbox", "themeDateToday":"e", "lockInput":true, "useModal":false, "focusMode":true}' value=""  style="text-align:left;"/>
+					</div>
+					<div class="ui-block-b" style="width:5%; text-align:center;">
+						&nbsp;
+					</div>
+					<div class="ui-block-c" style="width:40%; text-align:center;">
+						<input name="END_DATE-schedulereportpage" id="END_DATE_TIME-schedulereportpage" type="text" data-role="datebox" data-options='{"mode":"timeflipbox", "lockInput":true, "useModal":false, "focusMode":true, "useClearButton":true,"useCollapsedBut":true}' value="" style="text-align:left;"/>
+					</div>
+				</div>
+		</div>
+		<div class="ui-grid ui-bar ui-bar-c" style="border:0px;">
+			<label for="SCHEDULE_KIND-schedulereportpage" class="cssTextLabelSize">予定種別</label>
+			<select id="SCHEDULE_KIND-schedulereportpage" name="SCHEDULE_KIND-schedulereportpage" data-native-menu="false">
+				<option>選択してください。</option>
+				<optgroup label="予定種別">
+					<option value="visit">訪問</option>
+					<option value="visithome">来訪</option>
+					<option value="meeting">会議</option>
+					<option value="absence">休暇</option>
+					<option value="other">その他</option>
+				</optgroup>
+			</select>
+		</div>
+		<div class="ui-grid ui-bar ui-bar-c" style="border:0px;">
+			<label for="BUSINESS_ID-schedulereportpage" class="cssTextLabelSize">商談名</label>
+			<input type="text" id="BUSINESS_ID-schedulereportpage" name="BUSINESS_NAME" value="" BUSINESS_ID="" REVISION="" autocomplete="on" placeholder="商談名を設定してください" style="text-align:center" />
+		</div>
+		<div class="ui-grid ui-bar ui-bar-c" style="border:0px;">
+			<label for="CLIENT_ID-schedulereportpage" class="cssTextLabelSize">顧客名</label>
+			<input type="text" id="CLIENT_ID-schedulereportpage" name="CLIENT_NAME" value="" CLIENT_ID="" REVISION="" autocomplete="on" placeholder="顧客名を設定してください" style="text-align:center" />
+		</div>
+		<div class="ui-grid ui-bar ui-bar-c" style="border:0px;">
+			<label for="PLACE-schedulereportpage" class="cssTextLabelSize">場所</label>
+			<input type="text" id="PLACE-schedulereportpage" name="PLACE-schedulereportpage" value="" size="100" autocomplete="on" placeholder="場所を入力してください"/>
+		</div>
+		<div class="ui-grid ui-bar ui-bar-c" style="border:0px;">
+			<label for="PERSON-schedulereportpage" class="cssTextLabelSize">担当者</label>
+			<textarea id="PERSON-schedulereportpage" name="PERSON-schedulereportpage"></textarea>
+		</div>
+		<div class="ui-grid ui-bar ui-bar-c" style="border:0px;">
+			<label for="REQUIREMENT-schedulereportpage" class="cssTextLabelSize">用件</label>
+			<textarea id="REQUIREMENT-schedulereportpage" name="REQUIREMENT-schedulereportpage"></textarea>
+		</div>
+		<div class="ui-grid ui-bar ui-bar-c" style="border:0px;">
+			<label for="PRODUCT_ID-schedulereportpage" class="cssTextLabelSize">商材</label>
+			<input type="text" id="PRODUCT_ID-schedulereportpage" name="PRODUCT_NAME" value="" PRODUCT_ID="" autocomplete="on" placeholder="商材を設定してください" style="text-align:center" />
+		</div>
+		<hr>
+		<div class="ui-grid ui-bar ui-bar-c" style="border:0px;">
+			<label for="MEMO-schedulereportpage" class="cssTextLabelSize">訪問結果メモ</label>
+			<textarea id="MEMO-schedulereportpage" name="MEMO-schedulereportpage"></textarea>
+		</div>
+	</div>
+	<div data-role="footer" data-theme="g" data-position="fixed" data-tap-toggle="false">
+		<div data-role="navbar" data-iconpos="left">
+			<ul>
+				<li><a href="#" menutype="negotiation_main_menu" transpage="negotiationbasepage"     data-transition="slide" data-direction="reverse">商談</a></li>
+				<li><a href="#" menutype="negotiation_main_menu" transpage="negotiationvisitlogpage" data-transition="slide" data-direction="reverse">履歴</a></li>
+				<li><a href="#" menutype="negotiation_main_menu" transpage=""                        data-transition="slide" class="selectTab">報告</a></li>
+				<li><a href="#" menutype="negotiation_main_menu" transpage="newschedulepage"         data-transition="slide">予定</a></li>
+			</ul>
+		</div> 
+	</div>
+</div>
+
+<!--
+  * 新規活動予定ページ new
+  *~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<div id="newschedulepage" data-role="page" data-theme="c" data-title="活動予定" style="position:static" data-add-back-btn="false" data-back-btn-text="戻る">
+	<div data-role="header" data-theme="g" data-position="fixed" data-tap-toggle="false">
+		<a href="#" class="ui-btn-left" data-icon="home" data-iconpos="notext" id="returnhome-newschedulepage">Home</a>
+		<h1 id="pagetitle_newschedulepage" class="wordbreak">活動予定</h1>
+		<a href="#" class="ui-btn-right" data-icon="back" data-iconpos="notext" id="returnbacklist-newschedulepage">戻る</a>
+		<div class="ui-grid-a" style="width:100%; border:0px;">
+			<div class="ui-block-a">
+				<a href="#" name="newschedulepage_undo" data-role="button" data-icon="refresh"  data-iconpos="left" data-mini="true" style="padding: 1 1; margin: 0; border-width: 0 0 0px 0; overflow: visible;">やり直し</a>
+			</div>
+			<div class="ui-block-b">
+				<a href="#" name="newschedulepage_regist" data-role="button" data-icon="check"   data-iconpos="right"  data-mini="true" style="padding: 1 1; margin: 0; border-width: 0 0 0px 0; overflow: visible;">登録</a>
+			</div>
+		</div>
+	</div>
+	<div data-role="fieldcontain" data-theme="c" style="border:0px;">
+		<div class="ui-grid ui-bar ui-bar-c" style="border:0px;">
+			<label for="SCHEDULE_NAME-schedulereportpage" class="cssTextLabelSize">予定名</label>
+			<input type="text" id="SCHEDULE_NAME-newschedulepage" name="SCHEDULE_NAME-newschedulepage" value="" size="100" autocomplete="on" readonly placeholder=""/>
+		</div>
+		<div class="ui-grid ui-bar ui-bar-c" style="border:0px;">
+				<label for="START_DATE_DATE-newschedulepage">開始日時</label>
+				<div class="ui-grid-b">
+					<div class="ui-block-a" style="width:50%; text-align:center;">
+						<input name="START_DATE-newschedulepage" id="START_DATE_DATE-newschedulepage" type="text" data-role="datebox" data-options='{"mode":"calbox", "themeDateToday":"e", "lockInput":true, "useModal":false, "focusMode":true}' value=""  style="text-align:left;"/>
+					</div>
+					<div class="ui-block-b" style="width:5%; text-align:center;">
+						&nbsp;
+					</div>
+					<div class="ui-block-c" style="width:40%; text-align:center;">
+						<input name="START_DATE-newschedulepage" id="START_DATE_TIME-newschedulepage" type="text" data-role="datebox" data-options='{"mode":"timeflipbox", "lockInput":true, "useModal":false, "focusMode":true, "useClearButton":true,"useCollapsedBut":true}' value="10:00" style="text-align:left;"/>
+					</div>
+					<div class="ui-block-a" style="width:50%; text-align:center;">
+						&nbsp;
+					</div>
+					<div class="ui-block-b" style="width:5%; text-align:center;">
+						&nbsp;
+					</div>
+					<div class="ui-block-c" style="width:40%; text-align:center;">
+						<fieldset data-role="controlgroup" data-type="horizontal">
+							<legend></legend>  
+							<input type="checkbox" id="ALLDAY-newschedulepage" name="ALLDAY-newschedulepage" class="custom" />  
+							<label for="ALLDAY-newschedulepage">終日</label>
+						</fieldset>  
+					</div>
+				</div>
+		</div>
+		<div class="ui-grid ui-bar ui-bar-c" style="border:0px;">
+				<label for="END_DATE_DATE-newschedulepage">終了日時</label>
+				<div class="ui-grid-b">
+					<div class="ui-block-a" style="width:50%; text-align:center;">
+						<input name="END_DATE-newschedulepage" id="END_DATE_DATE-newschedulepage" type="text" data-role="datebox" data-options='{"mode":"calbox", "themeDateToday":"e", "lockInput":true, "useModal":false, "focusMode":true}' value=""  style="text-align:left;"/>
+					</div>
+					<div class="ui-block-b" style="width:5%; text-align:center;">
+						&nbsp;
+					</div>
+					<div class="ui-block-c" style="width:40%; text-align:center;">
+						<input name="END_DATE-newschedulepage" id="END_DATE_TIME-newschedulepage" type="text" data-role="datebox" data-options='{"mode":"timeflipbox", "lockInput":true, "useModal":false, "focusMode":true, "useClearButton":true,"useCollapsedBut":true}' value="" style="text-align:left;"/>
+					</div>
+				</div>
+		</div>
+		<div class="ui-grid ui-bar ui-bar-c" style="border:0px;">
+			<label for="SCHEDULE_KIND-newschedulepage" class="cssTextLabelSize">予定種別</label>
+			<select id="SCHEDULE_KIND-newschedulepage" name="SCHEDULE_KIND-newschedulepage" data-native-menu="false">
+				<option>選択してください。</option>
+				<optgroup label="予定種別">
+					<option value="visit">訪問</option>
+					<option value="visithome">来訪</option>
+					<option value="meeting">会議</option>
+					<option value="absence">休暇</option>
+					<option value="other">その他</option>
+				</optgroup>
+			</select>
+		</div>
+		<div class="ui-grid ui-bar ui-bar-c" style="border:0px;">
+			<label for="BUSINESS_ID-newschedulepage" class="cssTextLabelSize">商談名</label>
+			<input type="text" id="BUSINESS_ID-newschedulepage" name="BUSINESS_NAME" value="" BUSINESS_ID="" REVISION="" autocomplete="on" placeholder="商談名を設定してください" style="text-align:center" />
+		</div>
+		<div class="ui-grid ui-bar ui-bar-c" style="border:0px;">
+			<label for="CLIENT_ID-newschedulepage" class="cssTextLabelSize">顧客名</label>
+			<input type="text" id="CLIENT_ID-newschedulepage" name="CLIENT_NAME" value="" CLIENT_ID="" REVISION="" autocomplete="on" placeholder="顧客名を設定してください" style="text-align:center" />
+		</div>
+		<div class="ui-grid ui-bar ui-bar-c" style="border:0px;">
+			<label for="PLACE-newschedulepage" class="cssTextLabelSize">場所</label>
+			<input type="text" id="PLACE-newschedulepage" name="PLACE-newschedulepage" value="" size="100" autocomplete="on" placeholder="場所を入力してください"/>
+		</div>
+		<div class="ui-grid ui-bar ui-bar-c" style="border:0px;">
+			<label for="PERSON-newschedulepage" class="cssTextLabelSize">担当者</label>
+			<textarea id="PERSON-newschedulepage" name="PERSON-newschedulepage"></textarea>
+		</div>
+		<div class="ui-grid ui-bar ui-bar-c" style="border:0px;">
+			<label for="REQUIREMENT-newschedulepage" class="cssTextLabelSize">用件</label>
+			<textarea id="REQUIREMENT-newschedulepage" name="REQUIREMENT-newschedulepage"></textarea>
+		</div>
+		<div class="ui-grid ui-bar ui-bar-c" style="border:0px;">
+			<label for="PRODUCT_ID-newschedulepage" class="cssTextLabelSize">商材</label>
+			<input type="text" id="PRODUCT_ID-newschedulepage" name="PRODUCT_NAME" value="" PRODUCT_ID="" autocomplete="on" placeholder="商材を設定してください" style="text-align:center" />
+		</div>
+		<hr>
+		<div class="ui-grid ui-bar ui-bar-c" style="border:0px;">
+			<label for="MEMO-newschedulepage" class="cssTextLabelSize">訪問結果メモ</label>
+			<textarea id="MEMO-newschedulepage" name="MEMO-newschedulepage"></textarea>
+		</div>
+	</div>
+	<div data-role="footer" data-theme="g" data-position="fixed" data-tap-toggle="false">
+		<div name="cascade_nav" data-role="navbar" data-iconpos="left">
+			<ul>
+				<li><a href="#" menutype="negotiation_main_menu" transpage="negotiationbasepage"     data-transition="slide" data-direction="reverse">商談</a></li>
+				<li><a href="#" menutype="negotiation_main_menu" transpage="negotiationvisitlogpage" data-transition="slide" data-direction="reverse">履歴</a></li>
+				<li><a href="#" menutype="negotiation_main_menu" transpage="schedulereportpage"      data-transition="slide" data-direction="reverse">報告</a></li>
+				<li><a href="#" menutype="negotiation_main_menu" transpage=""                        data-transition="slide" class="selectTab">予定</a></li>
+			</ul>
+		</div> 
+	</div>
+</div>
+
+<!--
+  * 商談選択ページ
+  *~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<div id="negotiationselectpage" data-role="page" data-theme="c" data-title="商談選択" style="position:static" data-add-back-btn="false" data-back-btn-text="戻る">
+	<div data-role="header" data-theme="g" data-position="fixed" data-tap-toggle="false">
+		<a href="#" id="returnback-negotiationselectpage" class="ui-btn-left" data-icon="arrow-l" data-iconpos="notext ">戻る</a>
+		<h1>商談選択</h1>
+		<a href="#negotiationsearchpage" class="ui-btn-right" data-icon="search" data-iconpos="right">検索</a>
+	</div>
+	<div data-role="fieldcontain" data-theme="c" style="border:0px;">
+		<br>
+		<ul id="negotiation_list-negotiationselectpage" data-role="listview" data-filter="true">
+		</ul> 
+	</div>
+	<div data-role="footer" data-theme="g" data-position="fixed" data-tap-toggle="false">
+		<div data-role="navbar" data-iconpos="left" data-mini="true">
+			<ul>
+				<li><a href="#" id="new-negotiationselectpage" data-icon="check" data-mini="true">新規商談</a></li>
+			</ul>
+		</div> 
+		<label for="negotiationname-negotiationselectpage" class="cssTextLabelSize" data-mini="true">新規商談名</label>
+		<input type="text" id="negotiationname-negotiationselectpage"  name="negotiationname" negotiationId="" value="" size="100" data-mini="true" autocomplete="on" placeholder="新規商談名を入力してください"/>
+	</div>
+</div>
+
+<!--
+  * 商談検索絞込み条件ページ
+  *~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<div id="negotiationsearchpage" data-role="page" data-theme="c" data-title="商談検索" style="position:static" data-add-back-btn="false" data-back-btn-text="戻る">
+	<div data-role="header" data-theme="g" data-position="fixed" data-tap-toggle="false">
+		<a href="#" id="returnback-negotiationsearchpage" class="ui-btn-left" data-icon="arrow-l" data-iconpos="notext ">戻る</a>
+		<h1>商談検索</h1>
+		<a href="#" id="searchexicute-negotiationsearchpage" class="ui-btn-right" data-icon="search" data-iconpos="right">開始</a>
+	</div>
+	
+	<div data-role="fieldcontain" data-theme="c" style="border:0px;">
+		<div class="ui-grid ui-bar ui-bar-c" style="border:0px;">
+			<label for="CLIENT_ID-negotiationsearchpage" class="cssTextLabelSize">顧客名</label>
+			<input type="text" id="CLIENT_ID-negotiationsearchpage" name="CLIENT_NAME" value="" CLIENT_ID="" REVISION="" autocomplete="on" placeholder="顧客名を設定してください" style="text-align:center" />
+		</div>
+		<div class="ui-grid ui-bar ui-bar-c" style="border:0px;">
+			<label for="BUSINESS_ID-negotiationsearchpage" class="cssTextLabelSize">商談名</label>
+			<input type="text" id="BUSINESS_ID-negotiationsearchpage" name="NOSELECT_BUSINESS_NAME" value="" autocomplete="on" placeholder="商談名を入力してください" style="text-align:center" />
+		</div>
+		<div class="ui-grid ui-bar ui-bar-c" style="border:0px;">
+			<label for="ORDER_DATE_FROM-negotiationsearch" class="cssTextLabelSize">受注予定時期</label>
+			<div class="ui-grid-a ui-bar ui-bar-c" style="border:0px;">
+				<div class="ui-block-a" style="width:70%; text-align:center;">
+					<input name="ORDER_DATE-negotiationsearch" id="ORDER_DATE_FROM-negotiationsearch" type="text" data-role="datebox" data-options='{"mode":"calbox", "themeDateToday":"e", "lockInput":true, "useModal":false, "focusMode":true}' value=""  style="text-align:center;"/>
+				</div>
+				<div class="ui-block-b" style="width:30%; text-align:center;">
+					<label for="ORDER_DATE_FROM-negotiationsearch" class="cssTextLabelSize">から</label>
+				</div>
+				<div class="ui-block-a" style="width:70%; text-align:center;">
+					<input name="ORDER_DATE-negotiationsearch" id="ORDER_DATE_TO-negotiationsearch" type="text" data-role="datebox" data-options='{"mode":"calbox", "themeDateToday":"e", "lockInput":true, "useModal":false, "focusMode":true}' value=""  style="text-align:center;"/>
+				</div>
+				<div class="ui-block-b" style="width:30%; text-align:center;">
+					<label for="ORDER_DATE_TO-negotiationsearch" class="cssTextLabelSize">まで</label>
+				</div>
+			</div>
+		</div>
+		<div class="ui-grid ui-bar ui-bar-c" style="border:0px;">
+			<label for="ORDER_AMOUNT_FROM-negotiationsearch" class="cssTextLabelSize">受注予定金額(千円)</label>
+			<div class="ui-grid-b ui-bar ui-bar-c" style="border:0px;">
+				<div class="ui-block-a" style="width:45%; text-align:center;">
+					<input name="ORDER_AMOUNT-negotiationsearch" id="ORDER_AMOUNT_FROM-negotiationsearch" type="text" value="" size="10" autocomplete="on" placeholder="" style="text-align:center" actionTiming="doBlur" editType="money"/>
+				</div>
+				<div class="ui-block-b" style="width:10%; text-align:center; text-align:center;">
+					<label for="ORDER_AMOUNT_FROM-negotiationsearch" class="cssTextLabelSize">～</label>
+				</div>
+				<div class="ui-block-c" style="width:45%; text-align:center;">
+					<input name="ORDER_AMOUNT-negotiationsearch" id="ORDER_AMOUNT_TO-negotiationsearch" type="text" value="" size="10" autocomplete="on" placeholder="" style="text-align:center" actionTiming="doBlur" editType="money"/>
+				</div>
+			</div>
+		</div>
+		<div class="ui-grid ui-bar ui-bar-c" style="border:0px;">
+			<label for="PRIORITY-negotiationsearchpage" class="cssTextLabelSize">優先度</label>
+			<select id="PRIORITY-negotiationsearchpage" name="PRIORITY-negotiationsearchpage" data-native-menu="false" multiple>
+				<optgroup label="優先度">
+					<option value="non">条件としない</option>
+					<option value="priority_toppriority">最優先</option>
+					<option value="priority_high">高</option>
+					<option value="priority_midium">中</option>
+					<option value="priority_low">低</option>
+				</optgroup>
+			</select>
+		</div>
+		<div class="ui-grid ui-bar ui-bar-c" style="border:0px;">
+			<label for="STAGE-negotiationsearchpage" class="cssTextLabelSize">ステージ</label>
+			<select id="STAGE-negotiationsearchpage" name="STAGE-negotiationsearchpage" data-native-menu="false" multiple>
+				<optgroup label="商談ステージ">
+					<option value="non">条件としない</option>
+					<option value="salesstage_excavation">商談発掘</option>
+					<option value="salesstage_organized">商談情報整理</option>
+					<option value="salesstage_proposal">提案</option>
+					<option value="salesstage_presentsestimates">見積り提示</option>
+					<option value="salesstage_contractprocedures">契約手続き</option>
+					<option value="salesstage_contract">契約</option>
+					<option value="salesstage_loss">失注</option>
+				</optgroup>
+			</select>
+		</div>
+		<div class="ui-grid ui-bar ui-bar-c" style="border:0px;">
+			<label for="RANK-negotiationsearchpage" class="cssTextLabelSize">商談ランク</label>
+			<select id="RANK-negotiationsearchpage" name="RANK-negotiationsearchpage" data-native-menu="false" multiple>
+				<optgroup label="商談ランク">
+					<option value="non">条件としない</option>
+					<option value="A">A</option>
+					<option value="B">B</option>
+					<option value="C">C</option>
+					<option value="D">D</option>
+					<option value="E">E</option>
+					<option value="F">F</option>
+					<option value="FT">FT</option>
+					<option value="Z">Z</option>
+				</optgroup>
+			</select>
+		</div>
+		<div class="ui-grid ui-bar ui-bar-c" style="border:0px;">
+			<label for="SCHEDULE_KIND-negotiationsearchpage" class="cssTextLabelSize">訪問予定</label>
+			<select id="SCHEDULE_KIND-negotiationsearchpage" name="SCHEDULE_KIND-negotiationsearchpage" data-native-menu="false" multiple>
+				<optgroup label="訪問予定">
+					<option value="non">条件としない</option>
+					<option value="pre">訪問活動未登録</option>
+					<option value="today">本日訪問</option>
+				</optgroup>
+			</select>
+		</div>
+		<div class="ui-grid ui-bar ui-bar-c" style="border:0px;">
+			<label for="ALERT_KIND-negotiationsearchpage" class="cssTextLabelSize">アラート対象</label>
+			<select id="ALERT_KIND-negotiationsearchpage" name="ALERT_KIND-negotiationsearchpage" data-native-menu="false" multiple>
+				<optgroup label="アラート対象">
+					<option value="non">条件としない</option>
+					<option value="ALERT_RANK">ランク滞留</option>
+					<option value="ALERT_INFO">商談情報更新</option>
+				</optgroup>
+			</select>
+		</div>
+		<div class="ui-grid ui-bar ui-bar-c" style="border:0px;">
+			<label for="ORDER_POST_ID-negotiationsearchpage" class="cssTextLabelSize">営業担当部署</label>
+			<input type="text" id="ORDER_POST_ID-negotiationsearchpage" name="RESPONSIBLE_SECTION_NAME" value="" ORDER_POST_ID="" RESPONSIBLE_SETTEING_ID_ATTR="ORDER_POST_ID" autocomplete="on" placeholder="担当部署を設定してください" style="text-align:center" />
+		</div>
+		<div class="ui-grid ui-bar ui-bar-c" style="border:0px;">
+			<label for="ORDER_ID-negotiationsearchpage" class="cssTextLabelSize">営業担当者</label>
+			<input type="text" id="ORDER_ID-negotiationsearchpage" name="RESPONSIBLE_PERSON_NAME" value="" ORDER_ID="" RESPONSIBLE_SETTEING_ID_ATTR="ORDER_ID" autocomplete="on" placeholder="担当者を設定してください" style="text-align:center" />
+		</div>
+		<div class="ui-grid ui-bar ui-bar-c" style="border:0px;">
+			<label for="ACCEPT_POST_ID-negotiationsearchpage" class="cssTextLabelSize">受注担当部署</label>
+			<input type="text" id="ACCEPT_POST_ID-negotiationsearchpage" name="RESPONSIBLE_SECTION_NAME" value="" ACCEPT_POST_ID="" RESPONSIBLE_SETTEING_ID_ATTR="ACCEPT_POST_ID" autocomplete="on" placeholder="受注担当部署を設定してください" style="text-align:center" />
+		</div>
+		<div class="ui-grid ui-bar ui-bar-c" style="border:0px;">
+			<label for="SALES_POST_ID-negotiationsearchpage" class="cssTextLabelSize">売上担当部署</label>
+			<input type="text" id="SALES_POST_ID-negotiationsearchpage" name="RESPONSIBLE_SECTION_NAME" value="" SALES_POST_ID="" RESPONSIBLE_SETTEING_ID_ATTR="SALES_POST_ID" autocomplete="on" placeholder="売上担当部署を設定してください" style="text-align:center" />
+		</div>
+		<br>
+		<div class="ui-grid ui-bar ui-bar-c" style="border:0px;">
+			<label for="ORDEBY_COLUMN_1-negotiationsearchpage" class="cssTextLabelSize">第１優先順位</label>
+			<select id="ORDEBY_COLUMN_1-negotiationsearchpage" name="ORDEBY_COLUMN_1-negotiationsearchpage" data-native-menu="false">
+				<optgroup label="商談第１優先順位">
+					<option value=""></option>
+					<option value="BUSINESS_NAME">商談名</option>
+					<option value="CLIENT_NAME">顧客名</option>
+					<option value="ORDER_DATE">受注時期</option>
+					<option value="ORDER_AMOUNT">受注金額</option>
+				</optgroup>
+			</select>
+			<fieldset data-role="controlgroup" data-type="horizontal">
+				<legend></legend>
+				<input id="ORDEBY_DERECTION_1_ASC-negotiationsearch" name="ORDEBY_DERECTION_1" type="radio" value="ASC" checked />
+				<label for="ORDEBY_DERECTION_1_ASC-negotiationsearch">昇順</label>
+				<input id="ORDEBY_DERECTION_1_DESC-negotiationsearch" name="ORDEBY_DERECTION_1" type="radio" value="DESC" />
+				<label for="ORDEBY_DERECTION_1_DESC-negotiationsearch">降順</label>
+			</fieldset>
+		</div>
+		<div class="ui-grid ui-bar ui-bar-c" style="border:0px;">
+			<label for="ORDEBY_COLUMN_2-negotiationsearchpage" class="cssTextLabelSize">第２優先順位</label>
+			<select id="ORDEBY_COLUMN_2-negotiationsearchpage" name="ORDEBY_COLUMN_2-negotiationsearchpage" data-native-menu="false">
+				<optgroup label="商談第２優先順位">
+					<option value=""></option>
+					<option value="BUSINESS_NAME">商談名</option>
+					<option value="CLIENT_NAME">顧客名</option>
+					<option value="ORDER_DATE">受注時期</option>
+					<option value="ORDER_AMOUNT">受注金額</option>
+				</optgroup>
+			</select>
+			<fieldset data-role="controlgroup" data-type="horizontal">
+				<legend></legend>
+				<input id="ORDEBY_DERECTION_2_ASC-negotiationsearch" name="ORDEBY_DERECTION_2" type="radio" value="ASC" checked />
+				<label for="ORDEBY_DERECTION_2_ASC-negotiationsearch">昇順</label>
+				<input id="ORDEBY_DERECTION_2_DESC-negotiationsearch" name="ORDEBY_DERECTION_2" type="radio" value="DESC" />
+				<label for="ORDEBY_DERECTION_2_DESC-negotiationsearch">降順</label>
+			</fieldset>
+		</div>
+	</div>
+	<div data-role="footer" data-theme="g" data-position="fixed" data-tap-toggle="false">
+	</div>
+</div>
+
+<!--
+  * 顧客一覧ページ
+  *~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<div id="customersselectpage" data-role="page" data-theme="c" data-title="顧客一覧" style="position:static" data-add-back-btn="false" data-back-btn-text="戻る">
+	<div data-role="header" data-theme="g" data-position="fixed" data-tap-toggle="false">
+		<a href="#" id="returnback-customersselectpage" class="ui-btn-left" data-icon="arrow-l" data-iconpos="notext">戻る</a>
+		<h1>顧客一覧</h1>
+		<a href="#customersearchpage" class="ui-btn-right" data-icon="search" data-iconpos="right">検索</a>
+	</div>
+	<div data-role="fieldcontain" data-theme="c" style="border:0px;">
+		<ul id="customersselectpage_customers_list" data-role="listview" data-filter="true">
+		</ul> 
+	</div>
+	<div data-role="footer" data-theme="g" data-position="fixed" data-tap-toggle="false">
+		<div data-role="navbar" data-iconpos="left" data-mini="true">
+			<ul>
+				<li><a href="#" id="customersselectpage_ok" data-icon="check" data-mini="true">新規顧客</a></li>
+			</ul>
+		</div> 
+		<label for="customersselectpage_customersname" class="cssTextLabelSize" data-mini="true">新規顧客名</label>
+		<input type="text" id="customersname-customersselectpage"  name="customersname" CLIENT_ID="" value="" size="100" data-mini="true" autocomplete="on" placeholder="新規顧客名を入力してください"/>
+	</div>
+</div>
+
+<!--
+  * 顧客検索ページ
+  *~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<div id="customersearchpage" data-role="page" data-theme="c" data-title="顧客検索" style="position:static" data-add-back-btn="false" data-back-btn-text="戻る">
+	<div data-role="header" data-theme="g" data-position="fixed" data-tap-toggle="false">
+		<a href="#" id="returnback-negotiationsearchpage" class="ui-btn-left" data-icon="arrow-l" data-iconpos="notext ">戻る</a>
+		<h1>顧客検索</h1>
+		<a href="#" id="searchexicute-customersearchpage" class="ui-btn-right" data-icon="search" data-iconpos="right">開始</a>
+	</div>
+	<div data-role="fieldcontain" data-theme="c" style="border:0px;">
+		<div>
+			<div class="ui-grid ui-bar ui-bar-c" style="border:0px;">
+				<label for="customersearchpage_customersname" class="cssTextLabelSize" data-mini="true">顧客名</label>
+				<input type="text" id="customersname-customersearchpage"  name="customersname-customersearchpage" negotiationId="" class="ui-bar-b" value="" size="100" data-mini="true" autocomplete="on" placeholder="顧客名を入力してください"/>
+			</div>
+			<div class="ui-grid ui-bar ui-bar-c" style="border:0px;">
+				<fieldset data-role="controlgroup" data-type="horizontal">
+					<legend></legend>
+					<input id="customersearchpage_condition_0" name="customersearchpage_condition" type="radio" value="fullmatch" />
+					<label for="customersearchpage_condition_0">完全一致</label>
+					<input id="customersearchpage_condition_1" name="customersearchpage_condition" type="radio" value="partmatch" checked />
+					<label for="customersearchpage_condition_1">部分一致</label>
+				</fieldset>
+			</div>
+		</div>
+		<ul id="customersearchpage_customers_list" data-role="listview">
+		</ul> 
+	</div>
+	<div data-role="footer" data-theme="g" data-position="fixed" data-tap-toggle="false">
+	</div>
+</div>
+
+<!--
+  * 商材一覧ページ
+  *~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<div id="productsselectpage" data-role="page" data-theme="c" data-title="商材一覧" style="position:static" data-add-back-btn="false" data-back-btn-text="戻る">
+	<div data-role="header" data-theme="g" data-position="fixed" data-tap-toggle="false">
+		<a href="#" id="returnback-customersselectpage" class="ui-btn-left" data-icon="arrow-l" data-iconpos="notext">戻る</a>
+		<h1>商材一覧</h1>
+	</div>
+	<div data-role="fieldcontain" data-theme="c" style="border:0px;">
+		<ul id="products_list-negotiationpage" data-role="listview" data-filter="true">
+		</ul> 
+	</div>
+	<div data-role="footer" data-theme="g" data-position="fixed" data-tap-toggle="false">
+	</div>
+</div>
+
+<!--
+  * 担当部署選択ページ
+  *~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<div id="responsiblesectionselectpage" data-role="page" data-theme="c" data-title="担当部署選択" style="position:static" data-add-back-btn="false" data-back-btn-text="戻る">
+	<div data-role="header" data-theme="g" data-position="fixed" data-tap-toggle="false">
+		<a href="#" id="returnback-responsiblesectionselectpage" class="ui-btn-left" data-icon="arrow-l" data-iconpos="notext ">戻る</a>
+		<h1>担当部署選択</h1>
+	</div>
+	<div data-role="fieldcontain" data-theme="c" style="border:0px;">
+		<ul id="section_list-negotiationpage" data-role="listview" data-filter="true">
+		</ul> 
+	</div>
+	<div data-role="footer" data-theme="g" data-position="fixed" data-tap-toggle="false">
+	</div>
+</div>
+
+<!--
+  * 担当者選択ページ
+  *~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<div id="responsiblepersonselectpage" data-role="page" data-theme="c" data-title="担当者選択" style="position:static" data-add-back-btn="false" data-back-btn-text="戻る">
+	<div data-role="header" data-theme="g" data-position="fixed" data-tap-toggle="false">
+		<a href="#" id="returnback-responsiblepersonselectpage" class="ui-btn-left" data-icon="arrow-l" data-iconpos="notext ">戻る</a>
+		<h1>担当者選択</h1>
+	</div>
+	<div data-role="fieldcontain" data-theme="c" style="border:0px;">
+		<ul id="sectionstaff_list-negotiationpage" data-role="listview" data-filter="true">
+		</ul> 
+	</div>
+	<div data-role="footer" data-theme="g" data-position="fixed" data-tap-toggle="false">
+	</div>
+</div>
+
+<!--
+  * 予実績集計条件ページ
+  *~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<div id="calcconditionpage" data-role="page" data-theme="c" data-title="予実績集計" style="position:static" data-add-back-btn="false" data-back-btn-text="戻る">
+	<div data-role="header" data-theme="g" data-position="fixed" data-tap-toggle="false" class="ui-bar-a">
+		<a href="#" id='icon-menu-nav-calcconditionpage' submenuid='calcconditionpage-menu-sub' class="ui-btn-left" data-iconpos="notext" data-icon="grid">ﾒﾆｭｰ</a>
+		<h1>予実績集計</h1>
+		<a href="#" class="ui-btn-right" data-icon="home" data-iconpos="notext" id="returnhome-calcconditionpage">Home</a>
+		<div data-role="navbar" data-iconpos="left">
+			<ul class="icon-menu" id="calcconditionpage-menu-sub">
+				<li><a href="#schedulecalendarpage" data-icon=""  data-mini="true" data-iconpos="notext" id='menuicon_submenuitem_schedulecalendarpage-calcconditionpage'>
+					<img src='./images/menu_sch.png' width='50' height='50' alt='スケジュール' style='position:center; opacity: 1.0;'>
+					</a></li>
+				<li><a href="#negotiationlistpage"  data-icon=""  data-mini="true" data-iconpos="notext" id='menuicon_submenuitem_negotiationlistpage-calcconditionpage'>
+					<img src='./images/menu_busi.png' width='50' height='50' alt='商談一覧' style='position:center; opacity: 1.0;'>
+					</a></li>
+				<li><a href="#"                     data-icon=""  data-mini="true" data-iconpos="notext" id='menuicon_submenuitem_calcconditionpage-calcconditionpage'>
+					<img src='./images/menu_sum.png' width='50' height='50' alt='集計' style='position:center; opacity: 1.0;'>
+					</a></li>
+				<li><a href="#portalpage"           data-icon=""  data-mini="true" data-iconpos="notext"  id='menuicon_submenuitem_portalpage-calcconditionpage'>
+					<img src='./images/menu_chk.png' width='50' height='50' alt='アラームリスト' style='position:center; opacity: 1.0;'>
+					</a></li>
+			</ul>
+		</div>
+	</div>
+	<div data-role="fieldcontain" data-theme="c" style="border:0px;">
+		<div class="ui-grid ui-bar ui-bar-c" style="border:0px;">
+			<fieldset id="type-calcconditionpage" data-role="controlgroup" data-type="horizontal">
+				<legend>受注・売上区分</legend>
+				<input id="type1-calcconditionpage" name="type-calcconditionpage" type="radio" value="受注" checked />
+				<label for="type1-calcconditionpage">受注</label>
+				<input id="type2-calcconditionpage" name="type-calcconditionpage" type="radio" value="売上" />
+				<label for="type2-calcconditionpage">売上</label>
+			</fieldset>
+		</div>
+		<div class="ui-grid ui-bar ui-bar-c" style="border:0px;">
+			<label for="ORDER_POST_ID-calcconditionpage" class="cssTextLabelSize">部署</label>
+			<input type="text" id="ORDER_POST_ID-calcconditionpage" name="RESPONSIBLE_SECTION_NAME" value="" ORDER_POST_ID="" RESPONSIBLE_SETTEING_ID_ATTR="ORDER_POST_ID" autocomplete="on" placeholder="担当部署を設定してください" style="text-align:center" />
+		</div>
+		<div class="ui-grid ui-bar ui-bar-c" style="border:0px;">
+			<label for="ORDER_ID-calcconditionpage" class="cssTextLabelSize">営業担当者</label>
+			<input type="text" id="ORDER_ID-calcconditionpage" name="RESPONSIBLE_PERSON_NAME" value="" ORDER_ID="" RESPONSIBLE_SETTEING_ID_ATTR="ORDER_ID" autocomplete="on" placeholder="担当者を設定してください" style="text-align:center" />
+		</div>
+		<div class="ui-grid-b ui-bar ui-bar-c" style="border:0px;">
+			<div class="ui-block-a" style="width:25%; text-align:left;">
+				<label for="start_year-calcconditionpage" class="cssTextLabelSize">開始</label>
+			</div>
+			<div class="ui-block-b" style="width:40%; text-align:center;">
+				<select id="start_year-calcconditionpage" name="start_year-calcconditionpage" data-native-menu="false">
+					<optgroup label="集計対象開始年度">
+						<option name="start_year-calcconditionpage" value="2011">2011</option>
+						<option name="start_year-calcconditionpage" value="2012"  selected="selected">2012</option>
+					</optgroup>
+				</select>
+			</div>
+			<div class="ui-block-c" style="width:35%; text-align:center;">
+				<select id="start_harf-calcconditionpage" name="start_har-calcconditionpagef" data-native-menu="false">
+					<optgroup label="集計対象開始半期">
+						<option name="start_harf-calcconditionpage" value="first" selected="selected">上</option>
+						<option name="start_harf-calcconditionpage" value="last">下</option>
+					</optgroup>
+				</select>
+			</div>
+			<div class="ui-block-a" style="width:25%; text-align:left;">
+				<label for="end_year-calcconditionpage" class="cssTextLabelSize">終了</label>
+			</div>
+			<div class="ui-block-b" style="width:40%; text-align:center;">
+				<select id="end_year-calcconditionpage" name="end_year-calcconditionpage" data-native-menu="false">
+					<optgroup label="集計対象終了年度">
+						<option name="end_year-calcconditionpage" value="2011">2011</option>
+						<option name="end_year-calcconditionpage" value="2012" selected="selected">2012</option>
+					</optgroup>
+				</select>
+			</div>
+			<div class="ui-block-c" style="width:35%; text-align:center;">
+				<select id="end_harf-calcconditionpage" name="end_harf-calcconditionpage" data-native-menu="false">
+					<optgroup label="集計対象終了半期">
+						<option name="end_harf-calcconditionpage" value="first" selected="selected">上</option>
+						<option name="end_harf-calcconditionpage" value="last">下</option>
+					</optgroup>
+				</select>
+			</div>
+		</div>
+	</div>
+	<div data-role="footer" data-theme="g" data-position="fixed" data-tap-toggle="false">
+		<div data-role="navbar" data-iconpos="left" data-mini="true">
+			<ul>
+				<li><a href="#calcplotpage2" id="calcconditionpage_ok" data-mini="true">集計実行</a></li>
+			</ul>
+		</div> 
+	</div>
+</div>
+
+<!--
+  * 予実績集計グラフページ
+  *~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<div id="calcplotpage1" data-role="page" data-theme="c" data-title="予実績集計" style="position:static" data-add-back-btn="true" data-back-btn-text="戻る">
+	<div data-role="header" data-theme="g" data-position="fixed" data-tap-toggle="false" class="ui-bar-b">
+		<h1>予実績集計</h1>
+	</div>
+	<div data-role="fieldcontain" style="border:0px;">
+		<div id="jqPlot-header1">
+			<table width='100%'>
+				<tr>
+					<th name='calcSelectSaler' align='left' colspan=2 width='100%'>根津 義広</th>
+				</tr>
+				<tr>
+					<td name='calcSelectDataType' align='left' width='30%'>受注</td>
+					<td name='calcSelectSpan' align='right'  width='70%'>2012年1Q～2012年4Q</td>
+				</tr>
+			</table>
+		</div>
+		<hr>
+		<div id="jqPlot-sample1" style="height: 600px; width: 100%;">
+		</div>
+		<br/>
+		<div id="jqPlot-sample2" style="height: 600px; width: 100%;">
+		</div>
+		<br/>
+		<div id="jqPlot-sample3" style="height: 250px; width: 100%;">
+		</div>
+	</div>
+	<div data-role="footer" data-theme="g" data-position="fixed" data-tap-toggle="false">
+	</div>
+</div>
+
+<!--
+  * 予実績集計グラフページ
+  *~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<div id="calcplotpage2" data-role="page" data-theme="c" data-title="予実績集計" style="position:static" data-add-back-btn="true" data-back-btn-text="戻る">
+	<div data-role="header" data-theme="g" data-position="fixed" data-tap-toggle="false" class="ui-bar-a">
+		<h1>予実績集計</h1>
+	</div>
+	<div data-role="fieldcontain" style="border:0px;">
+		<div id="jqPlot-header2">
+			<table width='100%'>
+				<tr>
+					<th name='calcSelectSaler' align='left' colspan=2 width='100%'>根津 義広</th>
+				</tr>
+				<tr>
+					<td name='calcSelectDataType' align='left' width='30%'>受注</td>
+					<td name='calcSelectSpan' align='right'  width='70%'>2012年1Q～2012年4Q</td>
+				</tr>
+			</table>
+		</div>
+		<hr>
+		<br>
+		<div id="jqPlot40-calcplotpage2" style="display:inline;">
+			<div id="jqPlot40" style="height: 800px; width: 100%;">
+			</div>
+		</div>
+		<div id="jqPlot41-calcplotpage2" style="display:none;">
+			<div id="jqPlot41" style="height: 450px; width: 100%;">
+			</div>
+		</div>
+		<div id="jqPlot42-calcplotpage2" style="display:none;">
+			<div id="jqPlot42" style="height: 230px; width: 100%;">
+			</div>
+		</div>
+		<div id="jqPlot43-calcplotpage2" style="display:none;">
+			<div id="jqPlot43" style="height: 230px; width: 100%;">
+			</div>
+		</div>
+		<div id="jqPlot44-calcplotpage2" style="display:none;">
+			<div id="jqPlot44" style="height: 230px; width: 100%;">
+			</div>
+		</div>
+	</div>
+	<div data-role="footer" data-theme="g" data-position="fixed" data-tap-toggle="false">
+		<!--
+		<div data-role="navbar" data-iconpos="left" class="ui-bar-a">
+			<ul>
+				<li><a href="#" diplayplottype="jqPlot40" class="ui-btn-active" >すべて</a></li>
+				<li><a href="#" diplayplottype="jqPlot41" >月度</a></li>
+				<li><a href="#" diplayplottype="jqPlot42" >四半期</a></li>
+				<li><a href="#" diplayplottype="jqPlot43" >半期</a></li>
+				<li><a href="#" diplayplottype="jqPlot44" >年度</a></li>
+			</ul>
+		</div> 
+		-->
+	</div>
+</div>
+
+<!--
+  * 予実績集計表ページ
+  *~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<div id="calctablepage" data-role="page" data-theme="c" data-title="予実績集計" style="position:static" data-add-back-btn="true" data-back-btn-text="戻る">
+	<div data-role="header" data-theme="g" data-position="fixed" data-tap-toggle="false" class="ui-bar-a">
+		<h1>予実績集計</h1>
+	</div>
+	<div data-role="fieldcontain" style="border:0px;">
+		<div id="jqtable-header">
+			<table width='100%'>
+				<tr>
+					<td name='calcSelectSaler' align='left' colspan=2 width='100%'>根津 義広</td>
+				</tr>
+				<tr>
+					<td name='calcSelectDataType' align='left' width='30%'>受注</td>
+					<td name='calcSelectSpan' align='right'  width='70%'>2012年1Q～2012年4Q</td>
+				</tr>
+			</table>
+		</div>
+		<hr>
+		<table id="calctable-yosan" width='100%'>
+			<tr>
+				<td align='right' width='50%'>単位:千円</td>
+			</tr>
+		</table>
+		<div id="jqtable-sample">
+			<table id="calctable" width='100%' cols='5'>
+				<tr class='calctablepage_title'>
+					<th align='center' width='40%' colspan='2'>2012/02</th>
+					<th align='right' width='60%' colspan='3'>&yen;10,000</th>
+				</tr>
+				<tr class='calctablepage_th'>
+					<th align='center' width='20%'>ﾗﾝｸ</th>
+					<th align='center' width='20%'>金額</th>
+					<th align='center' width='40%' colspan='2'>累計</th>
+					<th align='center' width='20%'>予算差</th>
+				</tr>
+				<tr class='calctablepage_trOddRow'>
+					<td align='center'>A</td>
+					<td align='right' >3,000</td>
+					<td align='right' >3,000</td>
+					<td align='right' >30%</td>
+					<td align='right' >7,000</td>
+				</tr>
+				<tr class='calctablepage_trEvenRow'>
+					<td align='center'>B</td>
+					<td align='right' >2,000</td>
+					<td align='right' >5,000</td>
+					<td align='right' >50%</td>
+					<td align='right' >5,000</td>
+				</tr>
+				<tr class='calctablepage_trOddRow'>
+					<td align='center'>C</td>
+					<td align='right' >1,000</td>
+					<td align='right' >6,000</td>
+					<td align='right' >60%</td>
+					<td align='right' >4,000</td>
+				</tr>
+				<tr class='calctablepage_trEvenRow'>
+					<td align='center'>D</td>
+					<td align='right' >500</td>
+					<td align='right' >6,500</td>
+					<td align='right' >65%</td>
+					<td align='right' >3,500</td>
+				</tr>
+				<tr class='calctablepage_trOddRow'>
+					<td align='center'>E</td>
+					<td align='right' >2,000</td>
+					<td align='right' >8,500</td>
+					<td align='right' >85%</td>
+					<td align='right' >1,500</td>
+				</tr>
+				<tr class='calctablepage_trEvenRow'>
+					<td align='center'>F</td>
+					<td align='right' >900</td>
+					<td align='right' >9,400</td>
+					<td align='right' >94%</td>
+					<td align='right' >600</td>
+				</tr>
+				<tr class='calctablepage_trOddRow'>
+					<td align='center'>Z</td>
+					<td align='right' >500</td>
+					<td align='right' >9,900</td>
+					<td align='right' >99%</td>
+					<td align='right' >100</td>
+				</tr>
+			</table>
+
+			<table id="calctable" width='100%' cols='5'>
+				<tr class='calctablepage_title'>
+					<th align='center' width='40%' colspan='2'>2012/03</th>
+					<th align='right' width='60%' colspan='3'>&yen;10,000</th>
+				</tr>
+				<tr class='calctablepage_th'>
+					<th align='center' width='20%'>ﾗﾝｸ</th>
+					<th align='center' width='20%'>金額</th>
+					<th align='center' width='40%' colspan='2'>累計</th>
+					<th align='center' width='20%'>予算差</th>
+				</tr>
+				<tr class='calctablepage_trOddRow'>
+					<td align='center'>A</td>
+					<td align='right' >3,000</td>
+					<td align='right' >3,000</td>
+					<td align='right' >30%</td>
+					<td align='right' >7,000</td>
+				</tr>
+				<tr class='calctablepage_trEvenRow'>
+					<td align='center'>B</td>
+					<td align='right' >2,000</td>
+					<td align='right' >5,000</td>
+					<td align='right' >50%</td>
+					<td align='right' >5,000</td>
+				</tr>
+				<tr class='calctablepage_trOddRow'>
+					<td align='center'>C</td>
+					<td align='right' >1,000</td>
+					<td align='right' >6,000</td>
+					<td align='right' >60%</td>
+					<td align='right' >4,000</td>
+				</tr>
+				<tr class='calctablepage_trEvenRow'>
+					<td align='center'>D</td>
+					<td align='right' >500</td>
+					<td align='right' >6,500</td>
+					<td align='right' >65%</td>
+					<td align='right' >3,500</td>
+				</tr>
+				<tr class='calctablepage_trOddRow'>
+					<td align='center'>E</td>
+					<td align='right' >2,000</td>
+					<td align='right' >8,500</td>
+					<td align='right' >85%</td>
+					<td align='right' >1,500</td>
+				</tr>
+				<tr class='calctablepage_trEvenRow'>
+					<td align='center'>F</td>
+					<td align='right' >900</td>
+					<td align='right' >9,400</td>
+					<td align='right' >94%</td>
+					<td align='right' >600</td>
+				</tr>
+				<tr class='calctablepage_trOddRow'>
+					<td align='center'>Z</td>
+					<td align='right' >500</td>
+					<td align='right' >9,900</td>
+					<td align='right' >99%</td>
+					<td align='right' >100</td>
+				</tr>
+
+				<tr class='calctablepage_title'>
+					<th align='center' width='40%' colspan='2'>2012/04</th>
+					<th align='right' width='60%' colspan='3'>&yen;10,000</th>
+				</tr>
+				<tr class='calctablepage_th'>
+					<th align='center' width='20%'>ﾗﾝｸ</th>
+					<th align='center' width='20%'>金額</th>
+					<th align='center' width='40%' colspan='2'>累計</th>
+					<th align='center' width='20%'>予算差</th>
+				</tr>
+				<tr class='calctablepage_trOddRow'>
+					<td align='center'>A</td>
+					<td align='right' >3,000</td>
+					<td align='right' >3,000</td>
+					<td align='right' >30%</td>
+					<td align='right' >7,000</td>
+				</tr>
+				<tr class='calctablepage_trEvenRow'>
+					<td align='center'>B</td>
+					<td align='right' >2,000</td>
+					<td align='right' >5,000</td>
+					<td align='right' >50%</td>
+					<td align='right' >5,000</td>
+				</tr>
+				<tr class='calctablepage_trOddRow'>
+					<td align='center'>C</td>
+					<td align='right' >1,000</td>
+					<td align='right' >6,000</td>
+					<td align='right' >60%</td>
+					<td align='right' >4,000</td>
+				</tr>
+				<tr class='calctablepage_trEvenRow'>
+					<td align='center'>D</td>
+					<td align='right' >500</td>
+					<td align='right' >6,500</td>
+					<td align='right' >65%</td>
+					<td align='right' >3,500</td>
+				</tr>
+				<tr class='calctablepage_trOddRow'>
+					<td align='center'>E</td>
+					<td align='right' >2,000</td>
+					<td align='right' >8,500</td>
+					<td align='right' >85%</td>
+					<td align='right' >1,500</td>
+				</tr>
+				<tr class='calctablepage_trEvenRow'>
+					<td align='center'>F</td>
+					<td align='right' >900</td>
+					<td align='right' >9,400</td>
+					<td align='right' >94%</td>
+					<td align='right' >600</td>
+				</tr>
+				<tr class='calctablepage_trOddRow'>
+					<td align='center'>Z</td>
+					<td align='right' >500</td>
+					<td align='right' >9,900</td>
+					<td align='right' >99%</td>
+					<td align='right' >100</td>
+				</tr>
+
+				<tr class='calctablepage_title'>
+					<th align='center' width='40%' colspan='2'>2012/1Q</th>
+					<th align='right' width='60%' colspan='3'>&yen;10,000</th>
+				</tr>
+				<tr class='calctablepage_th'>
+					<th align='center' width='20%'>ﾗﾝｸ</th>
+					<th align='center' width='20%'>金額</th>
+					<th align='center' width='40%' colspan='2'>累計</th>
+					<th align='center' width='20%'>予算差</th>
+				</tr>
+				<tr class='calctablepage_trOddRow'>
+					<td align='center'>A</td>
+					<td align='right' >3,000</td>
+					<td align='right' >3,000</td>
+					<td align='right' >30%</td>
+					<td align='right' >7,000</td>
+				</tr>
+				<tr class='calctablepage_trEvenRow'>
+					<td align='center'>B</td>
+					<td align='right' >2,000</td>
+					<td align='right' >5,000</td>
+					<td align='right' >50%</td>
+					<td align='right' >5,000</td>
+				</tr>
+				<tr class='calctablepage_trOddRow'>
+					<td align='center'>C</td>
+					<td align='right' >1,000</td>
+					<td align='right' >6,000</td>
+					<td align='right' >60%</td>
+					<td align='right' >4,000</td>
+				</tr>
+				<tr class='calctablepage_trEvenRow'>
+					<td align='center'>D</td>
+					<td align='right' >500</td>
+					<td align='right' >6,500</td>
+					<td align='right' >65%</td>
+					<td align='right' >3,500</td>
+				</tr>
+				<tr class='calctablepage_trOddRow'>
+					<td align='center'>E</td>
+					<td align='right' >2,000</td>
+					<td align='right' >8,500</td>
+					<td align='right' >85%</td>
+					<td align='right' >1,500</td>
+				</tr>
+				<tr class='calctablepage_trEvenRow'>
+					<td align='center'>F</td>
+					<td align='right' >900</td>
+					<td align='right' >9,400</td>
+					<td align='right' >94%</td>
+					<td align='right' >600</td>
+				</tr>
+				<tr class='calctablepage_trOddRow'>
+					<td align='center'>Z</td>
+					<td align='right' >500</td>
+					<td align='right' >9,900</td>
+					<td align='right' >99%</td>
+					<td align='right' >100</td>
+				</tr>
+
+				<tr class='calctablepage_title'>
+					<th align='center' width='40%' colspan='2'>2012/05</th>
+					<th align='right' width='60%' colspan='3'>&yen;10,000</th>
+				</tr>
+				<tr class='calctablepage_th'>
+					<th align='center' width='20%'>ﾗﾝｸ</th>
+					<th align='center' width='20%'>金額</th>
+					<th align='center' width='40%' colspan='2'>累計</th>
+					<th align='center' width='20%'>予算差</th>
+				</tr>
+				<tr class='calctablepage_trOddRow'>
+					<td align='center'>A</td>
+					<td align='right' >3,000</td>
+					<td align='right' >3,000</td>
+					<td align='right' >30%</td>
+					<td align='right' >7,000</td>
+				</tr>
+				<tr class='calctablepage_trEvenRow'>
+					<td align='center'>B</td>
+					<td align='right' >2,000</td>
+					<td align='right' >5,000</td>
+					<td align='right' >50%</td>
+					<td align='right' >5,000</td>
+				</tr>
+				<tr class='calctablepage_trOddRow'>
+					<td align='center'>C</td>
+					<td align='right' >1,000</td>
+					<td align='right' >6,000</td>
+					<td align='right' >60%</td>
+					<td align='right' >4,000</td>
+				</tr>
+				<tr class='calctablepage_trEvenRow'>
+					<td align='center'>D</td>
+					<td align='right' >500</td>
+					<td align='right' >6,500</td>
+					<td align='right' >65%</td>
+					<td align='right' >3,500</td>
+				</tr>
+				<tr class='calctablepage_trOddRow'>
+					<td align='center'>E</td>
+					<td align='right' >2,000</td>
+					<td align='right' >8,500</td>
+					<td align='right' >85%</td>
+					<td align='right' >1,500</td>
+				</tr>
+				<tr class='calctablepage_trEvenRow'>
+					<td align='center'>F</td>
+					<td align='right' >900</td>
+					<td align='right' >9,400</td>
+					<td align='right' >94%</td>
+					<td align='right' >600</td>
+				</tr>
+				<tr class='calctablepage_trOddRow'>
+					<td align='center'>Z</td>
+					<td align='right' >500</td>
+					<td align='right' >9,900</td>
+					<td align='right' >99%</td>
+					<td align='right' >100</td>
+				</tr>
+			</table>
+
+			<table id="calctable" width='100%' cols='5'>
+				<tr class='calctablepage_title'>
+					<th align='center' width='40%' colspan='2'>2012/06</th>
+					<th align='right' width='60%' colspan='3'>&yen;10,000</th>
+				</tr>
+				<tr class='calctablepage_th'>
+					<th align='center' width='20%'>ﾗﾝｸ</th>
+					<th align='center' width='20%'>金額</th>
+					<th align='center' width='40%' colspan='2'>累計</th>
+					<th align='center' width='20%'>予算差</th>
+				</tr>
+				<tr class='calctablepage_trOddRow'>
+					<td align='center'>A</td>
+					<td align='right' >3,000</td>
+					<td align='right' >3,000</td>
+					<td align='right' >30%</td>
+					<td align='right' >7,000</td>
+				</tr>
+				<tr class='calctablepage_trEvenRow'>
+					<td align='center'>B</td>
+					<td align='right' >2,000</td>
+					<td align='right' >5,000</td>
+					<td align='right' >50%</td>
+					<td align='right' >5,000</td>
+				</tr>
+				<tr class='calctablepage_trOddRow'>
+					<td align='center'>C</td>
+					<td align='right' >1,000</td>
+					<td align='right' >6,000</td>
+					<td align='right' >60%</td>
+					<td align='right' >4,000</td>
+				</tr>
+				<tr class='calctablepage_trEvenRow'>
+					<td align='center'>D</td>
+					<td align='right' >500</td>
+					<td align='right' >6,500</td>
+					<td align='right' >65%</td>
+					<td align='right' >3,500</td>
+				</tr>
+				<tr class='calctablepage_trOddRow'>
+					<td align='center'>E</td>
+					<td align='right' >2,000</td>
+					<td align='right' >8,500</td>
+					<td align='right' >85%</td>
+					<td align='right' >1,500</td>
+				</tr>
+				<tr class='calctablepage_trEvenRow'>
+					<td align='center'>F</td>
+					<td align='right' >900</td>
+					<td align='right' >9,400</td>
+					<td align='right' >94%</td>
+					<td align='right' >600</td>
+				</tr>
+				<tr class='calctablepage_trOddRow'>
+					<td align='center'>Z</td>
+					<td align='right' >500</td>
+					<td align='right' >9,900</td>
+					<td align='right' >99%</td>
+					<td align='right' >100</td>
+				</tr>
+
+				<tr class='calctablepage_title'>
+					<th align='center' width='40%' colspan='2'>2012/07</th>
+					<th align='right' width='60%' colspan='3'>&yen;10,000</th>
+				</tr>
+				<tr class='calctablepage_th'>
+					<th align='center' width='20%'>ﾗﾝｸ</th>
+					<th align='center' width='20%'>金額</th>
+					<th align='center' width='40%' colspan='2'>累計</th>
+					<th align='center' width='20%'>予算差</th>
+				</tr>
+				<tr class='calctablepage_trOddRow'>
+					<td align='center'>A</td>
+					<td align='right' >3,000</td>
+					<td align='right' >3,000</td>
+					<td align='right' >30%</td>
+					<td align='right' >7,000</td>
+				</tr>
+				<tr class='calctablepage_trEvenRow'>
+					<td align='center'>B</td>
+					<td align='right' >2,000</td>
+					<td align='right' >5,000</td>
+					<td align='right' >50%</td>
+					<td align='right' >5,000</td>
+				</tr>
+				<tr class='calctablepage_trOddRow'>
+					<td align='center'>C</td>
+					<td align='right' >1,000</td>
+					<td align='right' >6,000</td>
+					<td align='right' >60%</td>
+					<td align='right' >4,000</td>
+				</tr>
+				<tr class='calctablepage_trEvenRow'>
+					<td align='center'>D</td>
+					<td align='right' >500</td>
+					<td align='right' >6,500</td>
+					<td align='right' >65%</td>
+					<td align='right' >3,500</td>
+				</tr>
+				<tr class='calctablepage_trOddRow'>
+					<td align='center'>E</td>
+					<td align='right' >2,000</td>
+					<td align='right' >8,500</td>
+					<td align='right' >85%</td>
+					<td align='right' >1,500</td>
+				</tr>
+				<tr class='calctablepage_trEvenRow'>
+					<td align='center'>F</td>
+					<td align='right' >900</td>
+					<td align='right' >9,400</td>
+					<td align='right' >94%</td>
+					<td align='right' >600</td>
+				</tr>
+				<tr class='calctablepage_trOddRow'>
+					<td align='center'>Z</td>
+					<td align='right' >500</td>
+					<td align='right' >9,900</td>
+					<td align='right' >99%</td>
+					<td align='right' >100</td>
+				</tr>
+
+				<tr class='calctablepage_title'>
+					<th align='center' width='40%' colspan='2'>2012/2Q</th>
+					<th align='right' width='60%' colspan='3'>&yen;10,000</th>
+				</tr>
+				<tr class='calctablepage_th'>
+					<th align='center' width='20%'>ﾗﾝｸ</th>
+					<th align='center' width='20%'>金額</th>
+					<th align='center' width='40%' colspan='2'>累計</th>
+					<th align='center' width='20%'>予算差</th>
+				</tr>
+				<tr class='calctablepage_trOddRow'>
+					<td align='center'>A</td>
+					<td align='right' >3,000</td>
+					<td align='right' >3,000</td>
+					<td align='right' >30%</td>
+					<td align='right' >7,000</td>
+				</tr>
+				<tr class='calctablepage_trEvenRow'>
+					<td align='center'>B</td>
+					<td align='right' >2,000</td>
+					<td align='right' >5,000</td>
+					<td align='right' >50%</td>
+					<td align='right' >5,000</td>
+				</tr>
+				<tr class='calctablepage_trOddRow'>
+					<td align='center'>C</td>
+					<td align='right' >1,000</td>
+					<td align='right' >6,000</td>
+					<td align='right' >60%</td>
+					<td align='right' >4,000</td>
+				</tr>
+				<tr class='calctablepage_trEvenRow'>
+					<td align='center'>D</td>
+					<td align='right' >500</td>
+					<td align='right' >6,500</td>
+					<td align='right' >65%</td>
+					<td align='right' >3,500</td>
+				</tr>
+				<tr class='calctablepage_trOddRow'>
+					<td align='center'>E</td>
+					<td align='right' >2,000</td>
+					<td align='right' >8,500</td>
+					<td align='right' >85%</td>
+					<td align='right' >1,500</td>
+				</tr>
+				<tr class='calctablepage_trEvenRow'>
+					<td align='center'>F</td>
+					<td align='right' >900</td>
+					<td align='right' >9,400</td>
+					<td align='right' >94%</td>
+					<td align='right' >600</td>
+				</tr>
+				<tr class='calctablepage_trOddRow'>
+					<td align='center'>Z</td>
+					<td align='right' >500</td>
+					<td align='right' >9,900</td>
+					<td align='right' >99%</td>
+					<td align='right' >100</td>
+				</tr>
+
+				<tr class='calctablepage_title'>
+					<th align='center' width='40%' colspan='2'>2012/上</th>
+					<th align='right' width='60%' colspan='3'>&yen;10,000</th>
+				</tr>
+				<tr class='calctablepage_th'>
+					<th align='center' width='20%'>ﾗﾝｸ</th>
+					<th align='center' width='20%'>金額</th>
+					<th align='center' width='40%' colspan='2'>累計</th>
+					<th align='center' width='20%'>予算差</th>
+				</tr>
+				<tr class='calctablepage_trOddRow'>
+					<td align='center'>A</td>
+					<td align='right' >3,000</td>
+					<td align='right' >3,000</td>
+					<td align='right' >30%</td>
+					<td align='right' >7,000</td>
+				</tr>
+				<tr class='calctablepage_trEvenRow'>
+					<td align='center'>B</td>
+					<td align='right' >2,000</td>
+					<td align='right' >5,000</td>
+					<td align='right' >50%</td>
+					<td align='right' >5,000</td>
+				</tr>
+				<tr class='calctablepage_trOddRow'>
+					<td align='center'>C</td>
+					<td align='right' >1,000</td>
+					<td align='right' >6,000</td>
+					<td align='right' >60%</td>
+					<td align='right' >4,000</td>
+				</tr>
+				<tr class='calctablepage_trEvenRow'>
+					<td align='center'>D</td>
+					<td align='right' >500</td>
+					<td align='right' >6,500</td>
+					<td align='right' >65%</td>
+					<td align='right' >3,500</td>
+				</tr>
+				<tr class='calctablepage_trOddRow'>
+					<td align='center'>E</td>
+					<td align='right' >2,000</td>
+					<td align='right' >8,500</td>
+					<td align='right' >85%</td>
+					<td align='right' >1,500</td>
+				</tr>
+				<tr class='calctablepage_trEvenRow'>
+					<td align='center'>F</td>
+					<td align='right' >900</td>
+					<td align='right' >9,400</td>
+					<td align='right' >94%</td>
+					<td align='right' >600</td>
+				</tr>
+				<tr class='calctablepage_trOddRow'>
+					<td align='center'>Z</td>
+					<td align='right' >500</td>
+					<td align='right' >9,900</td>
+					<td align='right' >99%</td>
+					<td align='right' >100</td>
+				</tr>
+
+				<tr class='calctablepage_title'>
+					<th align='center' width='40%' colspan='2'>2012/08</th>
+					<th align='right' width='60%' colspan='3'>&yen;10,000</th>
+				</tr>
+				<tr class='calctablepage_th'>
+					<th align='center' width='20%'>ﾗﾝｸ</th>
+					<th align='center' width='20%'>金額</th>
+					<th align='center' width='40%' colspan='2'>累計</th>
+					<th align='center' width='20%'>予算差</th>
+				</tr>
+				<tr class='calctablepage_trOddRow'>
+					<td align='center'>A</td>
+					<td align='right' >3,000</td>
+					<td align='right' >3,000</td>
+					<td align='right' >30%</td>
+					<td align='right' >7,000</td>
+				</tr>
+				<tr class='calctablepage_trEvenRow'>
+					<td align='center'>B</td>
+					<td align='right' >2,000</td>
+					<td align='right' >5,000</td>
+					<td align='right' >50%</td>
+					<td align='right' >5,000</td>
+				</tr>
+				<tr class='calctablepage_trOddRow'>
+					<td align='center'>C</td>
+					<td align='right' >1,000</td>
+					<td align='right' >6,000</td>
+					<td align='right' >60%</td>
+					<td align='right' >4,000</td>
+				</tr>
+				<tr class='calctablepage_trEvenRow'>
+					<td align='center'>D</td>
+					<td align='right' >500</td>
+					<td align='right' >6,500</td>
+					<td align='right' >65%</td>
+					<td align='right' >3,500</td>
+				</tr>
+				<tr class='calctablepage_trOddRow'>
+					<td align='center'>E</td>
+					<td align='right' >2,000</td>
+					<td align='right' >8,500</td>
+					<td align='right' >85%</td>
+					<td align='right' >1,500</td>
+				</tr>
+				<tr class='calctablepage_trEvenRow'>
+					<td align='center'>F</td>
+					<td align='right' >900</td>
+					<td align='right' >9,400</td>
+					<td align='right' >94%</td>
+					<td align='right' >600</td>
+				</tr>
+				<tr class='calctablepage_trOddRow'>
+					<td align='center'>Z</td>
+					<td align='right' >500</td>
+					<td align='right' >9,900</td>
+					<td align='right' >99%</td>
+					<td align='right' >100</td>
+				</tr>
+			</table>
+
+			<table id="calctable" width='100%' cols='5'>
+				<tr class='calctablepage_title'>
+					<th align='center' width='40%' colspan='2'>2012/09</th>
+					<th align='right' width='60%' colspan='3'>&yen;10,000</th>
+				</tr>
+				<tr class='calctablepage_th'>
+					<th align='center' width='20%'>ﾗﾝｸ</th>
+					<th align='center' width='20%'>金額</th>
+					<th align='center' width='40%' colspan='2'>累計</th>
+					<th align='center' width='20%'>予算差</th>
+				</tr>
+				<tr class='calctablepage_trOddRow'>
+					<td align='center'>A</td>
+					<td align='right' >3,000</td>
+					<td align='right' >3,000</td>
+					<td align='right' >30%</td>
+					<td align='right' >7,000</td>
+				</tr>
+				<tr class='calctablepage_trEvenRow'>
+					<td align='center'>B</td>
+					<td align='right' >2,000</td>
+					<td align='right' >5,000</td>
+					<td align='right' >50%</td>
+					<td align='right' >5,000</td>
+				</tr>
+				<tr class='calctablepage_trOddRow'>
+					<td align='center'>C</td>
+					<td align='right' >1,000</td>
+					<td align='right' >6,000</td>
+					<td align='right' >60%</td>
+					<td align='right' >4,000</td>
+				</tr>
+				<tr class='calctablepage_trEvenRow'>
+					<td align='center'>D</td>
+					<td align='right' >500</td>
+					<td align='right' >6,500</td>
+					<td align='right' >65%</td>
+					<td align='right' >3,500</td>
+				</tr>
+				<tr class='calctablepage_trOddRow'>
+					<td align='center'>E</td>
+					<td align='right' >2,000</td>
+					<td align='right' >8,500</td>
+					<td align='right' >85%</td>
+					<td align='right' >1,500</td>
+				</tr>
+				<tr class='calctablepage_trEvenRow'>
+					<td align='center'>F</td>
+					<td align='right' >900</td>
+					<td align='right' >9,400</td>
+					<td align='right' >94%</td>
+					<td align='right' >600</td>
+				</tr>
+				<tr class='calctablepage_trOddRow'>
+					<td align='center'>Z</td>
+					<td align='right' >500</td>
+					<td align='right' >9,900</td>
+					<td align='right' >99%</td>
+					<td align='right' >100</td>
+				</tr>
+
+				<tr class='calctablepage_title'>
+					<th align='center' width='40%' colspan='2'>2012/10</th>
+					<th align='right' width='60%' colspan='3'>&yen;10,000</th>
+				</tr>
+				<tr class='calctablepage_th'>
+					<th align='center' width='20%'>ﾗﾝｸ</th>
+					<th align='center' width='20%'>金額</th>
+					<th align='center' width='40%' colspan='2'>累計</th>
+					<th align='center' width='20%'>予算差</th>
+				</tr>
+				<tr class='calctablepage_trOddRow'>
+					<td align='center'>A</td>
+					<td align='right' >3,000</td>
+					<td align='right' >3,000</td>
+					<td align='right' >30%</td>
+					<td align='right' >7,000</td>
+				</tr>
+				<tr class='calctablepage_trEvenRow'>
+					<td align='center'>B</td>
+					<td align='right' >2,000</td>
+					<td align='right' >5,000</td>
+					<td align='right' >50%</td>
+					<td align='right' >5,000</td>
+				</tr>
+				<tr class='calctablepage_trOddRow'>
+					<td align='center'>C</td>
+					<td align='right' >1,000</td>
+					<td align='right' >6,000</td>
+					<td align='right' >60%</td>
+					<td align='right' >4,000</td>
+				</tr>
+				<tr class='calctablepage_trEvenRow'>
+					<td align='center'>D</td>
+					<td align='right' >500</td>
+					<td align='right' >6,500</td>
+					<td align='right' >65%</td>
+					<td align='right' >3,500</td>
+				</tr>
+				<tr class='calctablepage_trOddRow'>
+					<td align='center'>E</td>
+					<td align='right' >2,000</td>
+					<td align='right' >8,500</td>
+					<td align='right' >85%</td>
+					<td align='right' >1,500</td>
+				</tr>
+				<tr class='calctablepage_trEvenRow'>
+					<td align='center'>F</td>
+					<td align='right' >900</td>
+					<td align='right' >9,400</td>
+					<td align='right' >94%</td>
+					<td align='right' >600</td>
+				</tr>
+				<tr class='calctablepage_trOddRow'>
+					<td align='center'>Z</td>
+					<td align='right' >500</td>
+					<td align='right' >9,900</td>
+					<td align='right' >99%</td>
+					<td align='right' >100</td>
+				</tr>
+
+				<tr class='calctablepage_title'>
+					<th align='center' width='40%' colspan='2'>2012/3Q</th>
+					<th align='right' width='60%' colspan='3'>&yen;10,000</th>
+				</tr>
+				<tr class='calctablepage_th'>
+					<th align='center' width='20%'>ﾗﾝｸ</th>
+					<th align='center' width='20%'>金額</th>
+					<th align='center' width='40%' colspan='2'>累計</th>
+					<th align='center' width='20%'>予算差</th>
+				</tr>
+				<tr class='calctablepage_trOddRow'>
+					<td align='center'>A</td>
+					<td align='right' >3,000</td>
+					<td align='right' >3,000</td>
+					<td align='right' >30%</td>
+					<td align='right' >7,000</td>
+				</tr>
+				<tr class='calctablepage_trEvenRow'>
+					<td align='center'>B</td>
+					<td align='right' >2,000</td>
+					<td align='right' >5,000</td>
+					<td align='right' >50%</td>
+					<td align='right' >5,000</td>
+				</tr>
+				<tr class='calctablepage_trOddRow'>
+					<td align='center'>C</td>
+					<td align='right' >1,000</td>
+					<td align='right' >6,000</td>
+					<td align='right' >60%</td>
+					<td align='right' >4,000</td>
+				</tr>
+				<tr class='calctablepage_trEvenRow'>
+					<td align='center'>D</td>
+					<td align='right' >500</td>
+					<td align='right' >6,500</td>
+					<td align='right' >65%</td>
+					<td align='right' >3,500</td>
+				</tr>
+				<tr class='calctablepage_trOddRow'>
+					<td align='center'>E</td>
+					<td align='right' >2,000</td>
+					<td align='right' >8,500</td>
+					<td align='right' >85%</td>
+					<td align='right' >1,500</td>
+				</tr>
+				<tr class='calctablepage_trEvenRow'>
+					<td align='center'>F</td>
+					<td align='right' >900</td>
+					<td align='right' >9,400</td>
+					<td align='right' >94%</td>
+					<td align='right' >600</td>
+				</tr>
+				<tr class='calctablepage_trOddRow'>
+					<td align='center'>Z</td>
+					<td align='right' >500</td>
+					<td align='right' >9,900</td>
+					<td align='right' >99%</td>
+					<td align='right' >100</td>
+				</tr>
+
+				<tr class='calctablepage_title'>
+					<th align='center' width='40%' colspan='2'>2012/11</th>
+					<th align='right' width='60%' colspan='3'>&yen;10,000</th>
+				</tr>
+				<tr class='calctablepage_th'>
+					<th align='center' width='20%'>ﾗﾝｸ</th>
+					<th align='center' width='20%'>金額</th>
+					<th align='center' width='40%' colspan='2'>累計</th>
+					<th align='center' width='20%'>予算差</th>
+				</tr>
+				<tr class='calctablepage_trOddRow'>
+					<td align='center'>A</td>
+					<td align='right' >3,000</td>
+					<td align='right' >3,000</td>
+					<td align='right' >30%</td>
+					<td align='right' >7,000</td>
+				</tr>
+				<tr class='calctablepage_trEvenRow'>
+					<td align='center'>B</td>
+					<td align='right' >2,000</td>
+					<td align='right' >5,000</td>
+					<td align='right' >50%</td>
+					<td align='right' >5,000</td>
+				</tr>
+				<tr class='calctablepage_trOddRow'>
+					<td align='center'>C</td>
+					<td align='right' >1,000</td>
+					<td align='right' >6,000</td>
+					<td align='right' >60%</td>
+					<td align='right' >4,000</td>
+				</tr>
+				<tr class='calctablepage_trEvenRow'>
+					<td align='center'>D</td>
+					<td align='right' >500</td>
+					<td align='right' >6,500</td>
+					<td align='right' >65%</td>
+					<td align='right' >3,500</td>
+				</tr>
+				<tr class='calctablepage_trOddRow'>
+					<td align='center'>E</td>
+					<td align='right' >2,000</td>
+					<td align='right' >8,500</td>
+					<td align='right' >85%</td>
+					<td align='right' >1,500</td>
+				</tr>
+				<tr class='calctablepage_trEvenRow'>
+					<td align='center'>F</td>
+					<td align='right' >900</td>
+					<td align='right' >9,400</td>
+					<td align='right' >94%</td>
+					<td align='right' >600</td>
+				</tr>
+				<tr class='calctablepage_trOddRow'>
+					<td align='center'>Z</td>
+					<td align='right' >500</td>
+					<td align='right' >9,900</td>
+					<td align='right' >99%</td>
+					<td align='right' >100</td>
+				</tr>
+			</table>
+
+			<table id="calctable" width='100%' cols='5'>
+				<tr class='calctablepage_title'>
+					<th align='center' width='40%' colspan='2'>2012/12</th>
+					<th align='right' width='60%' colspan='3'>&yen;10,000</th>
+				</tr>
+				<tr class='calctablepage_th'>
+					<th align='center' width='20%'>ﾗﾝｸ</th>
+					<th align='center' width='20%'>金額</th>
+					<th align='center' width='40%' colspan='2'>累計</th>
+					<th align='center' width='20%'>予算差</th>
+				</tr>
+				<tr class='calctablepage_trOddRow'>
+					<td align='center'>A</td>
+					<td align='right' >3,000</td>
+					<td align='right' >3,000</td>
+					<td align='right' >30%</td>
+					<td align='right' >7,000</td>
+				</tr>
+				<tr class='calctablepage_trEvenRow'>
+					<td align='center'>B</td>
+					<td align='right' >2,000</td>
+					<td align='right' >5,000</td>
+					<td align='right' >50%</td>
+					<td align='right' >5,000</td>
+				</tr>
+				<tr class='calctablepage_trOddRow'>
+					<td align='center'>C</td>
+					<td align='right' >1,000</td>
+					<td align='right' >6,000</td>
+					<td align='right' >60%</td>
+					<td align='right' >4,000</td>
+				</tr>
+				<tr class='calctablepage_trEvenRow'>
+					<td align='center'>D</td>
+					<td align='right' >500</td>
+					<td align='right' >6,500</td>
+					<td align='right' >65%</td>
+					<td align='right' >3,500</td>
+				</tr>
+				<tr class='calctablepage_trOddRow'>
+					<td align='center'>E</td>
+					<td align='right' >2,000</td>
+					<td align='right' >8,500</td>
+					<td align='right' >85%</td>
+					<td align='right' >1,500</td>
+				</tr>
+				<tr class='calctablepage_trEvenRow'>
+					<td align='center'>F</td>
+					<td align='right' >900</td>
+					<td align='right' >9,400</td>
+					<td align='right' >94%</td>
+					<td align='right' >600</td>
+				</tr>
+				<tr class='calctablepage_trOddRow'>
+					<td align='center'>Z</td>
+					<td align='right' >500</td>
+					<td align='right' >9,900</td>
+					<td align='right' >99%</td>
+					<td align='right' >100</td>
+				</tr>
+
+				<tr class='calctablepage_title'>
+					<th align='center' width='40%' colspan='2'>2013/01</th>
+					<th align='right' width='60%' colspan='3'>&yen;10,000</th>
+				</tr>
+				<tr class='calctablepage_th'>
+					<th align='center' width='20%'>ﾗﾝｸ</th>
+					<th align='center' width='20%'>金額</th>
+					<th align='center' width='40%' colspan='2'>累計</th>
+					<th align='center' width='20%'>予算差</th>
+				</tr>
+				<tr class='calctablepage_trOddRow'>
+					<td align='center'>A</td>
+					<td align='right' >3,000</td>
+					<td align='right' >3,000</td>
+					<td align='right' >30%</td>
+					<td align='right' >7,000</td>
+				</tr>
+				<tr class='calctablepage_trEvenRow'>
+					<td align='center'>B</td>
+					<td align='right' >2,000</td>
+					<td align='right' >5,000</td>
+					<td align='right' >50%</td>
+					<td align='right' >5,000</td>
+				</tr>
+				<tr class='calctablepage_trOddRow'>
+					<td align='center'>C</td>
+					<td align='right' >1,000</td>
+					<td align='right' >6,000</td>
+					<td align='right' >60%</td>
+					<td align='right' >4,000</td>
+				</tr>
+				<tr class='calctablepage_trEvenRow'>
+					<td align='center'>D</td>
+					<td align='right' >500</td>
+					<td align='right' >6,500</td>
+					<td align='right' >65%</td>
+					<td align='right' >3,500</td>
+				</tr>
+				<tr class='calctablepage_trOddRow'>
+					<td align='center'>E</td>
+					<td align='right' >2,000</td>
+					<td align='right' >8,500</td>
+					<td align='right' >85%</td>
+					<td align='right' >1,500</td>
+				</tr>
+				<tr class='calctablepage_trEvenRow'>
+					<td align='center'>F</td>
+					<td align='right' >900</td>
+					<td align='right' >9,400</td>
+					<td align='right' >94%</td>
+					<td align='right' >600</td>
+				</tr>
+				<tr class='calctablepage_trOddRow'>
+					<td align='center'>Z</td>
+					<td align='right' >500</td>
+					<td align='right' >9,900</td>
+					<td align='right' >99%</td>
+					<td align='right' >100</td>
+				</tr>
+
+				<tr class='calctablepage_title'>
+					<th align='center' width='40%' colspan='2'>2012/4Q</th>
+					<th align='right' width='60%' colspan='3'>&yen;10,000</th>
+				</tr>
+				<tr class='calctablepage_th'>
+					<th align='center' width='20%'>ﾗﾝｸ</th>
+					<th align='center' width='20%'>金額</th>
+					<th align='center' width='40%' colspan='2'>累計</th>
+					<th align='center' width='20%'>予算差</th>
+				</tr>
+				<tr class='calctablepage_trOddRow'>
+					<td align='center'>A</td>
+					<td align='right' >3,000</td>
+					<td align='right' >3,000</td>
+					<td align='right' >30%</td>
+					<td align='right' >7,000</td>
+				</tr>
+				<tr class='calctablepage_trEvenRow'>
+					<td align='center'>B</td>
+					<td align='right' >2,000</td>
+					<td align='right' >5,000</td>
+					<td align='right' >50%</td>
+					<td align='right' >5,000</td>
+				</tr>
+				<tr class='calctablepage_trOddRow'>
+					<td align='center'>C</td>
+					<td align='right' >1,000</td>
+					<td align='right' >6,000</td>
+					<td align='right' >60%</td>
+					<td align='right' >4,000</td>
+				</tr>
+				<tr class='calctablepage_trEvenRow'>
+					<td align='center'>D</td>
+					<td align='right' >500</td>
+					<td align='right' >6,500</td>
+					<td align='right' >65%</td>
+					<td align='right' >3,500</td>
+				</tr>
+				<tr class='calctablepage_trOddRow'>
+					<td align='center'>E</td>
+					<td align='right' >2,000</td>
+					<td align='right' >8,500</td>
+					<td align='right' >85%</td>
+					<td align='right' >1,500</td>
+				</tr>
+				<tr class='calctablepage_trEvenRow'>
+					<td align='center'>F</td>
+					<td align='right' >900</td>
+					<td align='right' >9,400</td>
+					<td align='right' >94%</td>
+					<td align='right' >600</td>
+				</tr>
+				<tr class='calctablepage_trOddRow'>
+					<td align='center'>Z</td>
+					<td align='right' >500</td>
+					<td align='right' >9,900</td>
+					<td align='right' >99%</td>
+					<td align='right' >100</td>
+				</tr>
+
+				<tr class='calctablepage_title'>
+					<th align='center' width='40%' colspan='2'>2012/下</th>
+					<th align='right' width='60%' colspan='3'>&yen;10,000</th>
+				</tr>
+				<tr class='calctablepage_th'>
+					<th align='center' width='20%'>ﾗﾝｸ</th>
+					<th align='center' width='20%'>金額</th>
+					<th align='center' width='40%' colspan='2'>累計</th>
+					<th align='center' width='20%'>予算差</th>
+				</tr>
+				<tr class='calctablepage_trOddRow'>
+					<td align='center'>A</td>
+					<td align='right' >3,000</td>
+					<td align='right' >3,000</td>
+					<td align='right' >30%</td>
+					<td align='right' >7,000</td>
+				</tr>
+				<tr class='calctablepage_trEvenRow'>
+					<td align='center'>B</td>
+					<td align='right' >2,000</td>
+					<td align='right' >5,000</td>
+					<td align='right' >50%</td>
+					<td align='right' >5,000</td>
+				</tr>
+				<tr class='calctablepage_trOddRow'>
+					<td align='center'>C</td>
+					<td align='right' >1,000</td>
+					<td align='right' >6,000</td>
+					<td align='right' >60%</td>
+					<td align='right' >4,000</td>
+				</tr>
+				<tr class='calctablepage_trEvenRow'>
+					<td align='center'>D</td>
+					<td align='right' >500</td>
+					<td align='right' >6,500</td>
+					<td align='right' >65%</td>
+					<td align='right' >3,500</td>
+				</tr>
+				<tr class='calctablepage_trOddRow'>
+					<td align='center'>E</td>
+					<td align='right' >2,000</td>
+					<td align='right' >8,500</td>
+					<td align='right' >85%</td>
+					<td align='right' >1,500</td>
+				</tr>
+				<tr class='calctablepage_trEvenRow'>
+					<td align='center'>F</td>
+					<td align='right' >900</td>
+					<td align='right' >9,400</td>
+					<td align='right' >94%</td>
+					<td align='right' >600</td>
+				</tr>
+				<tr class='calctablepage_trOddRow'>
+					<td align='center'>Z</td>
+					<td align='right' >500</td>
+					<td align='right' >9,900</td>
+					<td align='right' >99%</td>
+					<td align='right' >100</td>
+				</tr>
+
+				<tr class='calctablepage_title'>
+					<th align='center' width='40%' colspan='2'>2012/計</th>
+					<th align='right' width='60%' colspan='3'>&yen;10,000</th>
+				</tr>
+				<tr class='calctablepage_th'>
+					<th align='center' width='20%'>ﾗﾝｸ</th>
+					<th align='center' width='20%'>金額</th>
+					<th align='center' width='40%' colspan='2'>累計</th>
+					<th align='center' width='20%'>予算差</th>
+				</tr>
+				<tr class='calctablepage_trOddRow'>
+					<td align='center'>A</td>
+					<td align='right' >3,000</td>
+					<td align='right' >3,000</td>
+					<td align='right' >30%</td>
+					<td align='right' >7,000</td>
+				</tr>
+				<tr class='calctablepage_trEvenRow'>
+					<td align='center'>B</td>
+					<td align='right' >2,000</td>
+					<td align='right' >5,000</td>
+					<td align='right' >50%</td>
+					<td align='right' >5,000</td>
+				</tr>
+				<tr class='calctablepage_trOddRow'>
+					<td align='center'>C</td>
+					<td align='right' >1,000</td>
+					<td align='right' >6,000</td>
+					<td align='right' >60%</td>
+					<td align='right' >4,000</td>
+				</tr>
+				<tr class='calctablepage_trEvenRow'>
+					<td align='center'>D</td>
+					<td align='right' >500</td>
+					<td align='right' >6,500</td>
+					<td align='right' >65%</td>
+					<td align='right' >3,500</td>
+				</tr>
+				<tr class='calctablepage_trOddRow'>
+					<td align='center'>E</td>
+					<td align='right' >2,000</td>
+					<td align='right' >8,500</td>
+					<td align='right' >85%</td>
+					<td align='right' >1,500</td>
+				</tr>
+				<tr class='calctablepage_trEvenRow'>
+					<td align='center'>F</td>
+					<td align='right' >900</td>
+					<td align='right' >9,400</td>
+					<td align='right' >94%</td>
+					<td align='right' >600</td>
+				</tr>
+				<tr class='calctablepage_trOddRow'>
+					<td align='center'>Z</td>
+					<td align='right' >500</td>
+					<td align='right' >9,900</td>
+					<td align='right' >99%</td>
+					<td align='right' >100</td>
+				</tr>
+				<br/>
+			</table>
+		</div>
+
+		<!--
+		<table id="calctable" width='100%' class='calctablepage_commandButtonRow'>
+			<tr>
+				<td align='left' width='20%'>
+					<a href="#" id="calctablePrev-calctablepage" data-role="button" data-icon="arrow-l"  data-iconpos="left" data-mini="true" style="padding: 1 1; margin: 0; border-width: 0 0 0px 0; overflow: visible;">前へ</a>
+				</td>
+				<td align='left' width='60%'>
+				</th>
+				<td align='right'  width='20%'>
+					<a href="#" id="calctableNext-calctablepage" data-role="button" data-icon="arrow-r"  data-iconpos="right" data-mini="true" style="padding: 1 1; margin: 0; border-width: 0 0 0px 0; overflow: visible;">次へ</a>
+				</td>
+			</tr>
+		</table>
+		-->
+	</div>
+	<div data-role="footer" data-theme="g" data-position="fixed" data-tap-toggle="false">
+		<!--
+		<div data-role="navbar" data-iconpos="left" class="ui-bar-a">
+			<ul>
+				<li><a href="#" id="calctable41" >月度</a></li>
+				<li><a href="#" id="calctable42" >四半期</a></li>
+				<li><a href="#" id="calctable43" >半期</a></li>
+				<li><a href="#" id="calctable44" >年度</a></li>
+			</ul>
+		</div> 
+		-->
+	</div>
+</div>
+
+
+</body>
+</html> 

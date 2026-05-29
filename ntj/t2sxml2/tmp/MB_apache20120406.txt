@@ -1,0 +1,265 @@
+20120406 08:41:33 :180.4.245.161 :SC=login 
+----------------------------------------- 
+SC = login 
+userid = isi 
+pass = isipass 
+servicenum = self.servicenum 
+devicenum = self.devicenum 
+----------------------------------------- 
+20120406 13:46:41 :180.4.245.161 :SC=login 
+----------------------------------------- 
+SC = login 
+userid = isi 
+pass = isipass 
+servicenum = self.servicenum 
+devicenum = self.devicenum 
+----------------------------------------- 
+20120406 13:46:55 :180.4.245.161 :SC=login 
+----------------------------------------- 
+SC = login 
+userid = isi 
+pass = isipass 
+servicenum = self.servicenum 
+devicenum = self.devicenum 
+----------------------------------------- 
+20120406 13:59:17 :180.4.245.161 :SC=login 
+----------------------------------------- 
+SC = login 
+userid = isi 
+pass = isipass 
+servicenum = self.servicenum 
+devicenum = self.devicenum 
+----------------------------------------- 
+20120406 13:59:58 :180.4.245.161 :SC=login 
+----------------------------------------- 
+SC = login 
+userid = isi 
+pass = isipass2 
+servicenum = self.servicenum 
+devicenum = self.devicenum 
+----------------------------------------- 
+20120406 14:00:29 :180.4.245.161 :SC=login 
+----------------------------------------- 
+SC = login 
+userid = isi 
+pass = isipass 
+servicenum = self.servicenum 
+devicenum = self.devicenum 
+----------------------------------------- 
+20120406 14:16:32 :180.4.245.161 :SC=login 
+----------------------------------------- 
+SC = login 
+userid = isi 
+pass = isipass 
+servicenum = self.servicenum 
+devicenum = self.devicenum 
+----------------------------------------- 
+20120406 14:45:31 :180.4.245.161 :SC=login 
+----------------------------------------- 
+SC = login 
+userid = isi 
+pass = isipass 
+servicenum = self.servicenum 
+devicenum = self.devicenum 
+----------------------------------------- 
+20120406 14:55:06 :180.4.245.161 :SC=login 
+----------------------------------------- 
+SC = login 
+userid = isi 
+pass = isipass 
+servicenum = self.servicenum 
+devicenum = self.devicenum 
+----------------------------------------- 
+20120406 15:01:08 :180.4.245.161 :SC= 
+----------------------------------------- 
+----------------------------------------- 
+20120406 15:01:08 :180.4.245.161 :SC= 
+----------------------------------------- 
+----------------------------------------- 
+20120406 15:01:08 :180.4.245.161 :SC= 
+----------------------------------------- 
+----------------------------------------- 
+20120406 15:06:03 :180.4.245.161 :SC=login 
+----------------------------------------- 
+SC = login 
+userid = isi 
+pass = isipass 
+servicenum = selfservicenum 
+devicenum = selfdevicenum 
+----------------------------------------- 
+20120406 16:07:40 :180.4.245.161 :SC=login 
+----------------------------------------- 
+SC = login 
+userid = ili 
+pass = isipass 
+servicenum = selfservicenum 
+devicenum = selfdevicenum 
+----------------------------------------- 
+20120406 16:16:00 :180.4.245.161 :SC=login 
+----------------------------------------- 
+SC = login 
+userid = isi 
+pass = isipass 
+servicenum = selfservicenum 
+devicenum = selfdevicenum 
+----------------------------------------- 
+20120406 16:17:42 :180.4.245.161 :SC=login 
+----------------------------------------- 
+SC = login 
+userid = isi 
+pass = isipass 
+servicenum = selfservicenum 
+devicenum = selfdevicenum 
+----------------------------------------- 
+20120406 16:18:07 :180.4.245.161 :SC=login 
+----------------------------------------- 
+SC = login 
+userid = isi 
+pass = isipass 
+servicenum = selfservicenum 
+devicenum = selfdevicenum 
+----------------------------------------- 
+20120406 16:18:24 :180.4.245.161 :SC=login 
+----------------------------------------- 
+SC = login 
+userid = isi 
+pass = isipass 
+servicenum = selfservicenum 
+devicenum = selfdevicenum 
+----------------------------------------- 
+20120406 16:19:12 :180.4.245.161 :SC=login 
+----------------------------------------- 
+SC = login 
+userid = isi 
+pass = isipass 
+servicenum = selfservicenum 
+devicenum = selfdevicenum 
+----------------------------------------- 
+20120406 16:19:14 :180.4.245.161 :SC=login 
+----------------------------------------- 
+SC = login 
+userid = isi 
+pass = isipass 
+servicenum = selfservicenum 
+devicenum = selfdevicenum 
+----------------------------------------- 
+20120406 16:20:37 :180.4.245.161 :SC=login 
+----------------------------------------- 
+SC = login 
+userid = isi 
+pass = isipass 
+servicenum = selfservicenum 
+devicenum = selfdevicenum 
+----------------------------------------- 
+20120406 16:21:10 :180.4.245.161 :SC=login 
+----------------------------------------- 
+SC = login 
+userid = isi 
+pass = isipass 
+servicenum = selfservicenum 
+devicenum = selfdevicenum 
+----------------------------------------- 
+20120406 16:21:35 :180.4.245.161 :SC=login 
+----------------------------------------- 
+SC = login 
+userid = isi 
+pass = isipass 
+servicenum = self.servicenum 
+devicenum = self.devicenum 
+----------------------------------------- 
+20120406 16:21:39 :180.4.245.161 :SC=login 
+----------------------------------------- 
+SC = login 
+userid = isi 
+pass = isipass 
+servicenum = self.servicenum 
+devicenum = self.devicenum 
+----------------------------------------- 
+20120406 16:21:41 :180.4.245.161 :SC=login 
+----------------------------------------- 
+SC = login 
+userid = isi 
+pass = isipass 
+servicenum = self.servicenum 
+devicenum = self.devicenum 
+----------------------------------------- 
+20120406 16:22:31 :180.4.245.161 :SC=login 
+----------------------------------------- 
+SC = login 
+userid = isi 
+pass = isipass 
+servicenum = selfservicenum 
+devicenum = selfdevicenum 
+----------------------------------------- 
+20120406 20:22:53 :180.4.245.161 :SC=login 
+----------------------------------------- 
+SC = login 
+userid = isi 
+pass = isipass 
+servicenum = selfservicenum 
+devicenum = selfdevicenum 
+----------------------------------------- 
+20120406 20:37:17 :180.4.245.161 :SC=login 
+----------------------------------------- 
+SC = login 
+userid = isi 
+pass = isipass 
+----------------------------------------- 
+20120406 20:47:50 :180.4.245.161 :SC=login 
+----------------------------------------- 
+SC = login 
+userid = isi 
+pass = isipass 
+----------------------------------------- 
+20120406 20:47:52 :180.4.245.161 :SC=login 
+----------------------------------------- 
+SC = login 
+userid = isi 
+pass = isipass 
+----------------------------------------- 
+20120406 20:48:50 :180.4.245.161 :SC=login 
+----------------------------------------- 
+SC = login 
+userid = isi 
+pass = isipass 
+----------------------------------------- 
+20120406 20:49:00 :180.4.245.161 :SC=login 
+----------------------------------------- 
+SC = login 
+userid = isi 
+pass = isipass 
+----------------------------------------- 
+20120406 20:49:19 :180.4.245.161 :SC=login 
+----------------------------------------- 
+SC = login 
+userid = isi 
+pass = isipass 
+----------------------------------------- 
+20120406 20:49:23 :180.4.245.161 :SC=login 
+----------------------------------------- 
+SC = login 
+userid = isi 
+pass = isipass 
+----------------------------------------- 
+20120406 20:53:02 :180.4.245.161 :SC=login 
+----------------------------------------- 
+SC = login 
+userid = isi 
+pass = isipass 
+----------------------------------------- 
+20120406 20:57:30 :180.4.245.161 :SC=login 
+----------------------------------------- 
+SC = login 
+userid = isi 
+pass = isipass 
+servicenum = selfservicenum 
+devicenum = selfdevicenum 
+----------------------------------------- 
+20120406 20:59:33 :180.4.245.161 :SC=login 
+----------------------------------------- 
+SC = login 
+userid = isi 
+pass = isipass 
+servicenum = selfservicenum 
+devicenum = selfdevicenum 
+----------------------------------------- 

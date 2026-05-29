@@ -1,0 +1,21 @@
+20120713 02:55:02 :150.70.172.239 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20120713 02:55:02 :150.70.172.239 :SC=anetm_to06 newif= suid=
+20120713 07:07:44 :150.70.172.239 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20120713 07:07:44 :150.70.172.239 :SC=anetm_to06 newif= suid=
+20120713 18:21:54 :1.79.10.144 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=QaN1XTZ¦jd2KQapO¦b6G62mUAa Dumy=end 
+20120713 18:22:07 :202.212.4.172 :SC=anetm_to04 sCptok=tILXILgpsrecorderx Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20120713 18:22:07 :202.212.4.172 :SC=anetm_to04 newif= suid=
+20120713 18:23:55 :1.79.10.144 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=QaN1XTZ¦jd2KQapO¦b6G62mUAa Dumy=end 
+20120713 18:23:58 :202.212.4.172 :SC=anetm_to04 sCptok=tILXILgpsrecorderx Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20120713 18:23:58 :202.212.4.172 :SC=anetm_to04 newif= suid=
+20120713 18:24:07 :202.212.4.172 :SC=anetm_to05 sSpnm=20120713182358tILXIL sCptok= sSpsppr=tILXILgpsrecorderx sSlcd=500056377051 sDate=2012-07-13 18:23:58 sType=USER sPric=110 sStkn=isfsXzuFLof2KmGeeUK0JOW7FIxNxZjmCjOwX/Y3F+xvDTZb2L9skDGc8LidccrxW6qYRDNTiWk= Dumy=end  
+20120713 18:24:07 :202.212.4.172 :SC=anetm_to05 newif= suid=
+20120713 18:24:12 :1.79.10.144 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=isfsXzuFLof2KmGeeUK0JOW7FIxNxZjmCjOwX%2FY3F%2BxvDTZb2L9skDGc8LidccrxW6qYRDNTiWk%3D Dumy=end  
+20120713 18:24:12 :1.79.10.144 :SC=anetm_to06 newif= suid=
+20120713 22:49:53 :183.74.195.140 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=ipMTXvKX9¦Xv1ziP§cu9oEkMAa Dumy=end 
+20120713 22:50:24 :202.212.4.172 :SC=anetm_to04 sCptok=sMoWMoreversiplus Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20120713 22:50:24 :202.212.4.172 :SC=anetm_to04 newif= suid=
+20120713 22:53:26 :202.212.4.172 :SC=anetm_to05 sSpnm=20120713225024sMoWMo sCptok= sSpsppr=sMoWMoreversiplus sSlcd=500056457381 sDate=2012-07-13 22:50:24 sType=USER sPric=110 sStkn=IM9H8YqMZpRDDOXpy74YugTFyWWuo3C7JNE481GSZVSqPeDVgzKKG9txQLm2djs+0QIL95tQZHk= Dumy=end  
+20120713 22:53:26 :202.212.4.172 :SC=anetm_to05 newif= suid=
+20120713 22:53:35 :183.74.195.140 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=IM9H8YqMZpRDDOXpy74YugTFyWWuo3C7JNE481GSZVSqPeDVgzKKG9txQLm2djs%2B0QIL95tQZHk%3D Dumy=end  
+20120713 22:53:35 :183.74.195.140 :SC=anetm_to06 newif= suid=

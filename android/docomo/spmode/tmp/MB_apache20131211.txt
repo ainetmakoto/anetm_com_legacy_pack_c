@@ -1,0 +1,12 @@
+20131211 22:17:27 :202.212.4.172 :SC=mymenu_to04 sCptok=GMH20900012T9ZFVyve0sGXOPpAuodMpOrMdelmymenugps Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20131211 22:17:46 :202.212.4.172 :SC=mymenu_to05 sSpnm= sCptok= sSpsppr=GMH20900012T9ZFVyve0sGXOPpAuodMpOrMdelmymenugps sSlcd=200026730150 sDate=2013-12-11 22:17:46 sType=USER3 sPric=0 sStkn=Y5xJmeoIl75iirTFT5HTN69oguMgxv3QkxfLDkMfZ0EpFl2syaWwSLvyN7MBhVSSB99e6P6LWFE= Dumy=end  
+20131211 22:17:49 :49.98.158.77 :SC=mymenu_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=Y5xJmeoIl75iirTFT5HTN69oguMgxv3QkxfLDkMfZ0EpFl2syaWwSLvyN7MBhVSSB99e6P6LWFE%3D Dumy=end  
+20131211 22:32:48 :202.212.4.172 :SC=mymenu_to04 sCptok=aMW53800012SQTt5N7FEuHfF344vTXlbOtqregmymenugps Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20131211 22:33:56 :202.212.4.172 :SC=mymenu_to05 sSpnm=20131211223248aMW538 sCptok= sSpsppr=aMW53800012SQTt5N7FEuHfF344vTXlbOtqregmymenugps sSlcd=200066229600 sDate=2013-12-11 22:33:57 sType=USER12 sPric=0 sStkn=eD0oJxfvVNHbF+cFnEpOMJkA+l8uE6h8RgG2HMGZ9RRDL8IpqJxz4LvyN7MBhVSSG90UhmeWHTc= Dumy=end  
+20131211 22:34:19 :49.98.172.113 :SC=mymenu_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=eD0oJxfvVNHbF%2BcFnEpOMJkA%2Bl8uE6h8RgG2HMGZ9RRDL8IpqJxz4LvyN7MBhVSSG90UhmeWHTc%3D Dumy=end  
+20131211 22:38:27 :202.212.4.172 :SC=anetm_to04 sCptok=xMc33800012SQTt5N7FEuHfF344vTXlbOtqapdgpsrecorderx Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20131211 22:38:27 :202.212.4.172 :SC=mymenu_to04 newif=1 suid=00012SQTt5N7FEuHfF344vTXlbOtq
+20131211 22:38:39 :202.212.4.172 :SC=anetm_to05 sSpnm=20131211223827xMc338 sCptok= sSpsppr=xMc33800012SQTt5N7FEuHfF344vTXlbOtqapdgpsrecorderx sSlcd=400284545700 sDate=2013-12-11 22:38:39 sType=USER sPric=110 sStkn=AUGtU1rYKQAlLJVtj2aBFSoEvOB6WWmoHsJLXshGiUjfp0+rt7Xuq7vyN7MBhVSS4rAE06vKVU8= Dumy=end  
+20131211 22:38:39 :202.212.4.172 :SC=mymenu_to05 newif=1 suid=
+20131211 22:38:49 :49.98.172.113 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=AUGtU1rYKQAlLJVtj2aBFSoEvOB6WWmoHsJLXshGiUjfp0%2Brt7Xuq7vyN7MBhVSS4rAE06vKVU8%3D Dumy=end  
+20131211 22:38:49 :49.98.172.113 :SC=mymenu_to06 newif=1 suid=

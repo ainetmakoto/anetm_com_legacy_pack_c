@@ -1,0 +1,15 @@
+20111003 06:29:38 :1.72.3.111 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=XpgFwL5gcXfy3xoNjpgjKaEk9d Dumy=end 
+20111003 06:29:50 :202.212.4.172 :SC=anetm_to04 sCptok=d6TF6Tmissionshot Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20111003 06:30:22 :202.212.4.172 :SC=anetm_to05 sSpnm=20111003062950d6TF6T sCptok= sSpsppr=d6TF6Tmissionshot sSlcd=500007812781 sDate=2011-10-03 06:29:50 sType=USER sPric=100 sStkn=N3HXGus2QLCAhCuRimtDwVvUR8DcR1IoBprlryk8n5lbtJUd1RSG+bMXLfFaGIXo Dumy=end  
+20111003 06:30:49 :1.72.3.111 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=N3HXGus2QLCAhCuRimtDwVvUR8DcR1IoBprlryk8n5lbtJUd1RSG%2BbMXLfFaGIXo Dumy=end  
+20111003 06:32:39 :1.72.3.111 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=XpgFwL5gcXfy3xoNjpgjKaEk9d Dumy=end 
+20111003 06:33:22 :202.212.4.172 :SC=anetm_to04 sCptok=d6TF6Tmissionshot Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20111003 06:33:32 :1.72.3.111 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=XpgFwL5gcXfy3xoNjpgjKaEk9d Dumy=end 
+20111003 17:41:43 :49.98.12.121 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=3tr86tY0r0H8Bp§Cqi8HwN7d8e Dumy=end 
+20111003 17:42:17 :202.212.4.172 :SC=anetm_to04 sCptok=iHgsHfgpsrecorderx Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20111003 17:43:10 :202.212.4.172 :SC=anetm_to05 sSpnm=20111003174217iHgsHf sCptok= sSpsppr=iHgsHfgpsrecorderx sSlcd=500007845736 sDate=2011-10-03 17:42:17 sType=USER sPric=110 sStkn=nYMMGW0jF/mOTJPP4Kl/0KWb63hTVzhttH8LYL+ccOg0eoDRZZEBIZXX2zIFlwtu Dumy=end  
+20111003 18:04:22 :49.98.12.121 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=PlBuCQVAp22DGkzAw§knWTrRAe Dumy=end 
+20111003 18:04:34 :202.212.4.172 :SC=anetm_to04 sCptok=MI4oI3gpsrecorderx Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20111003 18:04:46 :202.212.4.172 :SC=anetm_to05 sSpnm=20111003180434MI4oI3 sCptok= sSpsppr=MI4oI3gpsrecorderx sSlcd=500007847166 sDate=2011-10-03 18:04:34 sType=USER sPric=110 sStkn=XuR+bACYuCbArzpXFD23UXNP+pWybactOM7tKAwHyrk9gTC14+7MrYDygarz/uI+ Dumy=end  
+20111003 18:04:54 :49.98.12.121 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=XuR%2BbACYuCbArzpXFD23UXNP%2BpWybactOM7tKAwHyrk9gTC14%2B7MrYDygarz%2FuI%2B Dumy=end  
+20111003 18:49:20 :110.163.222.157 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=§neDuLtPTegy1ziPdzilIfFlxW Dumy=end 

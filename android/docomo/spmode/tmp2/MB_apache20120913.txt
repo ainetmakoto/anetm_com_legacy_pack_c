@@ -1,0 +1,16 @@
+20120913 00:03:21 :150.70.172.232 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20120913 00:03:21 :150.70.172.232 :SC=anetm_to06 newif= suid=
+20120913 00:36:25 :202.212.4.172 :SC=mymenu_to04 sCptok=G0b11200012TN7qwpmn0173YXaRBpYa8OnQregmymenugps Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20120913 00:36:43 :202.212.4.172 :SC=mymenu_to05 sSpnm=20120913003625G0b112 sCptok= sSpsppr=G0b11200012TN7qwpmn0173YXaRBpYa8OnQregmymenugps sSlcd=500073529581 sDate=2012-09-13 00:36:43 sType=USER12 sPric=0 sStkn=LWZjz18NdkMuO6o1h0YNlXx+sKD4YZ3verr8wAoTZS+VTO+yYPfZawyfr49cYB3Mdpon2KmL8EM= Dumy=end  
+20120913 00:36:46 :1.75.228.55 :SC=mymenu_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=LWZjz18NdkMuO6o1h0YNlXx%2BsKD4YZ3verr8wAoTZS%2BVTO%2ByYPfZawyfr49cYB3Mdpon2KmL8EM%3D Dumy=end  
+20120913 00:37:58 :1.75.228.55 :SC=mymenu_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=LWZjz18NdkMuO6o1h0YNlXx%2BsKD4YZ3verr8wAoTZS%2BVTO%2ByYPfZawyfr49cYB3Mdpon2KmL8EM%3D Dumy=end  
+20120913 04:15:08 :150.70.172.239 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20120913 04:15:08 :150.70.172.239 :SC=anetm_to06 newif= suid=
+20120913 07:41:25 :150.70.75.161 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20120913 07:41:25 :150.70.75.161 :SC=anetm_to06 newif= suid=
+20120913 20:15:45 :202.212.4.172 :SC=mymenu_to04 sCptok=tKE41800012UIyiqKLvy1IuaAIgHXXCtOsMregmymenuem Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20120913 20:16:24 :202.212.4.172 :SC=mymenu_to05 sSpnm=20120913201545tKE418 sCptok= sSpsppr=tKE41800012UIyiqKLvy1IuaAIgHXXCtOsMregmymenuem sSlcd=500073686793 sDate=2012-09-13 20:16:24 sType=USER12 sPric=0 sStkn=+B/cW5r0DWaRtQMuKYkzscyLRJKhQ5vwTY/yrQK9jqr9EAOosYGN41NylMfC3iln9M+4EBLTI50= Dumy=end  
+20120913 20:16:44 :1.79.24.108 :SC=mymenu_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=%2BB%2FcW5r0DWaRtQMuKYkzscyLRJKhQ5vwTY%2FyrQK9jqr9EAOosYGN41NylMfC3iln9M%2B4EBLTI50%3D Dumy=end  
+20120913 20:17:08 :202.212.4.172 :SC=mymenu_to04 sCptok=tKE41800012UIyiqKLvy1IuaAIgHXXCtOsMregmymenuem Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20120913 21:25:35 :150.70.172.239 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20120913 21:25:35 :150.70.172.239 :SC=anetm_to06 newif= suid=

@@ -1,0 +1,11 @@
+20131113 05:21:44 :202.212.4.172 :SC=mymenu_to04 sCptok=Y5L49500012TvysPZR9NF1xBpSsAbHRWOoaregmymenuem Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20131113 05:21:46 :202.212.4.172 :SC=mymenu_to04 sCptok=Y5L49500012TvysPZR9NF1xBpSsAbHRWOoaregmymenuem Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20131113 05:22:30 :202.212.4.172 :SC=mymenu_to05 sSpnm=20131113052146Y5L495 sCptok= sSpsppr=Y5L49500012TvysPZR9NF1xBpSsAbHRWOoaregmymenuem sSlcd=200062835690 sDate=2013-11-13 05:22:31 sType=USER12 sPric=0 sStkn=repRkOmtMFTHp/sQV5sNnAaTOBqTcv2/FCYYb+HFDFd72o1akbaaYIenWvqbD0Is4d+AdCzQNJ8= Dumy=end  
+20131113 05:22:34 :49.98.157.61 :SC=mymenu_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=repRkOmtMFTHp%2FsQV5sNnAaTOBqTcv2%2FFCYYb%2BHFDFd72o1akbaaYIenWvqbD0Is4d%2BAdCzQNJ8%3D Dumy=end  
+20131113 05:23:11 :202.212.4.172 :SC=anetm_to04 sCptok=95N57400012TvysPZR9NF1xBpSsAbHRWOoaapdgpsrecorderx Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20131113 05:23:11 :202.212.4.172 :SC=mymenu_to04 newif=1 suid=00012TvysPZR9NF1xBpSsAbHRWOoa
+20131113 05:24:01 :202.212.4.172 :SC=mymenu_to04 sCptok=Y5L49500012TvysPZR9NF1xBpSsAbHRWOoaregmymenuem Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20131113 05:34:33 :202.212.4.172 :SC=mymenu_to04 sCptok=O5Y24400012TvysPZR9NF1xBpSsAbHRWOoaregmymenuem Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20131113 05:34:33 :202.212.4.172 :SC=mymenu_to04 sCptok=O5Y24400012TvysPZR9NF1xBpSsAbHRWOoaregmymenuem Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20131113 05:35:01 :49.98.157.61 :SC=mymenu_to08 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20131113 05:35:22 :202.212.4.172 :SC=mymenu_to04 sCptok=O5Y24400012TvysPZR9NF1xBpSsAbHRWOoaregmymenuem Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  

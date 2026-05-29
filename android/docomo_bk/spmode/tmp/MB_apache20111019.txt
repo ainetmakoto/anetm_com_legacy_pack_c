@@ -1,0 +1,4 @@
+20111019 17:24:08 :183.74.3.122 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=AnfFBtr31vlAE5Q¦CQNV37gOBe Dumy=end 
+20111019 17:24:31 :202.212.4.172 :SC=anetm_to04 sCptok=8HOgHNvoicemusic Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20111019 17:25:24 :183.74.3.122 :SC=anetm_to08 sSpnm=201110191724318HOgHN sSpsppr=8HOgHNvoicemusic sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20111019 17:25:30 :183.74.3.122 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=AnfFBtr31vlAE5Q¦CQNV37gOBe Dumy=end 

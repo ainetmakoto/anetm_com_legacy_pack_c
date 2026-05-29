@@ -1,0 +1,13 @@
+20140120 02:52:29 :202.212.4.172 :SC=mymenu_to04 sCptok=r2q42400012Sl1tma7L2c5syfIzzIZjmOpwregmymenugps Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20140120 02:53:01 :202.212.4.172 :SC=mymenu_to05 sSpnm=20140120025229r2q424 sCptok= sSpsppr=r2q42400012Sl1tma7L2c5syfIzzIZjmOpwregmymenugps sSlcd=200074178403 sDate=2014-01-20 02:53:01 sType=USER12 sPric=0 sStkn=Oqmr13j6efPy2JHTuWLigovANCNd9ujGVfmcLvDd0h62dwI03W3x9s/m6lKVFg/q+wAoEY82PS4= Dumy=end  
+20140120 02:53:05 :49.98.129.210 :SC=mymenu_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=Oqmr13j6efPy2JHTuWLigovANCNd9ujGVfmcLvDd0h62dwI03W3x9s%2Fm6lKVFg%2Fq%2BwAoEY82PS4%3D Dumy=end  
+20140120 02:58:39 :202.212.4.172 :SC=anetm_to04 sCptok=W2x34300012Sl1tma7L2c5syfIzzIZjmOpwapdgpsrecorderx Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20140120 02:58:39 :202.212.4.172 :SC=mymenu_to04 newif=1 suid=00012Sl1tma7L2c5syfIzzIZjmOpw
+20140120 02:59:30 :202.212.4.172 :SC=anetm_to04 sCptok=r2x32000012Sl1tma7L2c5syfIzzIZjmOpwapdgpsrecorderx Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20140120 02:59:30 :202.212.4.172 :SC=mymenu_to04 newif=1 suid=00012Sl1tma7L2c5syfIzzIZjmOpw
+20140120 02:59:46 :202.212.4.172 :SC=anetm_to05 sSpnm=20140120025930r2x320 sCptok= sSpsppr=r2x32000012Sl1tma7L2c5syfIzzIZjmOpwapdgpsrecorderx sSlcd=400322331603 sDate=2014-01-20 02:59:46 sType=USER sPric=110 sStkn=dO/hoqQBDR3lO/8JDJqop0MPDugKvG/hFG2bAKX5v9Ts9XSFd0+rvM/m6lKVFg/qOKnDmLc1Ubc= Dumy=end  
+20140120 02:59:46 :202.212.4.172 :SC=mymenu_to05 newif=1 suid=
+20140120 03:00:09 :49.98.129.210 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=dO%2FhoqQBDR3lO%2F8JDJqop0MPDugKvG%2FhFG2bAKX5v9Ts9XSFd0%2BrvM%2Fm6lKVFg%2FqOKnDmLc1Ubc%3D Dumy=end  
+20140120 03:00:09 :49.98.129.210 :SC=mymenu_to06 newif=1 suid=
+20140120 14:18:58 :202.212.4.172 :SC=mymenu_to04 sCptok=jEI24300012STgGUYvbT9Hsp6V32Li7lOnwregmymenugame Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20140120 14:19:46 :202.212.4.172 :SC=mymenu_to05 sSpnm=20140120141858jEI243 sCptok= sSpsppr=jEI24300012STgGUYvbT9Hsp6V32Li7lOnwregmymenugame sSlcd=200075211335 sDate=2014-01-20 14:19:46 sType=USER12 sPric=0 sStkn=Xy046kRR3mIYTGczrCKsJw3v8v/XB2rNxkHeL0/0vFwluLyloNHtPeUeUqPFh57RkjUxmC3tDbc= Dumy=end  

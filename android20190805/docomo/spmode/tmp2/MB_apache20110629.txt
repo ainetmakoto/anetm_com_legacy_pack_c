@@ -1,0 +1,15 @@
+20110629 10:52:04 :1.66.97.82 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=Qyrmdz50§O8usMBwGLGRwNpQFa Dumy=end 
+20110629 10:52:29 :1.66.97.82 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=Qyrmdz50§O8usMBwGLGRwNpQFa Dumy=end 
+20110629 10:52:34 :202.212.4.172 :SC=anetm_to04 sCptok=4Ar9Apgpsrecorderx Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20110629 10:52:59 :202.212.4.172 :SC=anetm_to05 sSpnm=201106291052344Ar9Ap sCptok= sSpsppr=4Ar9Apgpsrecorderx sSlcd=500002051517 sDate=2011-06-29 10:52:34 sType=USER sPric=110 sStkn=RKf2x1npnyqOPN9ug/g09uLdwEfMtwPwXk+GeGFjR4D71euXf1mVAnYeOZ7uFRHU Dumy=end  
+20110629 10:53:04 :1.66.97.82 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=RKf2x1npnyqOPN9ug%2Fg09uLdwEfMtwPwXk%2BGeGFjR4D71euXf1mVAnYeOZ7uFRHU Dumy=end  
+20110629 10:58:14 :1.66.97.82 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=Qyrmdz50§O8usMBwGLGRwNpQFa Dumy=end 
+20110629 14:40:13 :183.74.1.50 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=Y§dR0AV3pMd0Hj95x§m2nEmSBe Dumy=end 
+20110629 14:40:33 :202.212.4.172 :SC=anetm_to04 sCptok=DEfLEcgpsrecorderx Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20110629 14:41:07 :202.212.4.172 :SC=anetm_to05 sSpnm=20110629144033DEfLEc sCptok= sSpsppr=DEfLEcgpsrecorderx sSlcd=500002057051 sDate=2011-06-29 14:40:33 sType=USER sPric=110 sStkn=ldsxp2KiK0U9RCfc4XK3qfSUTZ6UBmkuG7A75a85e/z0fthdlnj8PryNNNKeGjXi Dumy=end  
+20110629 14:41:27 :183.74.1.50 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=ldsxp2KiK0U9RCfc4XK3qfSUTZ6UBmkuG7A75a85e%2Fz0fthdlnj8PryNNNKeGjXi Dumy=end  
+20110629 14:42:07 :183.74.1.50 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=Y§dR0AV3pMd0Hj95x§m2nEmSBe Dumy=end 
+20110629 15:05:54 :1.66.100.101 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=lthu76JkIAGFD6R§BWrwVkLrnZ Dumy=end 
+20110629 19:33:35 :1.66.97.69 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=B2V¦¦sl0i8jQS§kR¦bwxWTsRFb Dumy=end 
+20110629 19:37:00 :1.66.96.6 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=5nT19a77HQM3Ii8tJOJQvM8lvW Dumy=end 
+20110629 19:52:00 :1.66.98.21 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=gDjVU7IfcpsVVdsJnmb§ShElsX Dumy=end 

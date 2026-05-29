@@ -1,0 +1,9 @@
+DavLockDB /var/lib/dav/lockdb
+<IfModule mod_dav_fs.c>
+<Location /dav/>
+   Dav On
+   Options Indexes
+   Order deny,allow
+   Allow from all
+</Location>
+</IfModule>

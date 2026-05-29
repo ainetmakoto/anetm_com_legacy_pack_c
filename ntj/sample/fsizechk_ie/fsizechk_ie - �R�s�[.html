@@ -1,0 +1,30 @@
+<html> 
+<head> 
+<script language="VBScript"> 
+Sub fnOnClick() 
+Set Fs = CreateObject("Scripting.FileSystemObject") 
+If Fs.FileExists(document.foo.uploaded_file.value) then 
+Set fl = Fs.getFile(document.foo.uploaded_file.value) 
+If fl.size >= 3000 then 
+alert(fl.size)
+alert("ファイルが大きすぎます") 
+else 
+document.foo.submit() 
+end if 
+else 
+alert("ファイル名が無効です") 
+end if 
+End Sub 
+</script> 
+</head> 
+
+<body> 
+
+<form name="foo"> 
+<input type="file" name="uploaded_file" > 
+<input type="button" onclick="fnOnClick()"> 
+</form> 
+
+</body> 
+
+</html> 

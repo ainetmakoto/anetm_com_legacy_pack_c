@@ -1,0 +1,5 @@
+20111130 23:28:13 :202.212.4.172 :SC=mymenu_to04 sCptok=wNR20600012SOCEWxv9DO5f5UbXXMbAcOmqregmymenuem Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20111130 23:29:17 :202.212.4.172 :SC=mymenu_to05 sSpnm=20111130232813wNR206 sCptok= sSpsppr=wNR20600012SOCEWxv9DO5f5UbXXMbAcOmqregmymenuem sSlcd=500012556656 sDate=2011-11-30 23:28:13 sType=USER12 sPric=0 sStkn=Uj9RXWIusejOpSDh3jiQOVqO4Hp6IX4kLfEZ9RoI1tXmu/CkAWEDMJPjBTty9YuQw1pMYeg2BZM= Dumy=end  
+20111130 23:29:23 :183.74.0.183 :SC=mymenu_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=Uj9RXWIusejOpSDh3jiQOVqO4Hp6IX4kLfEZ9RoI1tXmu%2FCkAWEDMJPjBTty9YuQw1pMYeg2BZM%3D Dumy=end  
+20111130 23:30:03 :183.74.0.183 :SC=mymenu_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=Uj9RXWIusejOpSDh3jiQOVqO4Hp6IX4kLfEZ9RoI1tXmu%2FCkAWEDMJPjBTty9YuQw1pMYeg2BZM%3D Dumy=end  
+20111130 23:36:44 :183.74.0.183 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=IiLrdWfc2JAKZX5yAW5FjZGtoX Dumy=end 

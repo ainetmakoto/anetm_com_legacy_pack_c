@@ -1,0 +1,90 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
+<!-- saved from url=(0049)http://phpjavascriptroom.com/lib/dtree/index.html -->
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><HTML 
+lang="ja" xmlns="http://www.w3.org/1999/xhtml"><HEAD>
+<META content="text/html; charset=utf-8" http-equiv="Content-Type">
+<META content="no" http-equiv="imagetoolbar"><TITLE>設置サンプル</TITLE>
+<SCRIPT type="text/javascript" src="設置サンプル.files/dtree.js"></SCRIPT>
+<LINK rel="stylesheet" type="text/css" href="設置サンプル.files/dtree.css">
+<STYLE type="text/css">
+		* {
+			margin:0; padding:0;
+		}
+		body{
+			margin:0 auto; padding:0;
+			background-color:#666;
+			color:#666;
+			font:81%/1.5 verdana,sans-serif;
+			text-align:center;
+		}
+		#wrap {
+			width:395px;
+			margin:0 auto; padding:0;
+			background-color:#eee;
+			text-align:center;
+		}
+		#content {
+			margin:0 20px; padding:0;
+			text-align:left;
+		}
+		#footer {
+			margin:1em 0 0 0; padding:.2em .5em;
+			background-color:#999;
+			color:#fff;
+			font-size:78%;
+			text-align:right;
+		}
+		#footer * {
+			font-style:normal;
+			font-size:100%;
+			color:#fff;
+		}
+		h1 {
+			margin:0 0 1em 0; padding:.5em 1em;
+			background-color:#999;
+			color:#fff;
+			font-size:130%;
+			text-align:left;
+		}
+		h1 a {
+			color:#fff;
+		}
+		p {
+			margin:1em 0; padding:0;
+		}
+		img {
+			border:0;
+		}
+	</STYLE>
+
+<META name="GENERATOR" content="MSHTML 9.00.8112.16447"></HEAD>
+<BODY>
+<DIV id="wrap">
+<H1>設置サンプル</H1>
+<P>参照：<A href="http://www.destroydrop.com/javascripts/tree/">dTree.js</A></P>
+<DIV id="content">
+<DIV class="dtree">
+<P><A href="javascript: treeObj.openAll();">open all</A> | <A href="javascript: treeObj.closeAll();">close 
+all</A> | <A href="javascript: treeObj.openTo(4, true);">open to: Node 4</A></P>
+<SCRIPT type="text/javascript">
+				var treeObj=new dTree('treeObj');
+				treeObj.add(0,-1,'TOP');
+				treeObj.add(1,0,'PHP','../../index.php?t=php');
+				treeObj.add(2,1,'インストール・動作環境設定','javascript:void(0)');
+				treeObj.add(3,2,'Apache＆PHP のインストール','../../index.php?t=php&p=apache_install');
+				treeObj.add(4,3,'まずApache（HTTPサーバ）をインストール','../../index.php?t=php&p=apache_install#a_apache');
+				treeObj.add(5,2,'php.iniの設定','../../index.php?t=php&p=ini');
+				treeObj.add(6,0,'JavaScript','../../index.php?t=js');
+				treeObj.add(7,0,'Ajax','../../index.php?t=ajax');
+				treeObj.add(8,0,'CSS','../../index.php?t=css');
+				treeObj.add(9,0,'Image Gallery','../../index.php?t=ajax&p=galleryjs','画像JSライブラリ','','','img/imgfolder.gif');
+				treeObj.add(10,9,'Couloir','../Couloir/index.html','Couloir');
+				treeObj.add(11,9,'GreyBox','../GreyBox5/index.html','GreyBox');
+				treeObj.add(12,9,'Lightbox','../lightbox2/index.html','Lightbox');
+				treeObj.add(13,0,'ゴミ箱','javascript:void(0)','','','img/trash.gif');
+				document.write(treeObj);
+			</SCRIPT>
+</DIV></DIV><!-- div#wrap/div#content -->
+<DIV id="footer">
+<ADDRESS>copyright © 2008 <A title="PHP &amp; JavaScript Room" href="http://phpjavascriptroom.com/index.php">PHP 
+&amp; JavaScript Room</A> All right recirvetreeObj.</ADDRESS></DIV></DIV><!-- div#wrap --></BODY></HTML>

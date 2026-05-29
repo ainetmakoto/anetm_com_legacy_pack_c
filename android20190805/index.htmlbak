@@ -1,0 +1,98 @@
+﻿<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+<head>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8"/>
+<meta name="description" content="めくりっこ！は、白、黒の駒でお互いの駒を挟んで、反転しあって、最終的に、駒の色が多いほうの色が勝ちとなるゲームアプリです。様々なステージをクリアして世界中の方とランキングバトルが行えます。">
+<meta name="keywords" content="Android,">
+<meta name="google-site-verification" content="yXRI_iChtusiq65CnV4NlFCPXFwfwXKSzf63Vly1gX8" />
+<title>Android</title>
+</head>
+<body>
+<table border="0" width="100%">
+ <tr>
+  <td valign="top">
+<image src="images/android_btn.png" />
+  </td>
+  <td>
+
+
+<table width="90%" border="0" align="center" cellpadding="0" cellspacing="2" bordercolor="#666666" >
+ <tr>
+  <td width="10%">
+   <img src="../vml/images/voicemusiclite.jpg" border="0" width="100">
+  </td>
+  <td width="90%">
+<a href="../vml/info_jp.html"><font size="4"><b>Voice Music (音声ピアノ)</b></font></a>
+<br />
+   Android 携帯対応
+音声がキーボードになるアプリです。あなただけのオリジナル楽器が作れます（ドレミの音階になります）。演奏を記録したり再生したりする事も出来ます。
+  </td>
+ </tr>
+ <tr>
+  <td width="10%">
+   <img src="../mekurikko/images/mekuri.jpg" border="0" width="100">
+  </td>
+  <td width="90%" >
+<a href="../mekurikko_an/info_jp.html"><font size="4"><b>Mekurikko (めくりっこ！)</b></font></a>
+<br />
+   Android 携帯対応
+<br />
+携帯ならではの手軽さを重視しました。ふつうのリバーシに加え、パズル感覚リバーシ登場！
+  </td>
+ </tr>
+ <tr>
+  <td width="10%">
+   <img src="../gpsrecorder/images/gpsrec_512512.jpg" border="0" width="100">
+  </td>
+  <td width="90%" >
+<a href="../gpsrecorder_an/info_jp.html"><font size="4"><b>GPS Recorder X</b></font></a>
+<br />
+   Android 携帯対応
+<br />
+高機能GPSロガー！プレビュー機能も完備！書き、音声、カメラのメモ機能搭載！「 Google Earth 」からも経路の確認が行えます。
+   </td>
+ </tr>
+ <tr>
+  <td width="10%">
+   <img src="../reversip/images/rivp_100.jpg" border="0" width="100">
+  </td>
+  <td width="90%" >
+<a href="../reversip_an/info_jp.html"><font size="4"><b>RiversiPlus!(リバーシプラス！)</b></font></a>
+<br />
+   Android 携帯対応
+<br />
+美しいグラフィック！新世代リバーシの登場です。灰色の駒は、意外な反転で驚き！
+  </td>
+ </tr>
+ <tr>
+  <td width="10%">
+   <img src="../tubuyakimap_an/images/tubuyakimap_512.png" border="0" width="100">
+  </td>
+  <td width="90%" >
+<a href="../tubuyakimap_an/"><font size="4"><b>つぶやきマップ(Twitter)</b></font></a>
+<br />
+   Android 携帯対応
+<br />
+つぶやきマップ は、twitter でつぶやいた内容が Google Map と連動表示するアプリです。
+簡単な位置情報付きの「つぶやき」を、他のユーザーと Google Map上で共有できます。
+  </td>
+ </tr>
+</table>
+
+
+
+
+  </td>
+ </tr>
+</table>
+
+<br />
+<b>Blog site</b><br />
+<a href="http://ameblo.jp/anetmcom/">Android プロジェクト</a><br />
+Comments or opinions is accepted because of the contribution to the blog site.<br />
+<br />
+<br />
+<hr />
+<a href="http://www.anetm.com/"><image src="images/ainetmakoto_logo100.png" border="0" /> (c)2010 Ainetmakoto.</a>
+</body>
+</html>

@@ -1,0 +1,8 @@
+20200718 07:26:31 :211.14.127.60 :SC=anetm_to04 sCptok=27P47800012T996VSFzOvGa7HwJeQ5UxOsOapdgpsrecorderx Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20200718 07:26:31 :211.14.127.60 :SC=mymenu_to04 newif=1 suid=00012T996VSFzOvGa7HwJeQ5UxOsO
+20200718 07:27:12 :211.14.127.60 :SC=anetm_to05 sSpnm=2020071807263127P478 sCptok= sSpsppr=27P47800012T996VSFzOvGa7HwJeQ5UxOsOapdgpsrecorderx sSlcd=403774172576 sDate=2020-07-18 07:27:12 sType=USER sPric=110 sStkn=BYvyc5XW3A/ZyxYL8rpAEmvFeRBDWUS3ZRmu+PuGHfgajjLbLRveqBJlBKCHDfGqV14nFyRL95k= Dumy=end  
+20200718 07:27:12 :211.14.127.60 :SC=mymenu_to05 newif=1 suid=
+20200718 07:27:28 :121.114.77.101 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=BYvyc5XW3A%2FZyxYL8rpAEmvFeRBDWUS3ZRmu%2BPuGHfgajjLbLRveqBJlBKCHDfGqV14nFyRL95k%3D Dumy=end  
+20200718 07:27:28 :121.114.77.101 :SC=mymenu_to06 newif=1 suid=
+20200718 07:27:46 :121.114.77.101 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=BYvyc5XW3A%2FZyxYL8rpAEmvFeRBDWUS3ZRmu%2BPuGHfgajjLbLRveqBJlBKCHDfGqV14nFyRL95k%3D Dumy=end  
+20200718 07:27:46 :121.114.77.101 :SC=mymenu_to06 newif=1 suid=

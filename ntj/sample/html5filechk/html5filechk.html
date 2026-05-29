@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="Shift_JIS">
+<title>File APIでローカルファイルを表示する</title>
+</head>
+<body>
+	<div>
+		<h2>File APIが利用可能かを調べる</h2>
+		<div id="checker">File APIは利用出来ません</div>
+		<script type="text/javascript">
+			if (window.File) document.getElementById("checker").innerHTML = "File APIを利用出来ます";
+		</script>
+	</div>
+	<br />
+	<br />
+	<br />	
+	<div>
+		<h2>ファイルの情報を表示する</h2>
+		<input type="file" id="filePicker" />
+		<button id="showFileButton">ファイル内容を表示</button>
+		<select name="encode" id="selectEncode">
+ 			<option value="utf-8" selected>UTF-8</option>
+			<option value="shift-jis">SHIFT-JIS</option>
+		</select>
+		<p id="fileAttribute"></p>
+		<br />
+		<p id="fileContent"></p>
+	</div>
+
+<script type="text/javascript">
+
+	document.getElementById("showFileButton").addEventListener("click", function() {
+		var file = document.getElementById("filePicker").files[0];
+		if (!file) {
+			alert("ファイルが選択されていません");
+			return false;
+		}
+		
+		// show attributes
+		var text = "";
+		text += "ファイル名：" + file.name + "<br />";
+		text += "ファイルサイズ：" + file.size + "bytes <br />";
+		text += "ファイルの種類：" + file.type + "<br />";
+		document.getElementById("fileAttribute").innerHTML = text;
+		
+		// show file contents
+		// safari5では対応していない。Safari6から対応されるかも。
+		var reader = new FileReader();
+		reader.onload = function (event) {document.getElementById("fileContent").innerHTML = event.target.result;}
+		reader.onerror = function(event){alert("error");}
+		
+		
+		var encoding = document.getElementById("selectEncode").value; // UTF-8 or SHIFT-JIS
+		var result = reader.readAsText(file, encoding);
+		
+		// other FileReader's events
+		// reader.onloadstart = function(){alert("loadstart");}
+		// reader.onprogress = function(){alert("progress");}
+		// reader.onload = function(){alert("load");}
+		// reader.onabort = function(){alert("abort");}
+		// reader.onloadend = function(){alert("loadend");}
+	}, true);
+
+</script>
+</body>
+</html>

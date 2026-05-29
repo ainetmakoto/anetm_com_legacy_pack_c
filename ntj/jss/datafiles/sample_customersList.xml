@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?> 
+<ebisgao version="1.0">
+	<CustomersList>
+		<Customer id="000001" name="北海道海洋物産「海の家」">
+			<customersSections /> 
+		</Customer>
+		<Customer id="000002" name="青森ねぶたアップルショップ">
+			<customersSections /> 
+		</Customer>
+		<Customer id="000003" name="秋田観光物産地域振興雇用センター">
+			<customersSections /> 
+		</Customer>
+		<Customer id="000004" name="山形ありとも商店">
+			<customersSections /> 
+		</Customer>
+		<Customer id="000005" name="岩手てつろうてつこの会">
+			<customersSections /> 
+		</Customer>
+		<Customer id="000006" name="宮城仙台たなぼた商事">
+			<customersSections /> 
+		</Customer>
+		<Customer id="000007" name="福島郡山製氷店">
+			<customersSections /> 
+		</Customer>
+		<Customer id="000008" name="新潟県米国問屋ダンス商事">
+			<customersSections /> 
+		</Customer>
+	</CustomersList>
+</ebisgao>
+  

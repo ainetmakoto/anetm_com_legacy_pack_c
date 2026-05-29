@@ -1,0 +1,15 @@
+20130502 17:27:21 :202.212.4.172 :SC=anetm_to04 sCptok=EHQ44500012SXsDpl89rCHjpxdn0JIb7Omcapdreversiplus Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20130502 17:27:21 :202.212.4.172 :SC=mymenu_to04 newif=1 suid=00012SXsDpl89rCHjpxdn0JIb7Omc
+20130502 17:28:07 :202.212.4.172 :SC=anetm_to05 sSpnm=20130502172721EHQ445 sCptok= sSpsppr=EHQ44500012SXsDpl89rCHjpxdn0JIb7Omcapdreversiplus sSlcd=400074617169 sDate=2013-05-02 17:28:07 sType=USER sPric=110 sStkn=htU8pOPzKF0pW7YUHyOA+JFGvk/y55qgGESjUVSReX0KBRsqKjt6zYYcg725sF7jEkw2ExynHjM= Dumy=end  
+20130502 17:28:07 :202.212.4.172 :SC=mymenu_to05 newif=1 suid=
+20130502 17:28:12 :49.97.11.32 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=htU8pOPzKF0pW7YUHyOA%2BJFGvk%2Fy55qgGESjUVSReX0KBRsqKjt6zYYcg725sF7jEkw2ExynHjM%3D Dumy=end  
+20130502 17:28:12 :49.97.11.32 :SC=mymenu_to06 newif=1 suid=
+20130502 17:28:59 :202.212.4.172 :SC=anetm_to04 sCptok=EHQ44500012SXsDpl89rCHjpxdn0JIb7Omcapdreversiplus Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20130502 17:28:59 :202.212.4.172 :SC=mymenu_to04 newif=1 suid=00012SXsDpl89rCHjpxdn0JIb7Omc
+20130502 23:02:23 :202.212.4.172 :SC=mymenu_to04 sCptok=CN252600012Rj9gvrIUmyHAbxRyQl7EDOqMregmymenugame Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20130502 23:02:43 :202.212.4.172 :SC=mymenu_to05 sSpnm=20130502230223CN2526 sCptok= sSpsppr=CN252600012Rj9gvrIUmyHAbxRyQl7EDOqMregmymenugame sSlcd=200020536845 sDate=2013-05-02 23:02:44 sType=USER12 sPric=0 sStkn=MMIlV4wWpRK0ehp9eoKZMAd82048a1auRCAmfuD5oeuPRY6k0iEq0dZS9ifdMuR21iD328jpx38= Dumy=end  
+20130502 23:10:37 :202.212.4.172 :SC=mymenu_to04 sCptok=VNA24000012Rj9gvrIUmyHAbxRyQl7EDOqMdelmymenugame Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20130502 23:11:19 :202.212.4.172 :SC=mymenu_to04 sCptok=DNB36700012Rj9gvrIUmyHAbxRyQl7EDOqMdelmymenugame Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20130502 23:21:52 :202.212.4.172 :SC=mymenu_to04 sCptok=jNL19600012Rj9gvrIUmyHAbxRyQl7EDOqMdelmymenugame Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20130502 23:37:05 :202.212.4.172 :SC=mymenu_to04 sCptok=yNb17900012Rj9gvrIUmyHAbxRyQl7EDOqMdelmymenugame Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20130502 23:37:14 :49.98.168.182 :SC=mymenu_to08 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  

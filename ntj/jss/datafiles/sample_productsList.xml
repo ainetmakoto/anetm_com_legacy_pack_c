@@ -1,0 +1,47 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ebisgao version="1.0">
+	<ProductsList>
+		<Product id="000001" name="BizVision" />
+		<Product id="000002" name="BizVision Endpoint Security" />
+		<Product id="000003" name="BizVision PLUS クラウド-i" />
+		<Product id="000004" name="BizVision PLUS クラウド-i Pro" />
+		<Product id="000005" name="BizVision メールセキュリティ" />
+		<Product id="000006" name="ClearDoc cloudappbase" />
+		<Product id="000007" name="Document Security" />
+		<Product id="000008" name="D-share Intelligence" />
+		<Product id="000009" name="Dynamics AX" />
+		<Product id="000010" name="Dynamics CRM" />
+		<Product id="000011" name="Dynatrek" />
+		<Product id="000012" name="Engineering Portal Server(EPS)" />
+		<Product id="000013" name="ETSITE" />
+		<Product id="000014" name="e＋KARTE" />
+		<Product id="000015" name="Facteye" />
+		<Product id="000016" name="Manufacturing Information Base(MIB)" />
+		<Product id="000017" name="PCA Dream2" />
+		<Product id="000018" name="PCI DSS準拠支援サービス" />
+		<Product id="000019" name="Phy Search" />
+		<Product id="000020" name="PROMSP" />
+		<Product id="000021" name="Proofpoint" />
+		<Product id="000022" name="PROSIS" />
+		<Product id="000023" name="PROVEQ" />
+		<Product id="000024" name="RaLC" />
+		<Product id="000025" name="RaLC Pre" />
+		<Product id="000026" name="RaLOCA" />
+		<Product id="000027" name="Reavirtry" />
+		<Product id="000028" name="Secure Print ! Lite" />
+		<Product id="000029" name="Secure Print ! Suite" />
+		<Product id="000030" name="SmartSESAME" />
+		<Product id="000031" name="SpaceClaim" />
+		<Product id="000032" name="VirFit" />
+		<Product id="000033" name="VR+R" />
+		<Product id="000034" name="WebChecker" />
+		<Product id="000035" name="Webhard(ウェブハード)" />
+		<Product id="000036" name="WonderWeb　CRM/SFA" />
+		<Product id="000037" name="携帯モールナビ" />
+		<Product id="000038" name="セキュリティ診断サービス" />
+		<Product id="000039" name="タッチDE安心" />
+		<Product id="000040" name="データセンターサービス" />
+		<Product id="000041" name="ハイエンドシミュレーション構築サービス" />
+		<Product id="000042" name="メールフィルタリングサービス" />
+	</ProductsList>
+</ebisgao>

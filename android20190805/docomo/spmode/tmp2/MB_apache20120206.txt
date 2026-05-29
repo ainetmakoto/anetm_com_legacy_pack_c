@@ -1,0 +1,9 @@
+20120206 11:31:08 :1.78.33.132 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=DQag¦nBEV3cvpHErKHGPzItSCb Dumy=end 
+20120206 11:31:28 :202.212.4.172 :SC=anetm_to04 sCptok=8BV7BTgpsrecorderx Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20120206 11:31:28 :202.212.4.172 :SC=anetm_to04 newif= suid=
+20120206 11:31:57 :202.212.4.172 :SC=anetm_to05 sSpnm=201202061131288BV7BT sCptok= sSpsppr=8BV7BTgpsrecorderx sSlcd=500024082633 sDate=2012-02-06 11:31:28 sType=USER sPric=110 sStkn=pOuWbNfaDF+wnHzsq9Iq8fd0LnDpKHFAROF4K//cEGftj2gjQvFpPMMjI+6VGgYcg31xqfFYozI= Dumy=end  
+20120206 11:31:57 :202.212.4.172 :SC=anetm_to05 newif= suid=
+20120206 11:32:03 :1.78.33.132 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=pOuWbNfaDF%2BwnHzsq9Iq8fd0LnDpKHFAROF4K%2F%2FcEGftj2gjQvFpPMMjI%2B6VGgYcg31xqfFYozI%3D Dumy=end  
+20120206 11:32:03 :1.78.33.132 :SC=anetm_to06 newif= suid=
+20120206 13:12:45 :49.98.12.28 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=rwXlpML9TP71Ii84zar5¦J7a8b Dumy=end 
+20120206 21:06:37 :1.78.36.248 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=Gx1O¦Ajq¦b5¦tLAvGLCL61§X9d Dumy=end 

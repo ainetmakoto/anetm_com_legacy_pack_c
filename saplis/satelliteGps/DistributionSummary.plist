@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>satelliteGps.ipa</key>
+	<array>
+		<dict>
+			<key>architectures</key>
+			<array>
+				<string>armv7</string>
+				<string>arm64</string>
+			</array>
+			<key>certificate</key>
+			<dict>
+				<key>SHA1</key>
+				<string>E827F0A9F48BB2A1A51CEA63441580DAD02298B0</string>
+				<key>dateExpires</key>
+				<string>2020/09/19</string>
+				<key>type</key>
+				<string>Apple Distribution</string>
+			</dict>
+			<key>entitlements</key>
+			<dict>
+				<key>application-identifier</key>
+				<string>48APLS987Z.jp.csatellite.gps</string>
+				<key>aps-environment</key>
+				<string>production</string>
+				<key>com.apple.developer.team-identifier</key>
+				<string>48APLS987Z</string>
+				<key>get-task-allow</key>
+				<false/>
+			</dict>
+			<key>name</key>
+			<string>satelliteGps.app</string>
+			<key>profile</key>
+			<dict>
+				<key>UUID</key>
+				<string>ee0c7a39-b3d3-4e69-be30-67783e6c1cd5</string>
+				<key>name</key>
+				<string>adhoc saplisgps</string>
+			</dict>
+			<key>team</key>
+			<dict>
+				<key>id</key>
+				<string>48APLS987Z</string>
+				<key>name</key>
+				<string>SATELLITE, K.K.</string>
+			</dict>
+		</dict>
+	</array>
+</dict>
+</plist>

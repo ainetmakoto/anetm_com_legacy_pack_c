@@ -1,0 +1,12 @@
+20121222 06:44:13 :202.212.4.172 :SC=mymenu_to04 sCptok=o6i46000012U9Bcklw2z06xrJBl4G2HDOqWregmymenugame Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20121222 06:44:29 :202.212.4.172 :SC=mymenu_to05 sSpnm=20121222064413o6i460 sCptok= sSpsppr=o6i46000012U9Bcklw2z06xrJBl4G2HDOqWregmymenugame sSlcd=500101500468 sDate=2012-12-22 06:44:28 sType=USER12 sPric=0 sStkn=GvSn4nZY1PStEvkmO/6rWvnrEXjGVE3niVYsNx6k6HpIS8+mide+5jO/iTh6EBEv6uak7PuGEvw= Dumy=end  
+20121222 06:44:33 :49.96.28.68 :SC=mymenu_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=GvSn4nZY1PStEvkmO%2F6rWvnrEXjGVE3niVYsNx6k6HpIS8%2Bmide%2B5jO%2FiTh6EBEv6uak7PuGEvw%3D Dumy=end  
+20121222 06:45:55 :49.96.28.68 :SC=mymenu_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=GvSn4nZY1PStEvkmO%2F6rWvnrEXjGVE3niVYsNx6k6HpIS8%2Bmide%2B5jO%2FiTh6EBEv6uak7PuGEvw%3D Dumy=end  
+20121222 06:46:04 :202.212.4.172 :SC=mymenu_to04 sCptok=o6i46000012U9Bcklw2z06xrJBl4G2HDOqWregmymenugame Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20121222 12:11:13 :202.212.4.172 :SC=mymenu_to04 sCptok=8CB40200012Sxp4vO9OpjCZsGmcLybrdOoidelmymenugame Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20121222 12:11:22 :202.212.4.172 :SC=mymenu_to05 sSpnm= sCptok= sSpsppr=8CB40200012Sxp4vO9OpjCZsGmcLybrdOoidelmymenugame sSlcd=500098854642 sDate=2012-12-22 12:11:21 sType=USER3 sPric=0 sStkn=RE+wukbSeliGfcLjYT4Bd7r4c3kfp2nGWwMgiPgbOCy/8SkANVwSNfzHzTVNtadC4SngLlacGmQ= Dumy=end  
+20121222 12:11:28 :49.96.49.202 :SC=mymenu_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=RE%2BwukbSeliGfcLjYT4Bd7r4c3kfp2nGWwMgiPgbOCy%2F8SkANVwSNfzHzTVNtadC4SngLlacGmQ%3D Dumy=end  
+20121222 16:50:36 :150.70.75.161 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20121222 16:50:36 :150.70.75.161 :SC=anetm_to06 newif= suid=
+20121222 19:31:25 :150.70.172.240 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20121222 19:31:25 :150.70.172.240 :SC=anetm_to06 newif= suid=

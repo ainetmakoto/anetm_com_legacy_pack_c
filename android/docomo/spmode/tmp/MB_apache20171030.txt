@@ -1,0 +1,6 @@
+20171030 19:09:37 :211.14.127.60 :SC=anetm_to04 sCptok=NJ941200012Tr42Tb54MjJDtducFl3WmOsUapdreversiplus Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20171030 19:09:37 :211.14.127.60 :SC=mymenu_to04 newif=1 suid=00012Tr42Tb54MjJDtducFl3WmOsU
+20171030 19:09:43 :49.98.175.21 :SC=anetm_to08 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20171030 19:09:43 :49.98.175.21 :SC=mymenu_to08 newif=1 suid=00012Tr42Tb54MjJDtducFl3WmOsU
+20171030 19:10:26 :49.98.175.21 :SC=anetm_to08 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20171030 19:10:26 :49.98.175.21 :SC=mymenu_to08 newif=1 suid=00012Tr42Tb54MjJDtducFl3WmOsU

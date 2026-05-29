@@ -1,0 +1,5 @@
+20140707 19:05:35 :202.212.4.172 :SC=anetm_to04 sCptok=WJ510700012U19WkRcqXhHKMZnDbO3UbOnGapdvoicemusic Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20140707 19:05:35 :202.212.4.172 :SC=mymenu_to04 newif=1 suid=00012U19WkRcqXhHKMZnDbO3UbOnG
+20140707 19:05:41 :49.98.146.17 :SC=anetm_to08 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20140707 19:05:41 :49.98.146.17 :SC=mymenu_to08 newif=1 suid=00012U19WkRcqXhHKMZnDbO3UbOnG
+20140707 21:18:45 :202.212.4.172 :SC=mymenu_to04 sCptok=cLI10400012SjHizP3mSQDRRg50TzdzcOr4regmymenugps Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  

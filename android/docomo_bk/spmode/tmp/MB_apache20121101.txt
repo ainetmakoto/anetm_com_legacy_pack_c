@@ -1,0 +1,10 @@
+20121101 16:14:00 :202.212.4.172 :SC=mymenu_to04 sCptok=aGD31800012TwJzWOIAu47JHIbY6HEg7Ooqregmymenugame Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20121101 16:14:28 :202.212.4.172 :SC=mymenu_to05 sSpnm=20121101161400aGD318 sCptok= sSpsppr=aGD31800012TwJzWOIAu47JHIbY6HEg7Ooqregmymenugame sSlcd=500085829891 sDate=2012-11-01 16:14:28 sType=USER12 sPric=0 sStkn=r+1BZMnroodzOJM8JcpecXBDBCUylI7vZZ0WY0nTi7GeNUKTHFXDmnnZLTBJX4XhvK91MC2/Tv8= Dumy=end  
+20121101 16:14:39 :49.96.15.82 :SC=mymenu_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=r%2B1BZMnroodzOJM8JcpecXBDBCUylI7vZZ0WY0nTi7GeNUKTHFXDmnnZLTBJX4XhvK91MC2%2FTv8%3D Dumy=end  
+20121101 18:10:17 :150.70.172.232 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20121101 18:10:17 :150.70.172.232 :SC=anetm_to06 newif= suid=
+20121101 21:12:03 :202.212.4.172 :SC=mymenu_to04 sCptok=rLB34100012TXIpS1PbkdCxf5uHVP6bXOsqregmymenuem Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20121101 21:49:44 :150.70.75.161 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20121101 21:49:44 :150.70.75.161 :SC=anetm_to06 newif= suid=
+20121101 22:58:13 :150.70.172.239 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20121101 22:58:13 :150.70.172.239 :SC=anetm_to06 newif= suid=

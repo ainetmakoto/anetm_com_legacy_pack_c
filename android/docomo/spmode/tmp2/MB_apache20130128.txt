@@ -1,0 +1,13 @@
+20130128 13:28:52 :202.212.4.172 :SC=mymenu_to04 sCptok=gDS16000012Sox0HYnpoAGkPG4ruIvJOOrUregmymenugame Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20130128 13:29:24 :202.212.4.172 :SC=mymenu_to05 sSpnm=20130128132852gDS160 sCptok= sSpsppr=gDS16000012Sox0HYnpoAGkPG4ruIvJOOrUregmymenugame sSlcd=500114849513 sDate=2013-01-28 13:29:24 sType=USER12 sPric=0 sStkn=+HmRRLAmM6lAOAKH+GLfpuOCTUoCvnDskBFlg2VnSySyVXkhrEe37DciXaYClZ2ngHEx2+1Mtj8= Dumy=end  
+20130128 13:29:27 :1.79.10.76 :SC=mymenu_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=%2BHmRRLAmM6lAOAKH%2BGLfpuOCTUoCvnDskBFlg2VnSySyVXkhrEe37DciXaYClZ2ngHEx2%2B1Mtj8%3D Dumy=end  
+20130128 13:30:35 :202.212.4.172 :SC=mymenu_to04 sCptok=WDU37500012Sox0HYnpoAGkPG4ruIvJOOrUdelmymenugame Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20130128 13:30:45 :202.212.4.172 :SC=mymenu_to05 sSpnm= sCptok= sSpsppr=WDU37500012Sox0HYnpoAGkPG4ruIvJOOrUdelmymenugame sSlcd=500114849513 sDate=2013-01-28 13:30:45 sType=USER3 sPric=0 sStkn=OLXaImrZeB2kL4XidhzOv1T3clTobC/3kBFlg2VnSySASkef7gxaUzciXaYClZ2ny4W/oIJfSLQ= Dumy=end  
+20130128 13:30:48 :1.79.10.76 :SC=mymenu_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=OLXaImrZeB2kL4XidhzOv1T3clTobC%2F3kBFlg2VnSySASkef7gxaUzciXaYClZ2ny4W%2FoIJfSLQ%3D Dumy=end  
+20130128 13:30:52 :202.212.4.172 :SC=mymenu_to04 sCptok=WDU37500012Sox0HYnpoAGkPG4ruIvJOOrUdelmymenugame Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20130128 13:31:01 :1.79.10.76 :SC=mymenu_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=%2BHmRRLAmM6lAOAKH%2BGLfpuOCTUoCvnDskBFlg2VnSySyVXkhrEe37DciXaYClZ2ngHEx2%2B1Mtj8%3D Dumy=end  
+20130128 13:31:12 :202.212.4.172 :SC=mymenu_to04 sCptok=gDS16000012Sox0HYnpoAGkPG4ruIvJOOrUregmymenugame Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20130128 18:14:35 :49.96.58.42 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=z1C8fUG5u3J2GkzAudrwWTrSFb Dumy=end 
+20130128 18:15:27 :49.96.58.42 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=z1C8fUG5u3J2GkzAudrwWTrSFb Dumy=end 
+20130128 22:02:12 :150.70.172.240 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20130128 22:02:12 :150.70.172.240 :SC=anetm_to06 newif= suid=

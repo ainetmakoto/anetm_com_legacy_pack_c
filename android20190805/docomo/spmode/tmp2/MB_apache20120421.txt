@@ -1,0 +1,13 @@
+20120421 09:23:20 :202.212.4.172 :SC=mymenu_to04 sCptok=C9N37200012Szv3iJzZ0BCqK1BuDlSD3Ororegmymenugps Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20120421 09:24:02 :202.212.4.172 :SC=mymenu_to05 sSpnm=20120421092320C9N372 sCptok= sSpsppr=C9N37200012Szv3iJzZ0BCqK1BuDlSD3Ororegmymenugps sSlcd=500038815130 sDate=2012-04-21 09:23:20 sType=USER12 sPric=0 sStkn=ce3nR94QqtIqiqj8wCGaEgkUIAXYtLXVulSYVvs9Qw+lT9G8fGnSbvMaOzo0xXw2W1MT5QRNyC4= Dumy=end  
+20120421 09:24:06 :58.93.184.110 :SC=mymenu_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=ce3nR94QqtIqiqj8wCGaEgkUIAXYtLXVulSYVvs9Qw%2BlT9G8fGnSbvMaOzo0xXw2W1MT5QRNyC4%3D Dumy=end  
+20120421 18:16:22 :202.212.4.172 :SC=mymenu_to04 sCptok=9IG26600012UENIWGWtsfCuBxrJdHjlDOn2regmymenugame Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20120421 18:16:38 :202.212.4.172 :SC=mymenu_to05 sSpnm=201204211816229IG266 sCptok= sSpsppr=9IG26600012UENIWGWtsfCuBxrJdHjlDOn2regmymenugame sSlcd=500038919990 sDate=2012-04-21 18:16:22 sType=USER12 sPric=0 sStkn=O3txPO80i4rzq4SpnTl4+uM0JNJEqRDPRWdcd+nH7vTR1pi7TI+OWALCV7siKIhG3s1WbeFEMtc= Dumy=end  
+20120421 18:16:42 :1.66.99.126 :SC=mymenu_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=O3txPO80i4rzq4SpnTl4%2BuM0JNJEqRDPRWdcd%2BnH7vTR1pi7TI%2BOWALCV7siKIhG3s1WbeFEMtc%3D Dumy=end  
+20120421 18:19:06 :1.66.99.126 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=ahoBdXyZPPP2GkzA4Xq6bQ5cqZ Dumy=end 
+20120421 18:19:13 :202.212.4.172 :SC=anetm_to04 sCptok=6IJWIImekurikko Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20120421 18:19:13 :202.212.4.172 :SC=anetm_to04 newif= suid=
+20120421 18:19:22 :202.212.4.172 :SC=anetm_to05 sSpnm=201204211819136IJWII sCptok= sSpsppr=6IJWIImekurikko sSlcd=500038921579 sDate=2012-04-21 18:19:13 sType=USER sPric=100 sStkn=bmDTG7VfR1TgIQoBjwmDP1M6hiq/A0TARWdcd+nH7vSwudS+7qFbdgLCV7siKIhGzRrjAeObJ7o= Dumy=end  
+20120421 18:19:22 :202.212.4.172 :SC=anetm_to05 newif= suid=
+20120421 18:19:27 :1.66.99.126 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=bmDTG7VfR1TgIQoBjwmDP1M6hiq%2FA0TARWdcd%2BnH7vSwudS%2B7qFbdgLCV7siKIhGzRrjAeObJ7o%3D Dumy=end  
+20120421 18:19:27 :1.66.99.126 :SC=anetm_to06 newif= suid=

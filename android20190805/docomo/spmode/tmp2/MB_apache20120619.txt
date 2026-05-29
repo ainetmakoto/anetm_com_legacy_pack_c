@@ -1,0 +1,9 @@
+20120619 22:22:25 :1.78.34.182 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=BNC9bfuZXWW0Ko¦Bud5DaS9lsZ Dumy=end 
+20120619 22:23:05 :1.78.34.182 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=BNC9bfuZXWW0Ko¦Bud5DaS9lsZ Dumy=end 
+20120619 22:23:25 :1.78.34.182 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=BNC9bfuZXWW0Ko¦Bud5DaS9lsZ Dumy=end 
+20120619 22:23:32 :202.212.4.172 :SC=anetm_to04 sCptok=PMMcMLmekurikko Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20120619 22:23:32 :202.212.4.172 :SC=anetm_to04 newif= suid=
+20120619 22:23:47 :202.212.4.172 :SC=anetm_to05 sSpnm=20120619222332PMMcML sCptok= sSpsppr=PMMcMLmekurikko sSlcd=500050846384 sDate=2012-06-19 22:23:32 sType=USER sPric=100 sStkn=kRk+gKvTj2Q7cGCQPB4p3LdEedt6CIZHu9RMaHd+31e8TK/cuPKXJmtX7RUmUU2z7qfStetuIXg= Dumy=end  
+20120619 22:23:47 :202.212.4.172 :SC=anetm_to05 newif= suid=
+20120619 22:24:08 :1.78.34.182 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=kRk%2BgKvTj2Q7cGCQPB4p3LdEedt6CIZHu9RMaHd%2B31e8TK%2FcuPKXJmtX7RUmUU2z7qfStetuIXg%3D Dumy=end  
+20120619 22:24:08 :1.78.34.182 :SC=anetm_to06 newif= suid=

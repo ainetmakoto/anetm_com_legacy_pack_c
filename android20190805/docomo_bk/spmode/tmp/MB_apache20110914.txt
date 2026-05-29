@@ -1,0 +1,16 @@
+20110914 17:30:48 :183.74.0.165 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=ynMBFcca7PYRQapOetjlNcFkpY Dumy=end 
+20110914 17:31:03 :183.74.0.165 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=ynMBFcca7PYRQapOetjlNcFkqZ Dumy=end 
+20110914 17:37:40 :1.72.0.28 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=PhszHz1n9H7LZX5yAVBJ26¦ZzW Dumy=end 
+20110914 20:18:49 :1.72.1.240 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=KzPboSTiattVZX59tk3BjZDk8b Dumy=end 
+20110914 20:20:15 :1.72.1.240 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=KzPboSTiattVZX59tk3BjZDk8b Dumy=end 
+20110914 20:20:37 :202.212.4.172 :SC=anetm_to04 sCptok=oKIEKHvoicemusic Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20110914 20:21:17 :202.212.4.172 :SC=anetm_to05 sSpnm=20110914202037oKIEKH sCptok= sSpsppr=oKIEKHvoicemusic sSlcd=500006467888 sDate=2011-09-14 20:20:37 sType=USER sPric=100 sStkn=3/VjCEzyX4eLb31k/1Apqzp+SGTPraaM6UC9AdhBjsTLedQKU4zkMdlR4dJcfbud Dumy=end  
+20110914 20:21:40 :1.72.1.240 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=3%2FVjCEzyX4eLb31k%2F1Apqzp%2BSGTPraaM6UC9AdhBjsTLedQKU4zkMdlR4dJcfbud Dumy=end  
+20110914 21:16:25 :49.98.8.59 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=O3¦RcNDt2KJ3Hj95x§bdF8nWxW Dumy=end 
+20110914 21:16:35 :202.212.4.172 :SC=anetm_to04 sCptok=PLGyLFvoicemusic Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20110914 23:13:31 :1.72.2.96 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=HH87zvsWI2w6IixGml2CmG4b8d Dumy=end 
+20110914 23:14:03 :1.72.2.96 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=HH87zvsWI2w6IixGml2CmG4b8d Dumy=end 
+20110914 23:14:07 :202.212.4.172 :SC=anetm_to04 sCptok=VNDQNCgpsrecorderx Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20110914 23:14:51 :202.212.4.172 :SC=anetm_to04 sCptok=VNDQNCgpsrecorderx Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20110914 23:15:04 :202.212.4.172 :SC=anetm_to05 sSpnm=20110914231451VNDQNC sCptok= sSpsppr=VNDQNCgpsrecorderx sSlcd=500006480479 sDate=2011-09-14 23:14:51 sType=USER sPric=110 sStkn=2z/3MX56fIOJXz6bHTfJSknd7Iho08xjPSDqrF/jIeZIEZN+lr1bPZ4lOFpeOEJW Dumy=end  
+20110914 23:15:12 :1.72.2.96 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=2z%2F3MX56fIOJXz6bHTfJSknd7Iho08xjPSDqrF%2FjIeZIEZN%2Blr1bPZ4lOFpeOEJW Dumy=end  

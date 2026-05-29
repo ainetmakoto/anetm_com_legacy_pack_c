@@ -1,0 +1,12 @@
+20120511 00:06:31 :216.104.15.138 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20120511 00:06:31 :216.104.15.138 :SC=anetm_to06 newif= suid=
+20120511 00:06:34 :216.104.15.130 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20120511 00:06:34 :216.104.15.130 :SC=anetm_to06 newif= suid=
+20120511 09:19:02 :216.104.15.142 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20120511 09:19:02 :216.104.15.142 :SC=anetm_to06 newif= suid=
+20120511 19:17:23 :216.104.15.134 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20120511 19:17:23 :216.104.15.134 :SC=anetm_to06 newif= suid=
+20120511 20:59:08 :150.70.75.161 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20120511 20:59:08 :150.70.75.161 :SC=anetm_to06 newif= suid=
+20120511 21:00:09 :150.70.75.161 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20120511 21:00:09 :150.70.75.161 :SC=anetm_to06 newif= suid=

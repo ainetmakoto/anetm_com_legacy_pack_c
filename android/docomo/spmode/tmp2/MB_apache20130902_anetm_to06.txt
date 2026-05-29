@@ -1,0 +1,12 @@
+20130902 07:24:30 :150.70.97.113 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20130902 07:24:30 :150.70.97.113 :SC=anetm_to06 newif= suid=
+20130902 07:25:12 :150.70.75.161 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20130902 07:25:12 :150.70.75.161 :SC=anetm_to06 newif= suid=
+20130902 14:23:06 :150.70.97.116 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20130902 14:23:06 :150.70.97.116 :SC=anetm_to06 newif= suid=
+20130902 14:24:15 :150.70.75.161 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20130902 14:24:15 :150.70.75.161 :SC=anetm_to06 newif= suid=
+20130902 18:55:14 :150.70.97.98 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20130902 18:55:14 :150.70.97.98 :SC=anetm_to06 newif= suid=
+20130902 18:56:15 :150.70.75.161 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20130902 18:56:15 :150.70.75.161 :SC=anetm_to06 newif= suid=

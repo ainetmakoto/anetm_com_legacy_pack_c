@@ -1,0 +1,11 @@
+20120416 01:56:30 :202.212.4.172 :SC=mymenu_to04 sCptok=N1v49500012S8REwvZkTU12ARjQqmRqUOmUdelmymenuem Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20120416 01:56:39 :202.212.4.172 :SC=mymenu_to05 sSpnm= sCptok= sSpsppr=N1v49500012S8REwvZkTU12ARjQqmRqUOmUdelmymenuem sSlcd=500033277779 sDate=2012-04-16 01:56:30 sType=USER3 sPric=0 sStkn=St9T5h+2VIJT7kXcCpd6erEs5hz1NSQUBuJVpur9g57rXifoSJ6dmNbPu9ARlRFCz6Y35r9lRa8= Dumy=end  
+20120416 01:56:44 :1.72.9.249 :SC=mymenu_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=St9T5h%2B2VIJT7kXcCpd6erEs5hz1NSQUBuJVpur9g57rXifoSJ6dmNbPu9ARlRFCz6Y35r9lRa8%3D Dumy=end  
+20120416 01:56:52 :1.72.9.249 :SC=mymenu_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=St9T5h%2B2VIJT7kXcCpd6erEs5hz1NSQUBuJVpur9g57rXifoSJ6dmNbPu9ARlRFCz6Y35r9lRa8%3D Dumy=end  
+20120416 01:57:20 :1.72.9.249 :SC=mymenu_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=St9T5h%2B2VIJT7kXcCpd6erEs5hz1NSQUBuJVpur9g57rXifoSJ6dmNbPu9ARlRFCz6Y35r9lRa8%3D Dumy=end  
+20120416 09:29:53 :202.212.4.172 :SC=mymenu_to04 sCptok=h9T11300012RwMFRWEA47CQfAgGLaw0ROqmdelmymenugps Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20120416 09:30:15 :202.212.4.172 :SC=mymenu_to05 sSpnm= sCptok= sSpsppr=h9T11300012RwMFRWEA47CQfAgGLaw0ROqmdelmymenugps sSlcd=500036916266 sDate=2012-04-16 09:29:53 sType=USER3 sPric=0 sStkn=oa7NhahKmNPkhVU/5cxypQtmxbB4O8fwsnS8uxbjTjRDqT6abr5jXWXg7Y1t6ltAP2+cyA4I//w= Dumy=end  
+20120416 09:30:19 :1.78.28.9 :SC=mymenu_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=oa7NhahKmNPkhVU%2F5cxypQtmxbB4O8fwsnS8uxbjTjRDqT6abr5jXWXg7Y1t6ltAP2%2BcyA4I%2F%2Fw%3D Dumy=end  
+20120416 20:42:53 :1.66.96.123 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=cWA90a4MfXjtsMBwDQJRxLrVCf Dumy=end 
+20120416 20:57:38 :202.212.4.172 :SC=mymenu_to04 sCptok=9KT29700012Rti6vYhOXi0Z1yK1GXF9cOqidelmymenugame Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20120416 20:58:02 :1.78.37.247 :SC=mymenu_to08 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  

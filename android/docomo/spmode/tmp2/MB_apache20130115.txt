@@ -1,0 +1,15 @@
+20130115 04:30:53 :1.78.33.67 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=3HofmUlpoAHZoIFsINBJsCoVAa Dumy=end 
+20130115 04:31:07 :202.212.4.172 :SC=anetm_to04 sCptok=s4Uf4Umekurikko Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20130115 04:31:07 :202.212.4.172 :SC=anetm_to04 newif= suid=
+20130115 04:31:34 :202.212.4.172 :SC=anetm_to05 sSpnm=20130115043107s4Uf4U sCptok= sSpsppr=s4Uf4Umekurikko sSlcd=500111152811 sDate=2013-01-15 04:31:07 sType=USER sPric=100 sStkn=q8a+A2ZCJYL8x4KjbRBtDG2LBmSo+/8Yuywd/8C0aA7CUrvCfXvcwnmKg77nMtKEEKuQ56wYrqc= Dumy=end  
+20130115 04:31:34 :202.212.4.172 :SC=anetm_to05 newif= suid=
+20130115 04:31:38 :1.78.33.67 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=q8a%2BA2ZCJYL8x4KjbRBtDG2LBmSo%2B%2F8Yuywd%2F8C0aA7CUrvCfXvcwnmKg77nMtKEEKuQ56wYrqc%3D Dumy=end  
+20130115 04:31:38 :1.78.33.67 :SC=anetm_to06 newif= suid=
+20130115 12:02:25 :150.70.75.161 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20130115 12:02:25 :150.70.75.161 :SC=anetm_to06 newif= suid=
+20130115 12:50:55 :150.70.194.90 :SC=anetm_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn= Dumy=end  
+20130115 12:50:55 :150.70.194.90 :SC=anetm_to06 newif= suid=
+20130115 13:19:51 :202.212.4.172 :SC=mymenu_to04 sCptok=kDJ37400012UI1nPLqj3W1J5yptdao0qOs2delmymenuem Result= sSpnm= sSpsppr= sDate= sPric= sSlcd= sDspstr1= sDspstr2= Dumy=end  
+20130115 13:19:59 :202.212.4.172 :SC=mymenu_to05 sSpnm= sCptok= sSpsppr=kDJ37400012UI1nPLqj3W1J5yptdao0qOs2delmymenuem sSlcd=500032566633 sDate=2013-01-15 13:19:59 sType=USER3 sPric=0 sStkn=AJDBMHtQ9E8RASxbm4wviYQraDXfJ+eCy2e++FQOQQYJ6xDBP8PFZmyViv5OgQF9vnCTZoE7wWw= Dumy=end  
+20130115 13:20:02 :1.78.20.84 :SC=mymenu_to06 sSpnm= sSpsppr= sSlcd= sDate= sType= sPric= sStkn=AJDBMHtQ9E8RASxbm4wviYQraDXfJ%2BeCy2e%2B%2BFQOQQYJ6xDBP8PFZmyViv5OgQF9vnCTZoE7wWw%3D Dumy=end  
+20130115 14:16:13 :183.74.198.31 :SC=anetm_to02 sTerkn=01 sSpcd=00073194402 sSpoppr= sCdno=9j1oGlo3m3GTXZwFpogkNcEhsY Dumy=end 
